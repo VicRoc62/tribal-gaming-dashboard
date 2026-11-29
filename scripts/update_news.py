@@ -205,6 +205,23 @@ def tag(story, rules, known_states=None):
     return story
 
 
+def export_rules():
+    """Write the tagging rules as JSON so the same tagging can run in a browser."""
+    def alias_src(a):
+        return r"(?<![\w-])" + (a if any(c in a for c in "()?\\[") else re.escape(a)) + r"(?![\w-])"
+    out = {"tribes": [{"name": n, "state": st, "aliases": [alias_src(a) for a in al], "context": ctx} for n, st, al, ctx in TRIBES],
+           "issues": [], "tribal": TRIBAL_TERMS}
+    for name, pats in ISSUES:
+        items = []
+        for p in pats:
+            m = re.fullmatch(r"\(\?-i:(.*)\)", p)
+            items.append({"src": m.group(1), "flags": "g"} if m else {"src": p, "flags": "gi"})
+        out["issues"].append({"name": name, "patterns": items})
+    with open(os.path.join(ROOT, "scripts", "rules.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=1)
+    print("wrote scripts/rules.json")
+
+
 def build_mentions(stories):
     rows = []
     for s in stories:
@@ -222,7 +239,12 @@ def main():
     ap.add_argument("--max", type=int, default=2000, help="most IDs to try this run")
     ap.add_argument("--retag", action="store_true", help="re-tag stored stories without fetching")
     ap.add_argument("--cache", default=os.path.join(ROOT, ".cache", "stories.json"), help="raw story cache (not published)")
+    ap.add_argument("--import", dest="import_file", help="JSON list of stories gathered elsewhere: story_id, date (YYYY-MM-DD), headline, url, and summary (or tribes/issues already tagged); merged instead of fetching")
+    ap.add_argument("--export-rules", action="store_true", help="write scripts/rules.json (tribe and issue rules for JavaScript) and exit")
     args = ap.parse_args()
+    if args.export_rules:
+        export_rules()
+        return
 
     rules = compile_rules()
     state_of = {n: s for n, s, _, _ in TRIBES}
@@ -240,6 +262,13 @@ def main():
     known_states = {m["name"]: m.get("state", "") for m in load("news_mentions.json", []) if m.get("kind") == "Tribe"}
 
     fetched = 0
+    if args.import_file:
+        with open(args.import_file, encoding="utf-8") as f:
+            for st in json.load(f):
+                if st.get("story_id") and st.get("date") and st.get("headline"):
+                    raw[int(st["story_id"])] = {k: st[k] for k in ("story_id", "date", "headline", "url", "summary", "tribes", "issues", "category") if k in st}
+                    fetched += 1
+        args.retag = True
     if not args.retag:
         status, _ = fetch("https://pechanga.net/")
         if status == 0:

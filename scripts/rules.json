@@ -1,0 +1,2895 @@
+{
+ "tribes": [
+  {
+   "name": "Pechanga Band of Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Pechanga\\ Band(?![\\w-])",
+    "(?<![\\w-])Pechanga\\ Resort(?![\\w-])",
+    "(?<![\\w-])Pechanga\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Pechanga\\ Development(?![\\w-])",
+    "(?<![\\w-])Pechanga(?!\\.net)(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "San Manuel Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])San\\ Manuel(?![\\w-])",
+    "(?<![\\w-])Yaamava(?![\\w-])",
+    "(?<![\\w-])Yuhaaviatam(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Agua Caliente Band of Cahuilla Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Agua\\ Caliente(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Morongo Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Morongo(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pala Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Pala\\ Band(?![\\w-])",
+    "(?<![\\w-])Pala\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pauma Band of Luiseno Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Pauma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Rincon Band of Luiseno Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Rincon\\ Band(?![\\w-])",
+    "(?<![\\w-])Harrah's\\ Resort\\ Southern\\ California(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Sycuan Band of the Kumeyaay Nation",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Sycuan(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Viejas Band of Kumeyaay Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Viejas(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Barona Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Barona(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Jamul Indian Village",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Jamul(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Iipay Nation of Santa Ysabel",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Santa\\ Ysabel(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Santa Ynez Band of Chumash Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Santa\\ Ynez(?![\\w-])",
+    "(?<![\\w-])Chumash(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cabazon Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Cabazon(?![\\w-])",
+    "(?<![\\w-])Fantasy\\ Springs(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Twenty-Nine Palms Band of Mission Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Twenty\\-Nine\\ Palms(?![\\w-])",
+    "(?<![\\w-])Spotlight\\ 29(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Soboba Band of Luiseno Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Soboba(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Torres Martinez Desert Cahuilla Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Torres\\ Martinez(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Augustine Band of Cahuilla Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Augustine\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yocha Dehe Wintun Nation",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Yocha\\ Dehe(?![\\w-])",
+    "(?<![\\w-])Cache\\ Creek\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "United Auburn Indian Community",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])United\\ Auburn(?![\\w-])",
+    "(?<![\\w-])Thunder\\ Valley(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Federated Indians of Graton Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Graton(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Blue Lake Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Blue\\ Lake\\ Rancheria(?![\\w-])",
+    "(?<![\\w-])Blue\\ Lake\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Picayune Rancheria of Chukchansi Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Chukchansi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tachi Yokut Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Tachi(?![\\w-])",
+    "(?<![\\w-])Santa\\ Rosa\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Table Mountain Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Table\\ Mountain(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Jackson Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Jackson\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shingle Springs Band of Miwok Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Shingle\\ Springs(?![\\w-])",
+    "(?<![\\w-])Red\\ Hawk\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Wilton Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Wilton\\ Rancheria(?![\\w-])",
+    "(?<![\\w-])Sky\\ River\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Koi Nation",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Koi\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lytton Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Lytton(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Scotts Valley Band of Pomo Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Scotts\\ Valley(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tejon Indian Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Tejon(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mechoopda Indian Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Mechoopda(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Estom Yumeka Maidu Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Estom\\ Yumeka(?![\\w-])",
+    "(?<![\\w-])Enterprise\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ione Band of Miwok Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Ione\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Buena Vista Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Buena\\ Vista\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Paskenta Band of Nomlaki Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Paskenta(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Redding Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Redding\\ Rancheria(?![\\w-])",
+    "(?<![\\w-])Win\\-River(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cachil DeHe Band of Wintun Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Cachil\\ DeHe(?![\\w-])",
+    "(?<![\\w-])Colusa\\ Indian\\ Community(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Hoopa Valley Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Hoopa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yurok Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Yurok(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Karuk Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Karuk(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tule River Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Tule\\ River(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Elk Valley Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Elk\\ Valley\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Chemehuevi Indian Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Chemehuevi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Quechan Tribe",
+   "state": "CA/AZ",
+   "aliases": [
+    "(?<![\\w-])Quechan(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fort Mojave Indian Tribe",
+   "state": "AZ/CA/NV",
+   "aliases": [
+    "(?<![\\w-])Fort\\ Mojave(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Colorado River Indian Tribes",
+   "state": "AZ/CA",
+   "aliases": [
+    "(?<![\\w-])Colorado\\ River\\ Indian\\ Tribes(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Los Coyotes Band of Cahuilla and Cupeno Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Los\\ Coyotes(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Bishop Paiute Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Bishop\\ Paiute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Big Valley Band of Pomo Indians",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Big\\ Valley\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Robinson Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Robinson\\ Rancheria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Habematolel Pomo of Upper Lake",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Habematolel(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pit River Tribe",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Pit\\ River(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Gila River Indian Community",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Gila\\ River(?![\\w-])",
+    "(?<![\\w-])Wild\\ Horse\\ Pass(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Salt River Pima-Maricopa Indian Community",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Salt\\ River\\ Pima(?![\\w-])",
+    "(?<![\\w-])Talking\\ Stick(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tohono O'odham Nation",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Tohono\\ O'odham(?![\\w-])",
+    "(?<![\\w-])Tohono\\ O’odham(?![\\w-])",
+    "(?<![\\w-])Desert\\ Diamond(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pascua Yaqui Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Pascua\\ Yaqui(?![\\w-])",
+    "(?<![\\w-])Casino\\ del\\ Sol(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fort McDowell Yavapai Nation",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Fort\\ McDowell(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ak-Chin Indian Community",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Ak\\-Chin(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Hopi Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Hopi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Navajo Nation",
+   "state": "AZ/NM/UT",
+   "aliases": [
+    "(?<![\\w-])Navajo(?![\\w-])",
+    "(?<![\\w-])Diné(?![\\w-])",
+    "(?<![\\w-])Dine\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "San Carlos Apache Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])San\\ Carlos\\ Apache(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "White Mountain Apache Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])White\\ Mountain\\ Apache(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tonto Apache Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Tonto\\ Apache(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yavapai-Apache Nation",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Yavapai\\-Apache(?![\\w-])",
+    "(?<![\\w-])Cliff\\ Castle(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yavapai-Prescott Indian Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Yavapai\\-Prescott(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cocopah Indian Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Cocopah(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Hualapai Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Hualapai(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Havasupai Tribe",
+   "state": "AZ",
+   "aliases": [
+    "(?<![\\w-])Havasupai(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Acoma",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Acoma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Laguna",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Laguna\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Pueblo\\ of\\ Laguna(?![\\w-])",
+    "(?<![\\w-])Route\\ 66\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Isleta",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Isleta(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Sandia",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Sandia\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Pueblo\\ of\\ Sandia(?![\\w-])",
+    "(?<![\\w-])Sandia\\ Resort(?![\\w-])",
+    "(?<![\\w-])Sandia\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Santa Ana Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Santa\\ Ana\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Pueblo\\ of\\ Santa\\ Ana(?![\\w-])",
+    "(?<![\\w-])Tamaya(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Pojoaque",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Pojoaque(?![\\w-])",
+    "(?<![\\w-])Buffalo\\ Thunder(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ohkay Owingeh",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Ohkay\\ Owingeh(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Taos Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Taos\\ Pueblo(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Zuni",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Zuni(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mescalero Apache Tribe",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Mescalero(?![\\w-])",
+    "(?<![\\w-])Inn\\ of\\ the\\ Mountain\\ Gods(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Jicarilla Apache Nation",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Jicarilla(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kewa Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Kewa\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Santo\\ Domingo\\ Pueblo(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Tesuque",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Tesuque(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Nambe Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Nambe\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Nambé\\ Pueblo(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Picuris Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Picuris(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "San Felipe Pueblo",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])San\\ Felipe\\ Pueblo(?![\\w-])",
+    "(?<![\\w-])Black\\ Mesa\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo of Jemez",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Jemez(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pueblo de Cochiti",
+   "state": "NM",
+   "aliases": [
+    "(?<![\\w-])Cochiti(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fort Sill Apache Tribe",
+   "state": "OK/NM",
+   "aliases": [
+    "(?<![\\w-])Fort\\ Sill\\ Apache(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cherokee Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Cherokee\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "United Keetoowah Band of Cherokee Indians",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Keetoowah(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Chickasaw Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Chickasaw(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Choctaw Nation of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Choctaw\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Muscogee (Creek) Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Muscogee (Creek) Nation(?![\\w-])",
+    "(?<![\\w-])Muscogee\\ Nation(?![\\w-])",
+    "(?<![\\w-])Muscogee\\ Creek\\ Nation(?![\\w-])",
+    "(?<![\\w-])Creek\\ Nation(?![\\w-])",
+    "(?<![\\w-])River\\ Spirit\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Seminole Nation of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Seminole\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Osage Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Osage(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Citizen Potawatomi Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Citizen\\ Potawatomi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Absentee Shawnee Tribe",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Absentee\\ Shawnee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Eastern Shawnee Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Eastern\\ Shawnee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shawnee Tribe",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Shawnee\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Comanche Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Comanche\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kiowa Tribe",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Kiowa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Apache Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Apache\\ Tribe\\ of\\ Oklahoma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cheyenne and Arapaho Tribes",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Cheyenne\\ and\\ Arapaho(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Wichita and Affiliated Tribes",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Wichita\\ and\\ Affiliated(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Caddo Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Caddo\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Delaware Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Delaware\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Delaware Tribe of Indians",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Delaware\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Iowa Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Iowa\\ Tribe\\ of\\ Oklahoma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Sac and Fox Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Sac\\ and\\ Fox\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kaw Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Kaw\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Otoe-Missouria Tribe",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Otoe\\-Missouria(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pawnee Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Pawnee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Quapaw Nation",
+   "state": "OK/AR",
+   "aliases": [
+    "(?<![\\w-])Quapaw(?![\\w-])",
+    "(?<![\\w-])Saracen\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Miami Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Miami\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Wyandotte Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Wyandotte\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Seneca-Cayuga Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Seneca\\-Cayuga(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Peoria Tribe of Indians of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Peoria\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ottawa Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Ottawa\\ Tribe\\ of\\ Oklahoma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Modoc Nation",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Modoc\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Thlopthlocco Tribal Town",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Thlopthlocco(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Alabama-Quassarte Tribal Town",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Alabama\\-Quassarte(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kialegee Tribal Town",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Kialegee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tonkawa Tribe",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Tonkawa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kickapoo Tribe of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Kickapoo\\ Tribe\\ of\\ Oklahoma(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ponca Tribe of Indians of Oklahoma",
+   "state": "OK",
+   "aliases": [
+    "(?<![\\w-])Ponca\\ Tribe\\ of\\ Indians\\ of\\ Oklahoma(?![\\w-])",
+    "(?<![\\w-])Ponca\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kickapoo Traditional Tribe of Texas",
+   "state": "TX",
+   "aliases": [
+    "(?<![\\w-])Kickapoo\\ Traditional(?![\\w-])",
+    "(?<![\\w-])Kickapoo\\ Lucky\\ Eagle(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Alabama-Coushatta Tribe of Texas",
+   "state": "TX",
+   "aliases": [
+    "(?<![\\w-])Alabama\\-Coushatta(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ysleta del Sur Pueblo",
+   "state": "TX",
+   "aliases": [
+    "(?<![\\w-])Ysleta\\ del\\ Sur(?![\\w-])",
+    "(?<![\\w-])Tigua(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Coushatta Tribe of Louisiana",
+   "state": "LA",
+   "aliases": [
+    "(?<![\\w-])Coushatta\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Coushatta\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Chitimacha Tribe of Louisiana",
+   "state": "LA",
+   "aliases": [
+    "(?<![\\w-])Chitimacha(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tunica-Biloxi Tribe",
+   "state": "LA",
+   "aliases": [
+    "(?<![\\w-])Tunica\\-Biloxi(?![\\w-])",
+    "(?<![\\w-])Paragon\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Jena Band of Choctaw Indians",
+   "state": "LA",
+   "aliases": [
+    "(?<![\\w-])Jena\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mississippi Band of Choctaw Indians",
+   "state": "MS",
+   "aliases": [
+    "(?<![\\w-])Mississippi\\ Band\\ of\\ Choctaw(?![\\w-])",
+    "(?<![\\w-])Pearl\\ River\\ Resort(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Poarch Band of Creek Indians",
+   "state": "AL",
+   "aliases": [
+    "(?<![\\w-])Poarch(?![\\w-])",
+    "(?<![\\w-])Wind\\ Creek(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Seminole Tribe of Florida",
+   "state": "FL",
+   "aliases": [
+    "(?<![\\w-])Seminole\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Seminole\\ Hard\\ Rock(?![\\w-])",
+    "(?<![\\w-])Seminole\\ Gaming(?![\\w-])",
+    "(?<![\\w-])Seminoles(?![\\w-])",
+    "(?<![\\w-])Seminole(?![\\w-])"
+   ],
+   "context": [
+    "Florida",
+    "Hard Rock",
+    "Tribe",
+    "tribe",
+    "compact",
+    "Compact"
+   ]
+  },
+  {
+   "name": "Miccosukee Tribe",
+   "state": "FL",
+   "aliases": [
+    "(?<![\\w-])Miccosukee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Eastern Band of Cherokee Indians",
+   "state": "NC",
+   "aliases": [
+    "(?<![\\w-])Eastern\\ Band\\ of\\ Cherokee(?![\\w-])",
+    "(?<![\\w-])EBCI(?![\\w-])",
+    "(?<![\\w-])Harrah's\\ Cherokee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Catawba Indian Nation",
+   "state": "SC/NC",
+   "aliases": [
+    "(?<![\\w-])Catawba(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lumbee Tribe",
+   "state": "NC",
+   "aliases": [
+    "(?<![\\w-])Lumbee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pamunkey Indian Tribe",
+   "state": "VA",
+   "aliases": [
+    "(?<![\\w-])Pamunkey(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Chickahominy Indian Tribe",
+   "state": "VA",
+   "aliases": [
+    "(?<![\\w-])Chickahominy(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Monacan Indian Nation",
+   "state": "VA",
+   "aliases": [
+    "(?<![\\w-])Monacan(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mashantucket Pequot Tribal Nation",
+   "state": "CT",
+   "aliases": [
+    "(?<![\\w-])Mashantucket(?![\\w-])",
+    "(?<![\\w-])Foxwoods(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mohegan Tribe",
+   "state": "CT",
+   "aliases": [
+    "(?<![\\w-])Mohegan(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mashpee Wampanoag Tribe",
+   "state": "MA",
+   "aliases": [
+    "(?<![\\w-])Mashpee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Wampanoag Tribe of Gay Head (Aquinnah)",
+   "state": "MA",
+   "aliases": [
+    "(?<![\\w-])Aquinnah(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Narragansett Indian Tribe",
+   "state": "RI",
+   "aliases": [
+    "(?<![\\w-])Narragansett(?![\\w-])"
+   ],
+   "context": [
+    "Tribe",
+    "tribe",
+    "Indian",
+    "tribal"
+   ]
+  },
+  {
+   "name": "Seneca Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Seneca\\ Nation(?![\\w-])",
+    "(?<![\\w-])Seneca\\ Niagara(?![\\w-])",
+    "(?<![\\w-])Seneca\\ Allegany(?![\\w-])",
+    "(?<![\\w-])Seneca\\ Buffalo\\ Creek(?![\\w-])",
+    "(?<![\\w-])Seneca\\ Gaming(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Oneida Indian Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Oneida\\ Indian\\ Nation(?![\\w-])",
+    "(?<![\\w-])Turning\\ Stone(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Oneida Nation (Wisconsin)",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Oneida\\ Nation(?![\\w-])"
+   ],
+   "context": [
+    "Wisconsin",
+    "Green Bay"
+   ]
+  },
+  {
+   "name": "Saint Regis Mohawk Tribe",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Saint\\ Regis\\ Mohawk(?![\\w-])",
+    "(?<![\\w-])St\\.\\ Regis\\ Mohawk(?![\\w-])",
+    "(?<![\\w-])Akwesasne(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cayuga Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Cayuga\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shinnecock Indian Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Shinnecock(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tonawanda Seneca Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Tonawanda\\ Seneca(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Onondaga Nation",
+   "state": "NY",
+   "aliases": [
+    "(?<![\\w-])Onondaga\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Penobscot Nation",
+   "state": "ME",
+   "aliases": [
+    "(?<![\\w-])Penobscot(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Passamaquoddy Tribe",
+   "state": "ME",
+   "aliases": [
+    "(?<![\\w-])Passamaquoddy(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Houlton Band of Maliseet Indians",
+   "state": "ME",
+   "aliases": [
+    "(?<![\\w-])Maliseet(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mi'kmaq Nation",
+   "state": "ME",
+   "aliases": [
+    "(?<![\\w-])Mi'kmaq\\ Nation(?![\\w-])",
+    "(?<![\\w-])Mi’kmaq\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Sault Ste. Marie Tribe of Chippewa Indians",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Sault\\ Ste\\.\\ Marie\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Sault\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Kewadin(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Little River Band of Ottawa Indians",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Little\\ River\\ Band(?![\\w-])",
+    "(?<![\\w-])Little\\ River\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Little Traverse Bay Bands of Odawa Indians",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Little\\ Traverse\\ Bay(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Grand Traverse Band of Ottawa and Chippewa Indians",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Grand\\ Traverse\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pokagon Band of Potawatomi",
+   "state": "MI/IN",
+   "aliases": [
+    "(?<![\\w-])Pokagon(?![\\w-])",
+    "(?<![\\w-])Four\\ Winds(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Nottawaseppi Huron Band of the Potawatomi",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Nottawaseppi(?![\\w-])",
+    "(?<![\\w-])FireKeepers(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Gun Lake Tribe",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Gun\\ Lake(?![\\w-])",
+    "(?<![\\w-])Match\\-E\\-Be\\-Nash\\-She\\-Wish(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Saginaw Chippewa Indian Tribe",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Saginaw\\ Chippewa(?![\\w-])",
+    "(?<![\\w-])Soaring\\ Eagle(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Keweenaw Bay Indian Community",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Keweenaw\\ Bay(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Bay Mills Indian Community",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Bay\\ Mills(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Hannahville Indian Community",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Hannahville(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lac Vieux Desert Band",
+   "state": "MI",
+   "aliases": [
+    "(?<![\\w-])Lac\\ Vieux\\ Desert(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ho-Chunk Nation",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Ho\\-Chunk(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Forest County Potawatomi Community",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Forest\\ County\\ Potawatomi(?![\\w-])",
+    "(?<![\\w-])Potawatomi\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Menominee Indian Tribe of Wisconsin",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Menominee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Stockbridge-Munsee Community",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Stockbridge\\-Munsee(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lac du Flambeau Band of Lake Superior Chippewa",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Lac\\ du\\ Flambeau(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lac Courte Oreilles Band",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Lac\\ Courte\\ Oreilles(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Bad River Band of Lake Superior Chippewa",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Bad\\ River\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Red Cliff Band of Lake Superior Chippewa",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Red\\ Cliff\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "St. Croix Chippewa Indians of Wisconsin",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])St\\.\\ Croix\\ Chippewa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Sokaogon Chippewa Community",
+   "state": "WI",
+   "aliases": [
+    "(?<![\\w-])Sokaogon(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shakopee Mdewakanton Sioux Community",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Shakopee\\ Mdewakanton(?![\\w-])",
+    "(?<![\\w-])Mystic\\ Lake(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Prairie Island Indian Community",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Prairie\\ Island(?![\\w-])",
+    "(?<![\\w-])Treasure\\ Island\\ Resort(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Mille Lacs Band of Ojibwe",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Mille\\ Lacs\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fond du Lac Band of Lake Superior Chippewa",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Fond\\ du\\ Lac\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Leech Lake Band of Ojibwe",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Leech\\ Lake(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Red Lake Nation",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Red\\ Lake\\ Nation(?![\\w-])",
+    "(?<![\\w-])Red\\ Lake\\ Band(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "White Earth Nation",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])White\\ Earth(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Bois Forte Band of Chippewa",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Bois\\ Forte(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Grand Portage Band of Lake Superior Chippewa",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Grand\\ Portage(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lower Sioux Indian Community",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Lower\\ Sioux(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Upper Sioux Community",
+   "state": "MN",
+   "aliases": [
+    "(?<![\\w-])Upper\\ Sioux(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Meskwaki Nation",
+   "state": "IA",
+   "aliases": [
+    "(?<![\\w-])Meskwaki(?![\\w-])",
+    "(?<![\\w-])Sac\\ and\\ Fox\\ Tribe\\ of\\ the\\ Mississippi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Winnebago Tribe of Nebraska",
+   "state": "NE/IA",
+   "aliases": [
+    "(?<![\\w-])Winnebago\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Omaha Tribe of Nebraska",
+   "state": "NE/IA",
+   "aliases": [
+    "(?<![\\w-])Omaha\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ponca Tribe of Nebraska",
+   "state": "NE",
+   "aliases": [
+    "(?<![\\w-])Ponca\\ Tribe\\ of\\ Nebraska(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Santee Sioux Nation",
+   "state": "NE",
+   "aliases": [
+    "(?<![\\w-])Santee\\ Sioux\\ Nation(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Prairie Band Potawatomi Nation",
+   "state": "KS",
+   "aliases": [
+    "(?<![\\w-])Prairie\\ Band\\ Potawatomi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kickapoo Tribe in Kansas",
+   "state": "KS",
+   "aliases": [
+    "(?<![\\w-])Kickapoo\\ Tribe\\ in\\ Kansas(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Iowa Tribe of Kansas and Nebraska",
+   "state": "KS/NE",
+   "aliases": [
+    "(?<![\\w-])Iowa\\ Tribe\\ of\\ Kansas(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Oglala Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Oglala(?![\\w-])",
+    "(?<![\\w-])Pine\\ Ridge(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Rosebud Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Rosebud\\ Sioux(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cheyenne River Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Cheyenne\\ River(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Standing Rock Sioux Tribe",
+   "state": "ND/SD",
+   "aliases": [
+    "(?<![\\w-])Standing\\ Rock(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Sisseton Wahpeton Oyate",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Sisseton(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yankton Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Yankton\\ Sioux(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lower Brule Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Lower\\ Brule(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Crow Creek Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Crow\\ Creek(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Flandreau Santee Sioux Tribe",
+   "state": "SD",
+   "aliases": [
+    "(?<![\\w-])Flandreau(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "MHA Nation (Three Affiliated Tribes)",
+   "state": "ND",
+   "aliases": [
+    "(?<![\\w-])MHA\\ Nation(?![\\w-])",
+    "(?<![\\w-])Three\\ Affiliated\\ Tribes(?![\\w-])",
+    "(?<![\\w-])Mandan,\\ Hidatsa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Spirit Lake Nation",
+   "state": "ND",
+   "aliases": [
+    "(?<![\\w-])Spirit\\ Lake(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Turtle Mountain Band of Chippewa Indians",
+   "state": "ND",
+   "aliases": [
+    "(?<![\\w-])Turtle\\ Mountain(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Blackfeet Nation",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Blackfeet(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Crow Tribe",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Crow\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Crow\\ Nation(?![\\w-])",
+    "(?<![\\w-])Apsáalooke(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Northern Cheyenne Tribe",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Northern\\ Cheyenne(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Salish and Kootenai Tribes",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Salish\\ and\\ Kootenai(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fort Peck Assiniboine and Sioux Tribes",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Fort\\ Peck(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fort Belknap Indian Community",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Fort\\ Belknap(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Chippewa Cree Tribe",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Chippewa\\ Cree(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Little Shell Tribe",
+   "state": "MT",
+   "aliases": [
+    "(?<![\\w-])Little\\ Shell(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Eastern Shoshone Tribe",
+   "state": "WY",
+   "aliases": [
+    "(?<![\\w-])Eastern\\ Shoshone(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Northern Arapaho Tribe",
+   "state": "WY",
+   "aliases": [
+    "(?<![\\w-])Northern\\ Arapaho(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Coeur d'Alene Tribe",
+   "state": "ID",
+   "aliases": [
+    "(?<![\\w-])Coeur\\ d'Alene\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Coeur\\ d’Alene\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Coeur\\ d'Alene\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Nez Perce Tribe",
+   "state": "ID",
+   "aliases": [
+    "(?<![\\w-])Nez\\ Perce(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shoshone-Bannock Tribes",
+   "state": "ID",
+   "aliases": [
+    "(?<![\\w-])Shoshone\\-Bannock(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kootenai Tribe of Idaho",
+   "state": "ID",
+   "aliases": [
+    "(?<![\\w-])Kootenai\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shoshone-Paiute Tribes of the Duck Valley Reservation",
+   "state": "NV/ID",
+   "aliases": [
+    "(?<![\\w-])Duck\\ Valley(?![\\w-])",
+    "(?<![\\w-])Shoshone\\-Paiute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Tulalip Tribes",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Tulalip(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Puyallup Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Puyallup(?![\\w-])",
+    "(?<![\\w-])Emerald\\ Queen(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Muckleshoot Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Muckleshoot(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Snoqualmie Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Snoqualmie\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Snoqualmie\\ Indian\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Snoqualmie\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Spokane Tribe of Indians",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Spokane\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Kalispel Tribe of Indians",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Kalispel(?![\\w-])",
+    "(?<![\\w-])Northern\\ Quest(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of the Colville Reservation",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Colville(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Yakama Nation",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Yakama(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cowlitz Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Cowlitz(?![\\w-])",
+    "(?<![\\w-])ilani(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of the Chehalis Reservation",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Chehalis\\ Tribe(?![\\w-])",
+    "(?<![\\w-])Chehalis\\ Tribes(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Squaxin Island Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Squaxin(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Swinomish Indian Tribal Community",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Swinomish(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Lummi Nation",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Lummi(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Nooksack Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Nooksack(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Suquamish Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Suquamish(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Port Gamble S'Klallam Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Port\\ Gamble(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Jamestown S'Klallam Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Jamestown\\ S'Klallam(?![\\w-])",
+    "(?<![\\w-])Jamestown\\ S’Klallam(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Quinault Indian Nation",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Quinault(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Makah Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Makah(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Nisqually Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Nisqually(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Stillaguamish Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Stillaguamish(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Upper Skagit Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Upper\\ Skagit(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Skokomish Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Skokomish(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Shoalwater Bay Indian Tribe",
+   "state": "WA",
+   "aliases": [
+    "(?<![\\w-])Shoalwater(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of Grand Ronde",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Grand\\ Ronde(?![\\w-])",
+    "(?<![\\w-])Spirit\\ Mountain(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of Siletz Indians",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Siletz(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of the Umatilla Indian Reservation",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Umatilla(?![\\w-])",
+    "(?<![\\w-])Wildhorse(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of Warm Springs",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Warm\\ Springs(?![\\w-])"
+   ],
+   "context": [
+    "Tribe",
+    "Tribes",
+    "tribe",
+    "tribal",
+    "Oregon"
+   ]
+  },
+  {
+   "name": "Coquille Indian Tribe",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Coquille(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Cow Creek Band of Umpqua Tribe of Indians",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Cow\\ Creek(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Klamath Tribes",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Klamath\\ Tribes(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Burns Paiute Tribe",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Burns\\ Paiute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Confederated Tribes of Coos, Lower Umpqua and Siuslaw Indians",
+   "state": "OR",
+   "aliases": [
+    "(?<![\\w-])Siuslaw(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Pyramid Lake Paiute Tribe",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Pyramid\\ Lake(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Reno-Sparks Indian Colony",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Reno\\-Sparks\\ Indian\\ Colony(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Las Vegas Paiute Tribe",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Las\\ Vegas\\ Paiute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Moapa Band of Paiutes",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Moapa(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Walker River Paiute Tribe",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Walker\\ River(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Washoe Tribe of Nevada and California",
+   "state": "NV/CA",
+   "aliases": [
+    "(?<![\\w-])Washoe\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Fallon Paiute-Shoshone Tribe",
+   "state": "NV",
+   "aliases": [
+    "(?<![\\w-])Fallon\\ Paiute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ute Indian Tribe of the Uintah and Ouray Reservation",
+   "state": "UT",
+   "aliases": [
+    "(?<![\\w-])Uintah\\ and\\ Ouray(?![\\w-])",
+    "(?<![\\w-])Ute\\ Indian\\ Tribe(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Southern Ute Indian Tribe",
+   "state": "CO",
+   "aliases": [
+    "(?<![\\w-])Southern\\ Ute(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Ute Mountain Ute Tribe",
+   "state": "CO/NM/UT",
+   "aliases": [
+    "(?<![\\w-])Ute\\ Mountain(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Metlakatla Indian Community",
+   "state": "AK",
+   "aliases": [
+    "(?<![\\w-])Metlakatla(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
+   "name": "Central Council of the Tlingit & Haida Indian Tribes",
+   "state": "AK",
+   "aliases": [
+    "(?<![\\w-])Tlingit(?![\\w-])"
+   ],
+   "context": null
+  }
+ ],
+ "issues": [
+  {
+   "name": "Prediction markets",
+   "patterns": [
+    {
+     "src": "prediction[- ]market",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bKalshi",
+     "flags": "gi"
+    },
+    {
+     "src": "Polymarket",
+     "flags": "gi"
+    },
+    {
+     "src": "event contract",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bCFTC\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "Crypto\\.com",
+     "flags": "gi"
+    },
+    {
+     "src": "Robinhood",
+     "flags": "gi"
+    },
+    {
+     "src": "PokkeTrades",
+     "flags": "gi"
+    },
+    {
+     "src": "DraftKings Predictions",
+     "flags": "gi"
+    },
+    {
+     "src": "FanDuel Predicts",
+     "flags": "gi"
+    },
+    {
+     "src": "sports contracts?",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Sports betting",
+   "patterns": [
+    {
+     "src": "sports ?betting",
+     "flags": "gi"
+    },
+    {
+     "src": "sportsbook",
+     "flags": "gi"
+    },
+    {
+     "src": "sports wager",
+     "flags": "gi"
+    },
+    {
+     "src": "mobile betting",
+     "flags": "gi"
+    },
+    {
+     "src": "online betting",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bwagering\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "daily fantasy",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Gaming compacts",
+   "patterns": [
+    {
+     "src": "\\bcompacts?\\b",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Courts & lawsuits",
+   "patterns": [
+    {
+     "src": "lawsuit",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bsue[sd]?\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bcourt\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bjudge\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bruling\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "injunction",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bappeal",
+     "flags": "gi"
+    },
+    {
+     "src": "litigation",
+     "flags": "gi"
+    },
+    {
+     "src": "Supreme Court",
+     "flags": "gi"
+    },
+    {
+     "src": "Circuit",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Federal recognition",
+   "patterns": [
+    {
+     "src": "federal recognition",
+     "flags": "gi"
+    },
+    {
+     "src": "recognition bill",
+     "flags": "gi"
+    },
+    {
+     "src": "federally acknowledged",
+     "flags": "gi"
+    },
+    {
+     "src": "acknowledgment process",
+     "flags": "gi"
+    },
+    {
+     "src": "seeks? recognition",
+     "flags": "gi"
+    },
+    {
+     "src": "gain(?:ed|s)? recognition",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Land, treaties & sacred sites",
+   "patterns": [
+    {
+     "src": "land into trust",
+     "flags": "gi"
+    },
+    {
+     "src": "fee-to-trust",
+     "flags": "gi"
+    },
+    {
+     "src": "trust land",
+     "flags": "gi"
+    },
+    {
+     "src": "\\btreat(?:y|ies)\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "sacred",
+     "flags": "gi"
+    },
+    {
+     "src": "ancestral",
+     "flags": "gi"
+    },
+    {
+     "src": "burial",
+     "flags": "gi"
+    },
+    {
+     "src": "land back",
+     "flags": "gi"
+    },
+    {
+     "src": "Oak Flat",
+     "flags": "gi"
+    },
+    {
+     "src": "reservation land",
+     "flags": "gi"
+    },
+    {
+     "src": "homeland",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Federal legislation & policy",
+   "patterns": [
+    {
+     "src": "\\bCongress",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bSenate\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "House of Representatives",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bH\\.R\\.",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bbill\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "Interior Department",
+     "flags": "gi"
+    },
+    {
+     "src": "Department of the Interior",
+     "flags": "gi"
+    },
+    {
+     "src": "Bureau of Indian Affairs",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bBIA\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bNIGC\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bIGRA\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "federal (?:government|policy|funding|budget)",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bAct\\b",
+     "flags": "g"
+    }
+   ]
+  },
+  {
+   "name": "Casinos & operations",
+   "patterns": [
+    {
+     "src": "casino",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bresort\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bhotel\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "expansion",
+     "flags": "gi"
+    },
+    {
+     "src": "groundbreaking",
+     "flags": "gi"
+    },
+    {
+     "src": "opening",
+     "flags": "gi"
+    },
+    {
+     "src": "slot",
+     "flags": "gi"
+    },
+    {
+     "src": "gaming floor",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bgaming revenue",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Tribal governance & leadership",
+   "patterns": [
+    {
+     "src": "chairman",
+     "flags": "gi"
+    },
+    {
+     "src": "chairwoman",
+     "flags": "gi"
+    },
+    {
+     "src": "chairperson",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bchief\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "Principal Chief",
+     "flags": "gi"
+    },
+    {
+     "src": "tribal council",
+     "flags": "gi"
+    },
+    {
+     "src": "council member",
+     "flags": "gi"
+    },
+    {
+     "src": "sworn in",
+     "flags": "gi"
+    },
+    {
+     "src": "tribal election",
+     "flags": "gi"
+    },
+    {
+     "src": "constitution",
+     "flags": "gi"
+    },
+    {
+     "src": "leadership dispute",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Economic development & finance",
+   "patterns": [
+    {
+     "src": "economic development",
+     "flags": "gi"
+    },
+    {
+     "src": "investment",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bbonds?\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "financing",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bjobs\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "enterprise",
+     "flags": "gi"
+    },
+    {
+     "src": "acquisition",
+     "flags": "gi"
+    },
+    {
+     "src": "acquire",
+     "flags": "gi"
+    },
+    {
+     "src": "revenue sharing",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bbusiness",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Culture, history & heritage",
+   "patterns": [
+    {
+     "src": "culture",
+     "flags": "gi"
+    },
+    {
+     "src": "cultural",
+     "flags": "gi"
+    },
+    {
+     "src": "language",
+     "flags": "gi"
+    },
+    {
+     "src": "heritage",
+     "flags": "gi"
+    },
+    {
+     "src": "history",
+     "flags": "gi"
+    },
+    {
+     "src": "museum",
+     "flags": "gi"
+    },
+    {
+     "src": "powwow",
+     "flags": "gi"
+    },
+    {
+     "src": "tradition",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bart\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "artist",
+     "flags": "gi"
+    },
+    {
+     "src": "boarding school",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Public safety & justice",
+   "patterns": [
+    {
+     "src": "police",
+     "flags": "gi"
+    },
+    {
+     "src": "MMIW",
+     "flags": "gi"
+    },
+    {
+     "src": "MMIP",
+     "flags": "gi"
+    },
+    {
+     "src": "missing and murdered",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bcrime",
+     "flags": "gi"
+    },
+    {
+     "src": "public safety",
+     "flags": "gi"
+    },
+    {
+     "src": "sheriff",
+     "flags": "gi"
+    },
+    {
+     "src": "arrest",
+     "flags": "gi"
+    },
+    {
+     "src": "fentanyl",
+     "flags": "gi"
+    },
+    {
+     "src": "opioid",
+     "flags": "gi"
+    },
+    {
+     "src": "prosecut",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Elections & politics",
+   "patterns": [
+    {
+     "src": "election",
+     "flags": "gi"
+    },
+    {
+     "src": "\\bvot(?:e|er|ers|ing)\\b",
+     "flags": "gi"
+    },
+    {
+     "src": "campaign",
+     "flags": "gi"
+    },
+    {
+     "src": "candidate",
+     "flags": "gi"
+    },
+    {
+     "src": "ballot",
+     "flags": "gi"
+    },
+    {
+     "src": "governor",
+     "flags": "gi"
+    },
+    {
+     "src": "political",
+     "flags": "gi"
+    },
+    {
+     "src": "lawmakers?",
+     "flags": "gi"
+    }
+   ]
+  },
+  {
+   "name": "Sovereignty & jurisdiction",
+   "patterns": [
+    {
+     "src": "sovereign",
+     "flags": "gi"
+    },
+    {
+     "src": "jurisdiction",
+     "flags": "gi"
+    },
+    {
+     "src": "McGirt",
+     "flags": "gi"
+    },
+    {
+     "src": "Castro-Huerta",
+     "flags": "gi"
+    },
+    {
+     "src": "self-determination",
+     "flags": "gi"
+    },
+    {
+     "src": "self-governance",
+     "flags": "gi"
+    }
+   ]
+  }
+ ],
+ "tribal": [
+  "\\btrib(?:e|es|al)\\b",
+  "\\bTrib(?:e|es|al)\\b",
+  "Native American",
+  "Indian Country",
+  "\\bIGRA\\b",
+  "Indigenous",
+  "\\bNIGC\\b",
+  "Rancheria",
+  "\\bPueblo\\b",
+  "\\bBand of\\b",
+  "\\bNation\\b",
+  "National Indian Gaming",
+  "\\bNIGA\\b",
+  "\\bCNIGA\\b",
+  "Alaska Native"
+ ]
+}
