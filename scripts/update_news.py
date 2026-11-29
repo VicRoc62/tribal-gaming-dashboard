@@ -69,9 +69,15 @@ def fetch(url):
                 wait = min(wait * 2, 300)
                 continue
             return e.code, ""
-        except (urllib.error.URLError, TimeoutError):
-            time.sleep(wait)
-            wait = min(wait * 2, 300)
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            reason = str(getattr(e, "reason", e))
+            if "403" in reason or "Tunnel" in reason or "refused" in reason.lower():
+                # The network proxy is refusing pechanga.net: stop now instead of retrying for hours.
+                sys.exit("BLOCKED: cannot reach pechanga.net from this environment (%s). "
+                         "Allow pechanga.net (or all sites) under Settings > Capabilities in claude.ai." % reason)
+            if attempt >= 2:
+                return 0, ""
+            time.sleep(10)
     return 0, ""
 
 
@@ -235,6 +241,10 @@ def main():
 
     fetched = 0
     if not args.retag:
+        status, _ = fetch("https://pechanga.net/")
+        if status == 0:
+            sys.exit("BLOCKED: no response from https://pechanga.net/. Check network access for this environment.")
+        print("pechanga.net reachable (HTTP %s)" % status, flush=True)
         sid = args.start or (max(raw) + 1 if raw else None)
         if sid is None:
             sys.exit("No stored stories: pass --start with a recent Pechanga.net story ID.")
