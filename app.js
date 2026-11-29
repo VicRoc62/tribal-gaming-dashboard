@@ -58,7 +58,8 @@
     if (framed && window.parent) {
       let last = 0;
       const post = () => {
-        const h = Math.ceil(document.documentElement.scrollHeight);
+        const tg = document.querySelector('.tg');
+        const h = Math.ceil((tg ? tg.getBoundingClientRect().bottom + window.scrollY : document.body.getBoundingClientRect().height) + 2);
         if (Math.abs(h - last) < 2) return;
         last = h;
         window.parent.postMessage({ type: 'tg-dashboard-height', height: h }, '*');
