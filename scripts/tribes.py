@@ -62,6 +62,7 @@ TRIBES = [
     ("Robinson Rancheria", "CA", ["Robinson Rancheria"], None),
     ("Habematolel Pomo of Upper Lake", "CA", ["Habematolel"], None),
     ("Pit River Tribe", "CA", ["Pit River"], None),
+    ("Mooretown Rancheria", "CA", ["Mooretown", "Feather Falls Casino"], None),
     # Arizona
     ("Gila River Indian Community", "AZ", ["Gila River", "Wild Horse Pass"], None),
     ("Salt River Pima-Maricopa Indian Community", "AZ", ["Salt River Pima", "Talking Stick"], None),
@@ -103,7 +104,7 @@ TRIBES = [
     ("Cherokee Nation", "OK", ["Cherokee Nation"], None),
     ("United Keetoowah Band of Cherokee Indians", "OK", ["Keetoowah"], None),
     ("Chickasaw Nation", "OK", ["Chickasaw"], None),
-    ("Choctaw Nation of Oklahoma", "OK", ["Choctaw Nation"], None),
+    ("Choctaw Nation of Oklahoma", "OK", ["Choctaw Nation", "Choctaw Landing", "Choctaw Casino"], None),
     ("Muscogee (Creek) Nation", "OK", ["Muscogee (Creek) Nation", "Muscogee Nation", "Muscogee Creek Nation", "Creek Nation", "River Spirit Casino"], None),
     ("Seminole Nation of Oklahoma", "OK", ["Seminole Nation"], None),
     ("Osage Nation", "OK", ["Osage"], None),

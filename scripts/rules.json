@@ -453,6 +453,15 @@
    "context": null
   },
   {
+   "name": "Mooretown Rancheria",
+   "state": "CA",
+   "aliases": [
+    "(?<![\\w-])Mooretown(?![\\w-])",
+    "(?<![\\w-])Feather\\ Falls\\ Casino(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
    "name": "Gila River Indian Community",
    "state": "AZ",
    "aliases": [
@@ -780,7 +789,9 @@
    "name": "Choctaw Nation of Oklahoma",
    "state": "OK",
    "aliases": [
-    "(?<![\\w-])Choctaw\\ Nation(?![\\w-])"
+    "(?<![\\w-])Choctaw\\ Nation(?![\\w-])",
+    "(?<![\\w-])Choctaw\\ Landing(?![\\w-])",
+    "(?<![\\w-])Choctaw\\ Casino(?![\\w-])"
    ],
    "context": null
   },
