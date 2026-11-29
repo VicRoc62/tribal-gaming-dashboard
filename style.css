@@ -232,3 +232,10 @@ body { padding: clamp(8px, 2vw, 24px); }
   .tg-kpi { transition: transform .2s, box-shadow .2s, border-color .2s; }
   .tg-kpi:hover { transform: translateY(-2px); border-color: var(--tg-line-strong); box-shadow: 0 10px 30px rgba(0,0,0,0.45), 0 0 24px rgba(255,130,50,0.12); }
 }
+
+/* Embedded in pechanga.net (or any host page) */
+html.tg-embedded, html.tg-embedded body { background: transparent; }
+html.tg-embedded body { padding: 0; }
+html.tg-embedded .tg { max-width: none; }
+html.tg-embedded .tin-stories { max-height: 900px; }
+html.tg-embedded .tg-skip { display: none; }

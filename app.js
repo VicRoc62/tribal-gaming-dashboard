@@ -46,6 +46,29 @@
   });
   let rz;
   window.addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => ['trend', 'regions', 'tin-heat'].forEach(drawOne), 200); });
+
+  // Embedded in another site (e.g. pechanga.net/gaming-dashboard): blend in and tell the host page our height.
+  let framed = false;
+  try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  const EMBED = framed || /[?&]embed=1\b/.test(location.search);
+  window.tgEmbedded = EMBED;
+  if (EMBED) {
+    document.documentElement.classList.add('tg-embedded');
+    document.querySelectorAll('a[href^="https://pechanga.net"]').forEach((a) => { a.target = '_top'; });
+    if (framed && window.parent) {
+      let last = 0;
+      const post = () => {
+        const h = Math.ceil(document.documentElement.scrollHeight);
+        if (Math.abs(h - last) < 2) return;
+        last = h;
+        window.parent.postMessage({ type: 'tg-dashboard-height', height: h }, '*');
+      };
+      if (window.ResizeObserver) new ResizeObserver(post).observe(document.body);
+      window.addEventListener('load', post);
+      setInterval(post, 1500);
+      window.tgNotifyHost = (kind) => { try { window.parent.postMessage({ type: kind }, '*'); } catch (e) { /* ignore */ } };
+    }
+  }
 })();
 
 (function () {
@@ -366,6 +389,7 @@
     document.querySelectorAll('.tg-tab').forEach((p) => { p.hidden = p.id !== id; });
     dash.setLink(id);
     dash.redrawAll();
+    if (window.tgNotifyHost) window.tgNotifyHost('tg-dashboard-tab');
   };
   document.querySelectorAll('.tg-tabs [data-tab]').forEach((b) => b.addEventListener('click', () => window.tgOpenTab(b.getAttribute('data-tab'))));
   const tabBtns = [...document.querySelectorAll('.tg-tabs [data-tab]')];
