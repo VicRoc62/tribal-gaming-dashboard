@@ -144,6 +144,7 @@ TRIBES = [
     ("Ysleta del Sur Pueblo", "TX", ["Ysleta del Sur", "Tigua"], None),
     ("Coushatta Tribe of Louisiana", "LA", ["Coushatta Tribe", "Coushatta Casino"], None),
     ("Chitimacha Tribe of Louisiana", "LA", ["Chitimacha"], None),
+    ("Pointe-au-Chien Indian Tribe", "LA", ["Pointe-au-Chien"], None),
     ("Tunica-Biloxi Tribe", "LA", ["Tunica-Biloxi", "Paragon Casino"], None),
     ("Jena Band of Choctaw Indians", "LA", ["Jena Band"], None),
     ("Mississippi Band of Choctaw Indians", "MS", ["Mississippi Band of Choctaw", "Pearl River Resort"], None),

@@ -1109,6 +1109,14 @@
    "context": null
   },
   {
+   "name": "Pointe-au-Chien Indian Tribe",
+   "state": "LA",
+   "aliases": [
+    "(?<![\\w-])Pointe\\-au\\-Chien(?![\\w-])"
+   ],
+   "context": null
+  },
+  {
    "name": "Tunica-Biloxi Tribe",
    "state": "LA",
    "aliases": [

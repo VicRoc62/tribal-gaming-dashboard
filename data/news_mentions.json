@@ -1,320 +1,5 @@
 [
 {
-"story_id":83633,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Pueblo of Isleta",
-"state":"NM"
-},
-{
-"story_id":83633,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83633,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83634,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Picayune Rancheria of Chukchansi Indians",
-"state":"CA"
-},
-{
-"story_id":83634,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83634,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83635,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":83635,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Hopi Tribe",
-"state":"AZ"
-},
-{
-"story_id":83635,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"White Mountain Apache Tribe",
-"state":"AZ"
-},
-{
-"story_id":83636,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":83636,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":83636,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83636,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83636,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83637,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Red Lake Nation",
-"state":"MN"
-},
-{
-"story_id":83637,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83638,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Ho-Chunk Nation",
-"state":"WI"
-},
-{
-"story_id":83639,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Lumbee Tribe",
-"state":"NC"
-},
-{
-"story_id":83639,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83640,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83641,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83641,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83642,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"Pokagon Band of Potawatomi",
-"state":"MI/IN"
-},
-{
-"story_id":83642,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83642,
-"date":"2026-10-31",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83647,
-"date":"2026-10-31",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Ho-Chunk Nation",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Bad River Band of Lake Superior Chippewa",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Forest County Potawatomi Community",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Menominee Indian Tribe of Wisconsin",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Red Cliff Band of Lake Superior Chippewa",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Stockbridge-Munsee Community",
-"state":"WI"
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83656,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83657,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Fernandeño Tataviam Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":83657,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":83659,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83660,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Crow Tribe",
-"state":"MT"
-},
-{
-"story_id":83661,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Pamunkey Indian Tribe",
-"state":"VA"
-},
-{
-"story_id":83661,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Lumbee Tribe",
-"state":"NC"
-},
-{
-"story_id":83662,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Shoshone-Bannock Tribes",
-"state":"ID"
-},
-{
-"story_id":83662,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83665,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83666,
-"date":"2026-11-01",
-"kind":"Tribe",
-"name":"Prairie Band Potawatomi Nation",
-"state":"KS"
-},
-{
-"story_id":83666,
-"date":"2026-11-01",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
 "story_id":83667,
 "date":"2026-11-02",
 "kind":"Issue",
@@ -6064,6 +5749,391 @@
 {
 "story_id":84734,
 "date":"2026-11-29",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84737,
+"date":"2026-11-29",
+"kind":"Tribe",
+"name":"Kootenai Tribe of Idaho",
+"state":"ID"
+},
+{
+"story_id":84737,
+"date":"2026-11-29",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84736,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Choctaw Nation of Oklahoma",
+"state":"OK"
+},
+{
+"story_id":84736,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84736,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84740,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84741,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Penobscot Nation",
+"state":"ME"
+},
+{
+"story_id":84741,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Passamaquoddy Tribe",
+"state":"ME"
+},
+{
+"story_id":84742,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84742,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":84752,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84752,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84770,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84772,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Seminole Tribe of Florida",
+"state":"FL"
+},
+{
+"story_id":84772,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84775,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":84775,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84778,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84778,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":84783,
+"date":"2026-11-30",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84783,
+"date":"2026-11-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84768,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84768,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":84771,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Quapaw Nation",
+"state":"OK/AR"
+},
+{
+"story_id":84771,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":84771,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84779,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84779,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84781,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"MHA Nation (Three Affiliated Tribes)",
+"state":"ND"
+},
+{
+"story_id":84781,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84781,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84784,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84784,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":84791,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Santa Ynez Band of Chumash Indians",
+"state":"CA"
+},
+{
+"story_id":84791,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84791,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84792,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84793,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Hopi Tribe",
+"state":"AZ"
+},
+{
+"story_id":84793,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84794,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Pointe-au-Chien Indian Tribe",
+"state":"LA"
+},
+{
+"story_id":84794,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84795,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Confederated Tribes of the Umatilla Indian Reservation",
+"state":"OR"
+},
+{
+"story_id":84796,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Choctaw Nation of Oklahoma",
+"state":"OK"
+},
+{
+"story_id":84796,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Comanche Nation",
+"state":"OK"
+},
+{
+"story_id":84796,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84798,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Redding Rancheria",
+"state":"CA"
+},
+{
+"story_id":84798,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84810,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Quapaw Nation",
+"state":"OK/AR"
+},
+{
+"story_id":84810,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":84810,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84815,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84818,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Federated Indians of Graton Rancheria",
+"state":"CA"
+},
+{
+"story_id":84818,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84819,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Kootenai Tribe of Idaho",
+"state":"ID"
+},
+{
+"story_id":84819,
+"date":"2026-12-01",
 "kind":"Issue",
 "name":"Casinos & operations",
 "state":""
