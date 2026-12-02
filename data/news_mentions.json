@@ -6008,9 +6008,9 @@
 {
 "story_id":84828,
 "date":"2026-12-01",
-"kind":"Tribe",
-"name":"Yocha Dehe Wintun Nation",
-"state":"CA"
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
 },
 {
 "story_id":84828,
@@ -6020,32 +6020,11 @@
 "state":""
 },
 {
-"story_id":84828,
-"date":"2026-12-01",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84836,
 "date":"2026-12-01",
 "kind":"Tribe",
 "name":"San Manuel Band of Mission Indians",
 "state":"CA"
-},
-{
-"story_id":84836,
-"date":"2026-12-01",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84836,
-"date":"2026-12-01",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
 },
 {
 "story_id":84840,
@@ -6079,7 +6058,7 @@
 "story_id":84844,
 "date":"2026-12-02",
 "kind":"Issue",
-"name":"Land, treaties & sacred sites",
+"name":"Sovereignty & jurisdiction",
 "state":""
 },
 {
@@ -6094,13 +6073,6 @@
 "date":"2026-12-02",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84845,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Economic development & finance",
 "state":""
 },
 {
@@ -6129,6 +6101,55 @@
 "date":"2026-12-02",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84858,
+"date":"2026-12-02",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84858,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84858,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84868,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":84868,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84874,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84874,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Prediction markets",
 "state":""
 }
 ]
