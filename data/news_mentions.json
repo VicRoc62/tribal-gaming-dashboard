@@ -1,145 +1,5 @@
 [
 {
-"story_id":83667,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83667,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83668,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83668,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83669,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Santa Ynez Band of Chumash Indians",
-"state":"CA"
-},
-{
-"story_id":83670,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83671,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Northern Arapaho Tribe",
-"state":"WY"
-},
-{
-"story_id":83671,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83672,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Narragansett Indian Tribe",
-"state":"RI"
-},
-{
-"story_id":83672,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83673,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Squaxin Island Tribe",
-"state":"WA"
-},
-{
-"story_id":83690,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"United Auburn Indian Community",
-"state":"CA"
-},
-{
-"story_id":83691,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Pokagon Band of Potawatomi",
-"state":"MI/IN"
-},
-{
-"story_id":83691,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83692,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Kalispel Tribe of Indians",
-"state":"WA"
-},
-{
-"story_id":83692,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83697,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Pueblo of Zuni",
-"state":"NM"
-},
-{
-"story_id":83706,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83708,
-"date":"2026-11-02",
-"kind":"Tribe",
-"name":"Picayune Rancheria of Chukchansi Indians",
-"state":"CA"
-},
-{
-"story_id":83708,
-"date":"2026-11-02",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
 "story_id":83718,
 "date":"2026-11-03",
 "kind":"Issue",
@@ -6134,6 +5994,139 @@
 {
 "story_id":84819,
 "date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84828,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Agua Caliente Band of Cahuilla Indians",
+"state":"CA"
+},
+{
+"story_id":84828,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Yocha Dehe Wintun Nation",
+"state":"CA"
+},
+{
+"story_id":84828,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84828,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84836,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84836,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84836,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84840,
+"date":"2026-12-01",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84840,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84840,
+"date":"2026-12-01",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84844,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84844,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":84845,
+"date":"2026-12-02",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":84845,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84845,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84846,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84846,
+"date":"2026-12-02",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84849,
+"date":"2026-12-02",
+"kind":"Tribe",
+"name":"Mooretown Rancheria",
+"state":"CA"
+},
+{
+"story_id":84849,
+"date":"2026-12-02",
 "kind":"Issue",
 "name":"Casinos & operations",
 "state":""
