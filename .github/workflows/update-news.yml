@@ -1,0 +1,51 @@
+# Daily Tribes In The News update, run on GitHub's servers (which can reach pechanga.net).
+# Fetches new Pechanga.net stories, tags tribes and issues, and publishes to the gh-pages site.
+name: Update Tribes In The News
+
+on:
+  schedule:
+    - cron: "40 9 * * *"    # 09:40 UTC = 4:40 a.m. Eastern (5:40 during daylight time)
+    - cron: "40 21 * * *"   # 21:40 UTC = 4:40 p.m. Eastern
+  workflow_dispatch: {}     # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch new Pechanga.net stories
+        run: python3 scripts/update_news.py --max 300
+
+      - name: Publish if anything changed
+        run: |
+          if git diff --quiet -- data; then
+            echo "No new stories."
+            exit 0
+          fi
+          python3 -m json.tool data/news_stories.json > /dev/null
+          python3 -m json.tool data/news_mentions.json > /dev/null
+          git config user.name "Tribal Gaming Dashboard bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news_stories.json data/news_mentions.json data/meta.json
+          git commit -m "Tribes In The News: daily update from Pechanga.net ($(date -u +%Y-%m-%d))"
+          for i in 1 2 3; do
+            git pull --rebase origin gh-pages && git push origin HEAD:gh-pages && exit 0
+            sleep 15
+          done
+          exit 1
