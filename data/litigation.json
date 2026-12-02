@@ -86,10 +86,11 @@
   "jurisdiction": "Tennessee",
   "court": "6th Cir.",
   "type": "State regulation",
-  "latest_action": "Sixth Circuit, ruling together with an Ohio case, reversed the preliminary injunction Kalshi had won against Tennessee regulators",
-  "date": "2026-09-25",
+  "latest_action": "Full Sixth Circuit declined Kalshi's petition for rehearing en banc, leaving in place the panel ruling (with the companion Ohio case) that reversed Kalshi's preliminary injunction against Tennessee regulators",
+  "date": "2026-12-01",
   "leaning": "States",
-  "next_step": "Kalshi's Oct 13 petition for review by the full Sixth Circuit is pending"
+  "next_step": "Kalshi may petition the U.S. Supreme Court",
+  "source_url": "https://www.law360.com/securities/articles/2561597"
  },
  {
   "case": "Kalshi v. Illinois officials",
@@ -106,10 +107,11 @@
   "jurisdiction": "Nevada",
   "court": "9th Cir.",
   "type": "State regulation",
-  "latest_action": "Ninth Circuit rejected Kalshi's federal preemption argument",
-  "date": "2026-08-28",
+  "latest_action": "Ninth Circuit denied Kalshi's petitions for panel rehearing and rehearing en banc, leaving in place its ruling rejecting Kalshi's federal preemption argument",
+  "date": "2026-11-04",
   "leaning": "States",
-  "next_step": "Merits proceed in district court; state-court injunction against Kalshi also in place"
+  "next_step": "Kalshi has 90 days to petition the U.S. Supreme Court; merits proceed in district court; state-court injunction against Kalshi also in place",
+  "source_url": "https://cdcgaming.com/u-s-appeals-court-denies-kalshis-petition-for-rehearing-in-nevada-case/"
  },
  {
   "case": "Kalshi v. Michigan",
@@ -168,11 +170,11 @@
   "jurisdiction": "New York",
   "court": "N.Y. Supreme Court (Manhattan) / S.D.N.Y.",
   "type": "State vs. federal",
-  "latest_action": "State judge declined New York's request for an immediate order halting Kalshi, citing possible market disruption; on Nov 20 a federal judge rejected the CFTC's second emergency bid to stop New York's case",
-  "date": "2026-11-23",
+  "latest_action": "Justice Melissa Crane issued a partial temporary restraining order barring Kalshi from offering sports event contracts to users under 21 in New York, deferring the Attorney General's request for broader restrictions; she had earlier declined to halt Kalshi statewide, and on Nov 20 a federal judge rejected the CFTC's second emergency bid to stop New York's case",
+  "date": "2026-12-01",
   "leaning": "Kalshi",
-  "next_step": "Judge Melissa Crane gave Kalshi and the Attorney General until Nov 30 to reach a compromise on under-21 sports contracts; state preliminary injunction hearing in early January 2027",
-  "source_url": "https://www.scrippsnews.com/business/company-news/new-york-judge-urges-kalshi-compromise-on-under-21-sports-bets-while-rejecting-statewide-shutdown"
+  "next_step": "State preliminary injunction hearing in early January 2027",
+  "source_url": "https://whbl.com/2026/12/01/new-york-ag-says-court-bars-kalshi-from-offering-sports-bets-to-user-under-21"
  },
  {
   "case": "United States (CFTC) v. Wisconsin",
