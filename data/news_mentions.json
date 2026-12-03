@@ -1,285 +1,5 @@
 [
 {
-"story_id":83718,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83718,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83719,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83719,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83720,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Picayune Rancheria of Chukchansi Indians",
-"state":"CA"
-},
-{
-"story_id":83720,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83720,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83721,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83721,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83722,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Tunica-Biloxi Tribe",
-"state":"LA"
-},
-{
-"story_id":83722,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83722,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"White Earth Nation",
-"state":"MN"
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Citizen Potawatomi Nation",
-"state":"OK"
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83723,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83724,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83725,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83725,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83731,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":83733,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":83735,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83735,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83749,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Poarch Band of Creek Indians",
-"state":"AL"
-},
-{
-"story_id":83749,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83750,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83751,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83751,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83753,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83753,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83761,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Eastern Band of Cherokee Indians",
-"state":"NC"
-},
-{
-"story_id":83761,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83761,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83765,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":83770,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83770,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83774,
-"date":"2026-11-03",
-"kind":"Tribe",
-"name":"Mashantucket Pequot Tribal Nation",
-"state":"CT"
-},
-{
-"story_id":83774,
-"date":"2026-11-03",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":83754,
 "date":"2026-11-04",
 "kind":"Issue",
@@ -6111,20 +5831,6 @@
 "state":"CA"
 },
 {
-"story_id":84858,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84858,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":84868,
 "date":"2026-12-02",
 "kind":"Issue",
@@ -6142,14 +5848,168 @@
 "story_id":84874,
 "date":"2026-12-02",
 "kind":"Issue",
-"name":"Tribal governance & leadership",
+"name":"Prediction markets",
 "state":""
 },
 {
 "story_id":84874,
 "date":"2026-12-02",
 "kind":"Issue",
-"name":"Prediction markets",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84889,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"White Earth Nation",
+"state":"MN"
+},
+{
+"story_id":84889,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Sisseton Wahpeton Oyate",
+"state":"SD"
+},
+{
+"story_id":84889,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84889,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84890,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Comanche Nation",
+"state":"OK"
+},
+{
+"story_id":84890,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84892,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84892,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84893,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Yurok Tribe",
+"state":"CA"
+},
+{
+"story_id":84893,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84894,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Penobscot Nation",
+"state":"ME"
+},
+{
+"story_id":84895,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Sault Ste. Marie Tribe of Chippewa Indians",
+"state":"MI"
+},
+{
+"story_id":84895,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84896,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84896,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84897,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Sycuan Band of the Kumeyaay Nation",
+"state":"CA"
+},
+{
+"story_id":84897,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84898,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"United Auburn Indian Community",
+"state":"CA"
+},
+{
+"story_id":84898,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84899,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Tejon Indian Tribe",
+"state":"CA"
+},
+{
+"story_id":84899,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84899,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
