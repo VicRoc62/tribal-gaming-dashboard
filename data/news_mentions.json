@@ -6011,5 +6011,82 @@
 "kind":"Issue",
 "name":"Culture, history & heritage",
 "state":""
+},
+{
+"story_id":84914,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84914,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84914,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84915,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84915,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84915,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84919,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":84919,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84919,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84920,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Spokane Tribe of Indians",
+"state":"WA"
+},
+{
+"story_id":84920,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
 }
 ]
