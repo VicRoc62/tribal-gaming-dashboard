@@ -5859,20 +5859,6 @@
 "state":"CA"
 },
 {
-"story_id":84935,
-"date":"2026-12-04",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84935,
-"date":"2026-12-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
 "story_id":84937,
 "date":"2026-12-04",
 "kind":"Tribe",
@@ -5890,7 +5876,7 @@
 "story_id":84937,
 "date":"2026-12-04",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Tribal governance & leadership",
 "state":""
 },
 {
@@ -5996,6 +5982,55 @@
 "date":"2026-12-04",
 "kind":"Issue",
 "name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84962,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":84962,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84983,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84983,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":84984,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"MHA Nation (Three Affiliated Tribes)",
+"state":"ND"
+},
+{
+"story_id":84984,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84984,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
 "state":""
 }
 ]
