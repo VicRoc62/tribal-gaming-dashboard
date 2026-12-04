@@ -1,236 +1,5 @@
 [
 {
-"story_id":83754,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83754,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83764,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":83764,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Oneida Nation",
-"state":"WI"
-},
-{
-"story_id":83764,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83777,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83778,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83778,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83779,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83779,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83780,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83780,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83781,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":83781,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83782,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Puyallup Tribe",
-"state":"WA"
-},
-{
-"story_id":83782,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83782,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83783,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83784,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83784,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83786,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Public safety & justice",
-"state":""
-},
-{
-"story_id":83787,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Kickapoo Traditional Tribe of Texas",
-"state":"TX"
-},
-{
-"story_id":83787,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Coushatta Tribe of Louisiana",
-"state":"LA"
-},
-{
-"story_id":83789,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83789,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83795,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83795,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83804,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83804,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83808,
-"date":"2026-11-04",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":83808,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83808,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83817,
-"date":"2026-11-04",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
 "story_id":83740,
 "date":"2026-11-05",
 "kind":"Tribe",
@@ -6027,13 +5796,6 @@
 "state":""
 },
 {
-"story_id":84914,
-"date":"2026-12-03",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84915,
 "date":"2026-12-03",
 "kind":"Tribe",
@@ -6045,13 +5807,6 @@
 "date":"2026-12-03",
 "kind":"Issue",
 "name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84915,
-"date":"2026-12-03",
-"kind":"Issue",
-"name":"Elections & politics",
 "state":""
 },
 {
@@ -6069,13 +5824,6 @@
 "state":""
 },
 {
-"story_id":84919,
-"date":"2026-12-03",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84920,
 "date":"2026-12-03",
 "kind":"Tribe",
@@ -6087,6 +5835,167 @@
 "date":"2026-12-03",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84934,
+"date":"2026-12-03",
+"kind":"Tribe",
+"name":"Osage Nation",
+"state":"OK"
+},
+{
+"story_id":84934,
+"date":"2026-12-03",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84935,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"Redding Rancheria",
+"state":"CA"
+},
+{
+"story_id":84935,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84935,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84937,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":84937,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84937,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84941,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84942,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"Prairie Island Indian Community",
+"state":"MN"
+},
+{
+"story_id":84942,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84943,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84944,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84944,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":84945,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"Shoshone-Bannock Tribes",
+"state":"ID"
+},
+{
+"story_id":84945,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84945,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84946,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84947,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84947,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84948,
+"date":"2026-12-04",
+"kind":"Tribe",
+"name":"Oglala Sioux Tribe",
+"state":"SD"
+},
+{
+"story_id":84948,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84948,
+"date":"2026-12-04",
+"kind":"Issue",
+"name":"Elections & politics",
 "state":""
 }
 ]
