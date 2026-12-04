@@ -38,5 +38,13 @@
   "jurisdiction": "New York",
   "type": "Court",
   "related": "New York v. Kalshi / CFTC v. New York"
+ },
+ {
+  "sort_date": "2027-01-29",
+  "when": "Jan 29",
+  "event": "CFTC event contract data reporting rule takes effect; public trade data begins",
+  "jurisdiction": "Federal",
+  "type": "Policy",
+  "related": "CFTC event contract reporting final rule"
  }
 ]
