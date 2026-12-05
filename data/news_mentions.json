@@ -1,229 +1,5 @@
 [
 {
-"story_id":83740,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Lumbee Tribe",
-"state":"NC"
-},
-{
-"story_id":83740,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83740,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83785,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83785,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83785,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83792,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83792,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83802,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83802,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83821,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":83823,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":83823,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83825,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83825,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83825,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83826,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":83826,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83827,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Eastern Shoshone Tribe",
-"state":"WY"
-},
-{
-"story_id":83827,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83828,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Standing Rock Sioux Tribe",
-"state":"ND/SD"
-},
-{
-"story_id":83830,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"United Auburn Indian Community",
-"state":"CA"
-},
-{
-"story_id":83830,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83831,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":83838,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":83838,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83838,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83839,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":83839,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":83855,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":83865,
-"date":"2026-11-05",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":83865,
-"date":"2026-11-05",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":83862,
 "date":"2026-11-06",
 "kind":"Tribe",
@@ -6031,6 +5807,125 @@
 "date":"2026-12-04",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":84989,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":84989,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":84991,
+"date":"2026-12-05",
+"kind":"Tribe",
+"name":"Cowlitz Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":84991,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84992,
+"date":"2026-12-05",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":84992,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":84992,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":84993,
+"date":"2026-12-05",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":84993,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84993,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":84994,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":84994,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":84995,
+"date":"2026-12-05",
+"kind":"Tribe",
+"name":"Poarch Band of Creek Indians",
+"state":"AL"
+},
+{
+"story_id":84995,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":84995,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":84998,
+"date":"2026-12-05",
+"kind":"Tribe",
+"name":"Poarch Band of Creek Indians",
+"state":"AL"
+},
+{
+"story_id":84998,
+"date":"2026-12-05",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]

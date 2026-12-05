@@ -1,176 +1,5 @@
 [
 {
-"story_id":83740,
-"date":"2026-11-05",
-"headline":"Lumbee Tribe sets December gaming referendum after voters reject proposal",
-"url":"https://pechanga.net/story-p83740-1.htm",
-"tribes":"Lumbee Tribe",
-"issues":"Elections & politics; Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":83785,
-"date":"2026-11-05",
-"headline":"Deb Haaland wins in New Mexico and will become first female Native American governor",
-"url":"https://pechanga.net/story-p83785-1.htm",
-"tribes":"Pueblo of Laguna",
-"issues":"Federal legislation & policy; Elections & politics",
-"summary":""
-},
-{
-"story_id":83792,
-"date":"2026-11-05",
-"headline":"Peggy Flanagan wins Minnesota US Senate seat in first for Native American women",
-"url":"https://pechanga.net/story-p83792-1.htm",
-"tribes":"",
-"issues":"Federal legislation & policy; Elections & politics",
-"summary":""
-},
-{
-"story_id":83796,
-"date":"2026-11-05",
-"headline":"Noah Shachtman: Is This the End for Trump’s Princelings? Or Just the Start?",
-"url":"https://pechanga.net/story-p83796-1.htm",
-"tribes":"",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83802,
-"date":"2026-11-05",
-"headline":"Nebraska Online Sports Betting Initiatives Fail",
-"url":"https://pechanga.net/story-p83802-1.htm",
-"tribes":"",
-"issues":"Sports betting; Elections & politics",
-"summary":""
-},
-{
-"story_id":83807,
-"date":"2026-11-05",
-"headline":"Rain Rock Casino Resort Hotel Selects QCI Resorts Platform",
-"url":"https://pechanga.net/story-p83807-1.htm",
-"tribes":"",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83815,
-"date":"2026-11-05",
-"headline":"SIGA to Launch New BetSIGA Online Gaming Platform",
-"url":"https://pechanga.net/story-p83815-1.htm",
-"tribes":"",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83821,
-"date":"2026-11-05",
-"headline":"Weather presents tough challenges for Southwest tribes",
-"url":"https://pechanga.net/story-p83821-1.htm",
-"tribes":"Navajo Nation",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83823,
-"date":"2026-11-05",
-"headline":"RUDDOCK: The Compact: Tribes Hold All The Cards In California",
-"url":"https://pechanga.net/story-p83823-1.htm",
-"tribes":"",
-"issues":"Gaming compacts; Sports betting",
-"summary":""
-},
-{
-"story_id":83825,
-"date":"2026-11-05",
-"headline":"Two Native American Women Break Political Barriers This Election",
-"url":"https://pechanga.net/story-p83825-1.htm",
-"tribes":"Pueblo of Laguna",
-"issues":"Elections & politics; Federal legislation & policy",
-"summary":""
-},
-{
-"story_id":83826,
-"date":"2026-11-05",
-"headline":"‘Mud Bogging’ to the Polls in Storm-Soaked Navajo Nation",
-"url":"https://pechanga.net/story-p83826-1.htm",
-"tribes":"Navajo Nation",
-"issues":"Elections & politics",
-"summary":""
-},
-{
-"story_id":83827,
-"date":"2026-11-05",
-"headline":"Democrat Ivan Posey Fends Off GOP Challenger To Represent Wind River Reservation",
-"url":"https://pechanga.net/story-p83827-1.htm",
-"tribes":"Eastern Shoshone Tribe",
-"issues":"Elections & politics",
-"summary":""
-},
-{
-"story_id":83828,
-"date":"2026-11-05",
-"headline":"Rare Nokota horses find a new home at the Standing Rock Sioux Reservation, a move to help ensure their future",
-"url":"https://pechanga.net/story-p83828-1.htm",
-"tribes":"Standing Rock Sioux Tribe",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83830,
-"date":"2026-11-05",
-"headline":"Thunder Valley Casino Resort hosts job fairs as it looks to fill 100+ positions. How to apply",
-"url":"https://pechanga.net/story-p83830-1.htm",
-"tribes":"United Auburn Indian Community",
-"issues":"Elections & politics",
-"summary":""
-},
-{
-"story_id":83831,
-"date":"2026-11-05",
-"headline":"Turning Stone Casino Restores ATMs After Cybersecurity Incident",
-"url":"https://pechanga.net/story-p83831-1.htm",
-"tribes":"Oneida Indian Nation",
-"issues":"",
-"summary":""
-},
-{
-"story_id":83838,
-"date":"2026-11-05",
-"headline":"Tina Abrams Elected First Woman President of Seneca Nation",
-"url":"https://pechanga.net/story-p83838-1.htm",
-"tribes":"Seneca Nation",
-"issues":"Culture, history & heritage; Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":83839,
-"date":"2026-11-05",
-"headline":"Colusa Indian Community Brings 519 Acres Into Federal Trust",
-"url":"https://pechanga.net/story-p83839-1.htm",
-"tribes":"",
-"issues":"Land, treaties & sacred sites; Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":83855,
-"date":"2026-11-05",
-"headline":"Sports Betting Made Simple: Step Up to the Counter at Potawatomi",
-"url":"https://pechanga.net/story-p83855-1.htm",
-"tribes":"",
-"issues":"Sports betting",
-"summary":""
-},
-{
-"story_id":83865,
-"date":"2026-11-05",
-"headline":"Seminole Hard Rock Hotel & Casino Tampa to open smoke-free area",
-"url":"https://pechanga.net/story-p83865-1.htm",
-"tribes":"Seminole Tribe of Florida",
-"issues":"Casinos & operations",
-"summary":""
-},
-{
 "story_id":83862,
 "date":"2026-11-06",
 "headline":"Kalshi Sports Contracts Banned On Two California Tribes’ Lands As Judge Issues Injunction",
@@ -3523,29 +3352,106 @@
 "date":"2026-12-04",
 "headline":"AGS Debuts Rakin’ Bacon! Ultra at Yaamava’",
 "url":"https://pechanga.net/ags-debuts-rakin-bacon-ultra-at-yaamava-p84962-177.htm",
-"category":"Tribal Gaming",
-"summary":"Yaamava' Resort & Casino hosts world premiere of Rakin' Bacon! Ultra Yaamava’ Resort & Casino at San Manuel partnered with AGS to host the world premiere of Rakin’ Bacon! Ultra, the newest addition to the Rakin’ Bacon! slot series. Represen",
 "tribes":"San Manuel Band of Mission Indians",
-"issues":"Casinos & operations"
+"issues":"Casinos & operations",
+"summary":"Yaamava' Resort & Casino hosts world premiere of Rakin' Bacon! Ultra Yaamava’ Resort & Casino at San Manuel partnered with AGS to host the world premiere of Rakin’ Bacon! Ultra, the newest addition to the Rakin’ Bacon! slot series. Represen"
 },
 {
 "story_id":84983,
 "date":"2026-12-04",
 "headline":"BAAJA: NCAI looks to next Congress to address tribal concerns over permitting law",
 "url":"https://pechanga.net/baaja-ncai-looks-to-next-congress-to-address-tribal-concerns-over-permitting-law-p84983-213.htm",
-"category":"Tribal Gaming",
-"summary":"Tribal leaders oppose new federal law undermining sovereignty The National Congress of American Indians has begun discussions with congressional allies about addressing provisions of a newly enacted federal permitting law that tribal leader",
 "tribes":"",
-"issues":"Federal legislation & policy; Sovereignty & jurisdiction"
+"issues":"Federal legislation & policy; Sovereignty & jurisdiction",
+"summary":"Tribal leaders oppose new federal law undermining sovereignty The National Congress of American Indians has begun discussions with congressional allies about addressing provisions of a newly enacted federal permitting law that tribal leader"
 },
 {
 "story_id":84984,
 "date":"2026-12-04",
 "headline":"MHA Nation Chairman Confirms FBI Fraud Probe at North Dakota Casino",
 "url":"https://pechanga.net/mha-nation-chairman-confirms-fbi-fraud-probe-at-north-dakota-casino-p84984-223.htm",
-"category":"Tribal Gaming",
-"summary":"FBI investigates suspected fraud at 4 Bears Casino in North Dakota The FBI is investigating suspected fraud at North Dakota’s 4 Bears Casino & Lodge, according to the newly elected chairman of the Mandan, Hidatsa and Arikara Nation, also kn",
 "tribes":"MHA Nation (Three Affiliated Tribes)",
-"issues":"Casinos & operations; Tribal governance & leadership"
+"issues":"Casinos & operations; Tribal governance & leadership",
+"summary":"FBI investigates suspected fraud at 4 Bears Casino in North Dakota The FBI is investigating suspected fraud at North Dakota’s 4 Bears Casino & Lodge, according to the newly elected chairman of the Mandan, Hidatsa and Arikara Nation, also kn"
+},
+{
+"story_id":84989,
+"date":"2026-12-05",
+"headline":"Native American groups said they feel betrayed by Sen. Martin Heinrich over permitting bill",
+"url":"https://pechanga.net/native-american-groups-said-they-feel-betrayed-by-sen-martin-heinrich-over-permitting-bill-p84989-213.htm",
+"category":"Tribal Gaming",
+"summary":"Native American groups feel betrayed by Sen. Heinrich over permitting bill Native American groups that opposed the Bipartisan American Affordability and Jobs Act said they feel betrayed by Sen. Martin Heinrich, a New Mexico Democrat who hel",
+"tribes":"",
+"issues":"Federal legislation & policy; Economic development & finance"
+},
+{
+"story_id":84990,
+"date":"2026-12-05",
+"headline":"John Wayne Mocked Native Land Rights. His Name Is Now Removed From Orange County Airport",
+"url":"https://pechanga.net/john-wayne-mocked-native-land-rights-his-name-is-now-removed-from-orange-county-airport-p84990-255.htm",
+"category":"Tribal Gaming",
+"summary":"‘Smoke Signals’ Mocked John Wayne’s Hollywood Image. Now California Airport Drops His Name On Tuesday, John Wayne Airport in Santa Ana, California, was renamed Orange County Airport, restoring its original name. The Orange County Board of S",
+"tribes":"",
+"issues":""
+},
+{
+"story_id":84991,
+"date":"2026-12-05",
+"headline":"Cowlitz Tribe plans 6,400-seat entertainment venue at ilani",
+"url":"https://pechanga.net/cowlitz-tribe-plans-seat-entertainment-venue-at-ilani-p84991-274.htm",
+"category":"Tribal Gaming",
+"summary":"Cowlitz Indian Tribe to expand ilani Casino Resort with new 6,400-seat venue The Cowlitz Indian Tribe plans to expand its ilani Casino Resort in Ridgefield, Wash., with a new 6,400-seat entertainment venue expected to open in early 2029.",
+"tribes":"Cowlitz Indian Tribe",
+"issues":"Casinos & operations"
+},
+{
+"story_id":84992,
+"date":"2026-12-05",
+"headline":"Tohono O’odham tribe pushes back against planned border wall",
+"url":"https://pechanga.net/tohono-oodham-tribe-pushes-back-against-planned-border-wall-p84992-255.htm",
+"category":"Tribal Gaming",
+"summary":"Nation asks federal appeals court to stop the Department of Homeland Security from pushing ahead with project Tohono O’odham leaders took their fight against a planned border wall to a federal appeals court this week arguing the Trump admin",
+"tribes":"Tohono O'odham Nation",
+"issues":"Courts & lawsuits; Land, treaties & sacred sites"
+},
+{
+"story_id":84993,
+"date":"2026-12-05",
+"headline":"COLUMN: Lumbee Casino Vote Returns Despite June ‘No’; Here’s Why It Should Fail Again",
+"url":"https://pechanga.net/column-lumbee-casino-vote-returns-despite-june-no-heres-why-it-should-fail-again-p84993-177.htm",
+"category":"Tribal Gaming",
+"summary":"Lumbee Tribal Council sets second casino vote despite June rejection Lumbee Indians are now a federally recognized tribe. In June 2026, its enrolled members voted down a casino on Interstate 95 just north of South Carolina, 62% to 38%. Desp",
+"tribes":"Lumbee Tribe",
+"issues":"Casinos & operations; Elections & politics"
+},
+{
+"story_id":84994,
+"date":"2026-12-05",
+"headline":"Kalshi Has Until Dec. 7 To Block Sports Bets on New Mexico Tribal Lands",
+"url":"https://pechanga.net/kalshi-has-until-dec-to-block-sports-bets-on-new-mexico-tribal-lands-p84994-302.htm",
+"category":"Tribal Gaming",
+"summary":"Kalshi ordered to stop sports bets on tribal lands by Dec 7 A federal judge ordered online prediction-market company Kalshi to stop offering sports bets on four tribal lands by Dec. 7, siding with tribal governments in the Kalshi New Mexico",
+"tribes":"",
+"issues":"Prediction markets; Sports betting"
+},
+{
+"story_id":84995,
+"date":"2026-12-05",
+"headline":"Wind Creek Bethlehem player loses poker game — and ends up winning record-breaking jackpot",
+"url":"https://pechanga.net/wind-creek-bethlehem-player-loses-poker-game-and-ends-up-winning-recordbreaking-jackpot-p84995-241.htm",
+"category":"Tribal Gaming",
+"summary":"Record-breaking Bad Beat Jackpot won at Wind Creek Bethlehem A player made Wind Creek Bethlehem history by winning a record-breaking “Bad Beat Jackpot” at the casino.",
+"tribes":"Poarch Band of Creek Indians",
+"issues":"Casinos & operations; Culture, history & heritage"
+},
+{
+"story_id":84998,
+"date":"2026-12-05",
+"headline":"Poarch Creek Indians: Doing our part for Alabama",
+"url":"https://pechanga.net/poarch-creek-indians-doing-our-part-for-alabama-p84998-177.htm",
+"category":"Tribal Gaming",
+"summary":"Poarch Creek Indians drive Alabama's economy with 4000+ jobs and $4.1 billion impact You might not realize it as you’re driving past, but just off of I-65, almost two hours south of Montgomery, sits one of the economic engines keeping Alaba",
+"tribes":"Poarch Band of Creek Indians",
+"issues":"Economic development & finance"
 }
 ]
