@@ -137,12 +137,13 @@
  {
   "case": "Louisiana v. prediction markets / CFTC v. Louisiana",
   "jurisdiction": "Louisiana",
-  "court": "State court and federal court",
+  "court": "E.D. La. (removed from Tangipahoa Parish state court) and federal court",
   "type": "State vs. federal",
   "latest_action": "Kalshi dropped its own federal suit and moved to join the CFTC's case against Louisiana; the state court order keeping 10 operators out of Louisiana remains in place",
   "date": "2026-11-18",
   "leaning": "States",
-  "next_step": "State-court preliminary injunction hearing Nov 30"
+  "next_step": "Federal ruling on Louisiana's emergency motion to send its enforcement case back to state court",
+  "source_url": "https://www.legalsportsreport.com/287560/louisiana-prediction-market-battle-ramps-up-as-operators-cftc-strike-quickly/"
  },
  {
   "case": "Arkansas v. Kalshi / CFTC v. Arkansas",
