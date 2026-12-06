@@ -160,11 +160,11 @@
   "jurisdiction": "Utah",
   "court": "Utah state court and federal court",
   "type": "State vs. federal",
-  "latest_action": "Kalshi halted new trading in Utah (Nov 23); on Nov 24 Third District Judge Todd Hilbig granted Utah's motion to dismiss the 14 criminal charges against Kalshi and its founders without prejudice (the state may refile if Kalshi resumes trading), cancelling the founders' scheduled court appearance. Utah's civil suit and the CFTC's federal case continue",
-  "date": "2026-11-24",
+  "latest_action": "On Dec 4 U.S. District Judge Robert Shelby denied the CFTC's request for a temporary restraining order to halt Utah's civil enforcement case against Kalshi, finding the CFTC unlikely to show the Commodity Exchange Act preempts Utah's anti-gambling laws. Utah earlier dismissed its criminal charges against Kalshi and its founders without prejudice after Kalshi halted Utah trading (Nov 23)",
+  "date": "2026-12-04",
   "leaning": "States",
-  "next_step": "Ruling on the CFTC's request to halt Utah's cases",
-  "source_url": "https://www.fox13now.com/news/politics/utah-dismisses-criminal-charges-against-kalshi-after-site-blocks-state-users"
+  "next_step": "CFTC may appeal to the Tenth Circuit; Utah's civil suit proceeds; Kalshi's appeal of Shelby's earlier ruling pending at the Tenth Circuit",
+  "source_url": "https://www.fox13now.com/news/politics/judge-rules-against-trump-administration-on-utahs-kalshi-crackdown"
  },
  {
   "case": "New York v. Kalshi / CFTC v. New York",
