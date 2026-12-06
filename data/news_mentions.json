@@ -1,278 +1,5 @@
 [
 {
-"story_id":83862,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Blue Lake Rancheria",
-"state":"CA"
-},
-{
-"story_id":83862,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Chicken Ranch Rancheria of Me-Wuk Indians",
-"state":"CA"
-},
-{
-"story_id":83862,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83862,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83874,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":83874,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83875,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":83875,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83876,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":83876,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83877,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Public safety & justice",
-"state":""
-},
-{
-"story_id":83877,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83878,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Tohono O'odham Nation",
-"state":"AZ"
-},
-{
-"story_id":83878,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83878,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83879,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83879,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83880,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Gila River Indian Community",
-"state":"AZ"
-},
-{
-"story_id":83880,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83881,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83881,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"White Earth Nation",
-"state":"MN"
-},
-{
-"story_id":83881,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83882,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83883,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":83883,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83883,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83884,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Mohegan Tribe",
-"state":"CT"
-},
-{
-"story_id":83884,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83885,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83885,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83890,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":83895,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Confederated Tribes of Warm Springs",
-"state":"OR"
-},
-{
-"story_id":83895,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83897,
-"date":"2026-11-06",
-"kind":"Tribe",
-"name":"Mohegan Tribe",
-"state":"CT"
-},
-{
-"story_id":83897,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83905,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83905,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83924,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83924,
-"date":"2026-11-06",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
 "story_id":83896,
 "date":"2026-11-07",
 "kind":"Tribe",
@@ -5926,6 +5653,139 @@
 "date":"2026-12-05",
 "kind":"Issue",
 "name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85005,
+"date":"2026-12-06",
+"kind":"Tribe",
+"name":"Pit River Tribe",
+"state":"CA"
+},
+{
+"story_id":85005,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85005,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85007,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85007,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85008,
+"date":"2026-12-06",
+"kind":"Tribe",
+"name":"Blue Lake Rancheria",
+"state":"CA"
+},
+{
+"story_id":85008,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85008,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85009,
+"date":"2026-12-06",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85009,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85009,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85010,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85010,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85011,
+"date":"2026-12-06",
+"kind":"Tribe",
+"name":"Sault Ste. Marie Tribe of Chippewa Indians",
+"state":"MI"
+},
+{
+"story_id":85011,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85011,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85012,
+"date":"2026-12-06",
+"kind":"Tribe",
+"name":"Upper Sioux Community",
+"state":"MN"
+},
+{
+"story_id":85012,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85012,
+"date":"2026-12-06",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
