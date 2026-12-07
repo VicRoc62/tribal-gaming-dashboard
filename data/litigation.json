@@ -129,10 +129,11 @@
   "jurisdiction": "New Jersey",
   "court": "3rd Cir. / U.S. Supreme Court",
   "type": "State regulation",
-  "latest_action": "2–1 Third Circuit panel accepted Kalshi's preemption argument — the only circuit to do so; New Jersey petitioned the Supreme Court",
-  "date": "2026-04-06",
+  "latest_action": "On Dec 7 Kalshi filed its brief opposing New Jersey's Supreme Court petition (No. 26-299), arguing review is premature while lower courts assess the CFTC's new event-contract rules; the 2–1 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
+  "date": "2026-12-07",
   "leaning": "Kalshi",
-  "next_step": "Kalshi's response to the Supreme Court petition due Dec 7"
+  "next_step": "New Jersey may reply; the Court will then distribute the petition for conference",
+  "source_url": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case"
  },
  {
   "case": "Louisiana v. prediction markets / CFTC v. Louisiana",
