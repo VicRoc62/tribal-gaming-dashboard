@@ -5551,13 +5551,6 @@
 "state":""
 },
 {
-"story_id":85017,
-"date":"2026-12-07",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
 "story_id":85018,
 "date":"2026-12-07",
 "kind":"Issue",
@@ -5604,6 +5597,62 @@
 "date":"2026-12-07",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85036,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Navajo Nation",
+"state":"AZ/NM/UT"
+},
+{
+"story_id":85036,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85036,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85045,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Nisqually Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85045,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85045,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85056,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85056,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Federal legislation & policy",
 "state":""
 }
 ]

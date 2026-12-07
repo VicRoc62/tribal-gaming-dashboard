@@ -3181,59 +3181,83 @@
 "date":"2026-12-07",
 "headline":"Tribal leaders worry BAAJA will threaten sovereignty in federal projects",
 "url":"https://pechanga.net/tribal-leaders-worry-baaja-will-threaten-sovereignty-in-federal-projects-p85016-281.htm",
-"category":"Tribal Gaming",
-"summary":"The Nottawaseppi Huron Band of the Potawatomi is against the bill, worried it will hinder their input on federally funded projects impacting cultural sites. The Bipartisan American Affordability and Jobs Act of 2026 is now law, but tribal l",
 "tribes":"Nottawaseppi Huron Band of the Potawatomi",
-"issues":"Federal legislation & policy; Economic development & finance"
+"issues":"Federal legislation & policy; Economic development & finance",
+"summary":"The Nottawaseppi Huron Band of the Potawatomi is against the bill, worried it will hinder their input on federally funded projects impacting cultural sites. The Bipartisan American Affordability and Jobs Act of 2026 is now law, but tribal l"
 },
 {
 "story_id":85017,
 "date":"2026-12-07",
 "headline":"Hopi leaders worry federal permitting overhaul could threaten Chaco Canyon and other ancestral sites",
 "url":"https://pechanga.net/hopi-leaders-worry-federal-permitting-overhaul-could-threaten-chaco-canyon-and-other-ancestral-sites-p85017-281.htm",
-"category":"Tribal Gaming",
-"summary":"Hopi leaders worry federal permitting overhaul threatens Chaco Canyon Several Southwestern tribes worry a major federal permitting overhaul signed into law by President Trump on Thursday could limit their consultation on projects and threat",
 "tribes":"Hopi Tribe",
-"issues":"Land, treaties & sacred sites; Culture, history & heritage"
+"issues":"Land, treaties & sacred sites",
+"summary":"Hopi leaders worry federal permitting overhaul threatens Chaco Canyon Several Southwestern tribes worry a major federal permitting overhaul signed into law by President Trump on Thursday could limit their consultation on projects and threat"
 },
 {
 "story_id":85018,
 "date":"2026-12-07",
 "headline":"Trump administration faces lawsuit over approved 8,500-acre Nevada gold mine on tribal land",
 "url":"https://pechanga.net/trump-administration-faces-lawsuit-over-approved-acre-nevada-gold-mine-on-tribal-land-p85018-255.htm",
-"category":"Tribal Gaming",
-"summary":"Lawsuit filed over Nevada mine's potential harm to wildlife and water An 8,500-acre mine planned for northeastern Nevada faces a lawsuit from conservation and Tribal groups over potential harms to wildlife, water, and a landscape sacred to ",
 "tribes":"",
-"issues":"Courts & lawsuits; Land, treaties & sacred sites"
+"issues":"Courts & lawsuits; Land, treaties & sacred sites",
+"summary":"Lawsuit filed over Nevada mine's potential harm to wildlife and water An 8,500-acre mine planned for northeastern Nevada faces a lawsuit from conservation and Tribal groups over potential harms to wildlife, water, and a landscape sacred to "
 },
 {
 "story_id":85019,
 "date":"2026-12-07",
 "headline":"Brea councilmember censured over email reponse to tribal attorney’s demand letter",
 "url":"https://pechanga.net/brea-councilmember-censured-over-email-reponse-to-tribal-attorneys-demand-letter-p85019-213.htm",
-"category":"Tribal Gaming",
-"summary":"Brea City Council censures member for violating protocols The Brea City Council censured a colleague on Tuesday for the first time in the city’s 109-year history.",
 "tribes":"",
-"issues":"Culture, history & heritage"
+"issues":"Culture, history & heritage",
+"summary":"Brea City Council censures member for violating protocols The Brea City Council censured a colleague on Tuesday for the first time in the city’s 109-year history."
 },
 {
 "story_id":85020,
 "date":"2026-12-07",
 "headline":"Osage Nation bill proposal would pause data center development on tribal land",
 "url":"https://pechanga.net/osage-nation-bill-proposal-would-pause-data-center-development-on-tribal-land-p85020-255.htm",
-"category":"Tribal Gaming",
-"summary":"Osage Nation proposes moratorium on data center development Three members of the Osage Nation Congress filed paperwork Dec. 2 announcing plans to introduce a bill Dec. 7 that would place a moratorium on data center development on tribal lan",
 "tribes":"Osage Nation",
-"issues":"Federal legislation & policy"
+"issues":"Federal legislation & policy",
+"summary":"Osage Nation proposes moratorium on data center development Three members of the Osage Nation Congress filed paperwork Dec. 2 announcing plans to introduce a bill Dec. 7 that would place a moratorium on data center development on tribal lan"
 },
 {
 "story_id":85034,
 "date":"2026-12-07",
 "headline":"Sandia Resort and Casino makes single largest toy donation in New Mexico",
 "url":"https://pechanga.net/sandia-resort-and-casino-makes-single-largest-toy-donation-in-new-mexico-p85034-224.htm",
-"category":"Tribal Gaming",
-"summary":"Sandia Resort breaks record with 5,100 toys donated to Toys for Tots Santa’s helpers had their hands full Sunday morning at Sandia Resort and Casino as they packed up the single largest toy collection in New Mexico as part of the Marine Cor",
 "tribes":"Pueblo of Sandia",
-"issues":"Casinos & operations"
+"issues":"Casinos & operations",
+"summary":"Sandia Resort breaks record with 5,100 toys donated to Toys for Tots Santa’s helpers had their hands full Sunday morning at Sandia Resort and Casino as they packed up the single largest toy collection in New Mexico as part of the Marine Cor"
+},
+{
+"story_id":85036,
+"date":"2026-12-07",
+"headline":"BAAJA: Native American groups ‘betrayed,’ ‘disappointed’ over permitting bill passage",
+"url":"https://pechanga.net/baaja-native-american-groups-betrayed-disappointed-over-permitting-bill-passage-p85036-213.htm",
+"category":"Tribal Gaming",
+"summary":"Tribal sovereignty threatened by new bill After organizing a protest in Reno and raising enough funds to fly directly to the nation’s capital, Beverly Harry told lawmakers that a vote for the Trump-backed permitting reform bill would severe",
+"tribes":"Navajo Nation",
+"issues":"Federal legislation & policy; Elections & politics"
+},
+{
+"story_id":85045,
+"date":"2026-12-07",
+"headline":"Nisqually Red Wind Casino Breaks Ground on Expansion",
+"url":"https://pechanga.net/nisqually-red-wind-casino-breaks-ground-on-expansion-p85045-252.htm",
+"category":"Tribal Gaming",
+"summary":"Nisqually Red Wind Casino breaks ground on major expansion project Nisqually Red Wind Casino has broken ground on Phase 1 of a major expansion project, marking a milestone in the Nisqually Indian Tribe’s continued investment in economic dev",
+"tribes":"Nisqually Indian Tribe",
+"issues":"Casinos & operations; Economic development & finance"
+},
+{
+"story_id":85056,
+"date":"2026-12-07",
+"headline":"AGA Blasts CFTC Rule On Prediction Market Contracts",
+"url":"https://pechanga.net/aga-blasts-cftc-rule-on-prediction-market-contracts-p85056-304.htm",
+"category":"Prediction Markets",
+"summary":"CFTC's new rule on sports event contracts sparks controversy The American Gaming Association accused Commodity Futures Trading Commission Chairman Michael Selig of lying to Congress after the agency finalized a rule that leaves the door ope",
+"tribes":"",
+"issues":"Prediction markets; Federal legislation & policy"
 }
 ]
