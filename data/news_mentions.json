@@ -1,271 +1,5 @@
 [
 {
-"story_id":83896,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Blue Lake Rancheria",
-"state":"CA"
-},
-{
-"story_id":83896,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Chicken Ranch Rancheria of Me-Wuk Indians",
-"state":"CA"
-},
-{
-"story_id":83896,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Ho-Chunk Nation",
-"state":"WI"
-},
-{
-"story_id":83896,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83896,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83901,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83901,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83932,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":83932,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Alabama-Quassarte Tribal Town",
-"state":"OK"
-},
-{
-"story_id":83932,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83932,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83939,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":83939,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83940,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Mohegan Tribe",
-"state":"CT"
-},
-{
-"story_id":83940,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83941,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83942,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Spirit Lake Nation",
-"state":"ND"
-},
-{
-"story_id":83942,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Sisseton Wahpeton Oyate",
-"state":"SD"
-},
-{
-"story_id":83943,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Public safety & justice",
-"state":""
-},
-{
-"story_id":83943,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83944,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Snoqualmie Indian Tribe",
-"state":"WA"
-},
-{
-"story_id":83944,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":83945,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83945,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83946,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Northern Cheyenne Tribe",
-"state":"MT"
-},
-{
-"story_id":83947,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Blue Lake Rancheria",
-"state":"CA"
-},
-{
-"story_id":83947,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83947,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83948,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":83948,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83948,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83949,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":83949,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83950,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":83950,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":83950,
-"date":"2026-11-07",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":83950,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83950,
-"date":"2026-11-07",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":83955,
 "date":"2026-11-08",
 "kind":"Tribe",
@@ -5779,6 +5513,97 @@
 "date":"2026-12-06",
 "kind":"Issue",
 "name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85016,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Nottawaseppi Huron Band of the Potawatomi",
+"state":"MI"
+},
+{
+"story_id":85016,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85016,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85017,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Hopi Tribe",
+"state":"AZ"
+},
+{
+"story_id":85017,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85017,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85018,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85018,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85019,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85020,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Osage Nation",
+"state":"OK"
+},
+{
+"story_id":85020,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85034,
+"date":"2026-12-07",
+"kind":"Tribe",
+"name":"Pueblo of Sandia",
+"state":"NM"
+},
+{
+"story_id":85034,
+"date":"2026-12-07",
+"kind":"Issue",
+"name":"Casinos & operations",
 "state":""
 }
 ]
