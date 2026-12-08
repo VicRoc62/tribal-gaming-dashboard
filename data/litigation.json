@@ -115,6 +115,17 @@
   "source_url": "https://cdcgaming.com/u-s-appeals-court-denies-kalshis-petition-for-rehearing-in-nevada-case/"
  },
  {
+  "case": "Crypto.com (North American Derivatives Exchange) v. Nevada",
+  "jurisdiction": "Nevada",
+  "court": "U.S. Supreme Court No. 26-344 / 9th Cir. No. 25-7187",
+  "type": "State regulation",
+  "latest_action": "On Dec 7 Nevada's state respondents filed their brief agreeing the Supreme Court should grant Crypto.com's petition to review the Ninth Circuit's Aug 28 ruling for Nevada; amicus briefs were filed the same day by Ohio with 33 other states and D.C., Indian tribes and tribal organizations, the American Gaming Association, gaming regulators and former CFTC Chairman Gary Gensler, while the Nevada Resort Association filed in opposition",
+  "date": "2026-12-07",
+  "leaning": "States",
+  "next_step": "Crypto.com may reply; the Court will then distribute the petition for conference",
+  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-344.html"
+ },
+ {
   "case": "Kalshi v. Michigan",
   "jurisdiction": "Michigan",
   "court": "Michigan state court / 6th Cir.",
