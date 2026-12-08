@@ -1,40 +1,5 @@
 [
 {
-"story_id":83955,
-"date":"2026-11-08",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":83955,
-"date":"2026-11-08",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83955,
-"date":"2026-11-08",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":83956,
-"date":"2026-11-08",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83956,
-"date":"2026-11-08",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
 "story_id":83958,
 "date":"2026-11-09",
 "kind":"Issue",
@@ -5602,13 +5567,6 @@
 {
 "story_id":85036,
 "date":"2026-12-07",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":85036,
-"date":"2026-12-07",
 "kind":"Issue",
 "name":"Federal legislation & policy",
 "state":""
@@ -5642,17 +5600,157 @@
 "state":""
 },
 {
-"story_id":85056,
-"date":"2026-12-07",
+"story_id":85071,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Osage Nation",
+"state":"OK"
+},
+{
+"story_id":85071,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85071,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85072,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85072,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85072,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85075,
+"date":"2026-12-08",
 "kind":"Issue",
 "name":"Prediction markets",
 "state":""
 },
 {
-"story_id":85056,
-"date":"2026-12-07",
+"story_id":85075,
+"date":"2026-12-08",
 "kind":"Issue",
-"name":"Federal legislation & policy",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85076,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85077,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85078,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Federal recognition",
+"state":""
+},
+{
+"story_id":85078,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85080,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Comanche Nation",
+"state":"OK"
+},
+{
+"story_id":85080,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85082,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":85082,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85082,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85083,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Catawba Indian Nation",
+"state":"SC/NC"
+},
+{
+"story_id":85083,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85083,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85084,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Navajo Nation",
+"state":"AZ/NM/UT"
+},
+{
+"story_id":85084,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
