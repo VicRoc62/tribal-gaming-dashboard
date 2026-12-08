@@ -5610,13 +5610,6 @@
 "story_id":85071,
 "date":"2026-12-08",
 "kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":85071,
-"date":"2026-12-08",
-"kind":"Issue",
 "name":"Federal legislation & policy",
 "state":""
 },
@@ -5635,13 +5628,6 @@
 "state":""
 },
 {
-"story_id":85072,
-"date":"2026-12-08",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
 "story_id":85075,
 "date":"2026-12-08",
 "kind":"Issue",
@@ -5653,13 +5639,6 @@
 "date":"2026-12-08",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":85076,
-"date":"2026-12-08",
-"kind":"Issue",
-"name":"Elections & politics",
 "state":""
 },
 {
@@ -5712,13 +5691,6 @@
 "state":""
 },
 {
-"story_id":85082,
-"date":"2026-12-08",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85083,
 "date":"2026-12-08",
 "kind":"Tribe",
@@ -5736,7 +5708,7 @@
 "story_id":85083,
 "date":"2026-12-08",
 "kind":"Issue",
-"name":"Sovereignty & jurisdiction",
+"name":"Casinos & operations",
 "state":""
 },
 {
@@ -5751,6 +5723,48 @@
 "date":"2026-12-08",
 "kind":"Issue",
 "name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85093,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Cheyenne and Arapaho Tribes",
+"state":"OK"
+},
+{
+"story_id":85093,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85093,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85109,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Mashpee Wampanoag Tribe",
+"state":"MA"
+},
+{
+"story_id":85109,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85109,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
 "state":""
 }
 ]
