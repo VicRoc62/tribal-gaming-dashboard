@@ -33,12 +33,13 @@
  {
   "case": "Ho-Chunk Nation v. Kalshi",
   "jurisdiction": "Wisconsin",
-  "court": "W.D. Wis. / 7th Cir. No. 26-8020",
+  "court": "W.D. Wis. / 7th Cir. No. 26-3339",
   "type": "Tribal",
-  "latest_action": "Seventh Circuit accepted Kalshi's interlocutory appeal of ruling that the IGRA claim can proceed; district case stayed",
-  "date": "2026-10-27",
+  "latest_action": "Seventh Circuit accepted Kalshi's interlocutory appeal of the ruling that the IGRA claim can proceed and docketed it as No. 26-3339 (Nov 10); district case stayed",
+  "date": "2026-11-10",
   "leaning": "Pending",
-  "next_step": "Seventh Circuit briefing and argument"
+  "next_step": "Kalshi's opening brief due Dec 21",
+  "source_url": "https://dockets.justia.com/docket/circuit-courts/ca7/26-3339"
  },
  {
   "case": "Mescalero Apache et al. v. Kalshi",
@@ -48,7 +49,7 @@
   "latest_action": "Preliminary injunction granted barring Kalshi sports contracts on the lands of the Mescalero Apache Tribe and the Pueblos of Isleta, Pojoaque and Sandia; Kalshi's motion to dismiss denied",
   "date": "2026-11-23",
   "leaning": "Tribes",
-  "next_step": "Kalshi must block its sports markets on the tribes' lands within 14 days (by Dec 7)",
+  "next_step": "Kalshi's 14-day compliance period ran through Dec 7; watch for any Tenth Circuit appeal or stay request",
   "source_url": "https://www.legalsportsreport.com/288495/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-land/"
  },
  {
@@ -140,11 +141,11 @@
   "jurisdiction": "Louisiana",
   "court": "E.D. La. (removed from Tangipahoa Parish state court) and federal court",
   "type": "State vs. federal",
-  "latest_action": "Kalshi dropped its own federal suit and moved to join the CFTC's case against Louisiana; the state court order keeping 10 operators out of Louisiana remains in place",
-  "date": "2026-11-18",
+  "latest_action": "On Dec 1 U.S. District Judge Lance Africk ordered briefing on whether he must decide Louisiana's motion to send its enforcement case back to Tangipahoa Parish state court before ruling on requests to lift the state temporary restraining order; final briefs are due Jan 14. Kalshi has moved to join the CFTC's case against Louisiana, and the state court order keeping 10 operators out of Louisiana remains in place",
+  "date": "2026-12-01",
   "leaning": "States",
-  "next_step": "Federal ruling on Louisiana's emergency motion to send its enforcement case back to state court",
-  "source_url": "https://www.legalsportsreport.com/287560/louisiana-prediction-market-battle-ramps-up-as-operators-cftc-strike-quickly/"
+  "next_step": "Briefing on remand closes Jan 14; a hearing on temporary relief is not expected before January or February 2027",
+  "source_url": "https://www.covers.com/industry/louisiana-prediction-market-fight-2027-hearing-december-3-2026"
  },
  {
   "case": "Kalshi, Crypto.com, Novig, Underdog, Polymarket US & Robinhood v. Missouri (Hanaway)",
@@ -186,7 +187,7 @@
   "latest_action": "Justice Melissa Crane issued a partial temporary restraining order barring Kalshi from offering sports event contracts to users under 21 in New York, deferring the Attorney General's request for broader restrictions; she had earlier declined to halt Kalshi statewide, and on Nov 20 a federal judge rejected the CFTC's second emergency bid to stop New York's case",
   "date": "2026-12-01",
   "leaning": "Kalshi",
-  "next_step": "State preliminary injunction hearing in early January 2027",
+  "next_step": "State preliminary injunction hearing Jan 8, 2027",
   "source_url": "https://whbl.com/2026/12/01/new-york-ag-says-court-bars-kalshi-from-offering-sports-bets-to-user-under-21"
  },
  {

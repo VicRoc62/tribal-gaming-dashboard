@@ -1,27 +1,19 @@
 [
  {
-  "sort_date": "2026-12-07",
-  "when": "Dec 7",
-  "event": "Kalshi's response due to New Jersey's Supreme Court petition",
-  "jurisdiction": "U.S. Supreme Court",
-  "type": "Court",
-  "related": "KalshiEX v. Flaherty (New Jersey)"
- },
- {
-  "sort_date": "2026-12-07",
-  "when": "Dec 7",
-  "event": "Kalshi compliance deadline under New Mexico tribal injunction",
-  "jurisdiction": "New Mexico",
-  "type": "Court",
-  "related": "Mescalero Apache et al. v. Kalshi"
- },
- {
   "sort_date": "2026-12-17",
   "when": "Dec 17",
   "event": "New York subpoena-enforcement hearing",
   "jurisdiction": "New York",
   "type": "Court",
   "related": "Kalshi v. New York"
+ },
+ {
+  "sort_date": "2026-12-21",
+  "when": "Dec 21",
+  "event": "Kalshi's opening brief due in Ho-Chunk Nation appeal",
+  "jurisdiction": "7th Circuit",
+  "type": "Court",
+  "related": "Ho-Chunk Nation v. Kalshi"
  },
  {
   "sort_date": "2027-01-01",
@@ -32,12 +24,20 @@
   "related": "North Carolina prediction market tax (6%)"
  },
  {
-  "sort_date": "2027-01-04",
-  "when": "Early Jan",
+  "sort_date": "2027-01-08",
+  "when": "Jan 8",
   "event": "New York preliminary injunction hearing against Kalshi",
   "jurisdiction": "New York",
   "type": "Court",
   "related": "New York v. Kalshi / CFTC v. New York"
+ },
+ {
+  "sort_date": "2027-01-14",
+  "when": "Jan 14",
+  "event": "Final briefs due on Louisiana's remand motion",
+  "jurisdiction": "Louisiana",
+  "type": "Court",
+  "related": "Louisiana v. prediction markets / CFTC v. Louisiana"
  },
  {
   "sort_date": "2027-01-29",
