@@ -1,166 +1,5 @@
 [
 {
-"story_id":83958,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83958,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":83960,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":83960,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83961,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":83961,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":83961,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Alabama-Quassarte Tribal Town",
-"state":"OK"
-},
-{
-"story_id":83961,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83961,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83962,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"White Earth Nation",
-"state":"MN"
-},
-{
-"story_id":83962,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":83962,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":83963,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":83963,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":83964,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Blue Lake Rancheria",
-"state":"CA"
-},
-{
-"story_id":83964,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Chicken Ranch Rancheria of Me-Wuk Indians",
-"state":"CA"
-},
-{
-"story_id":83964,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":83964,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":83980,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Yocha Dehe Wintun Nation",
-"state":"CA"
-},
-{
-"story_id":83980,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84008,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84008,
-"date":"2026-11-09",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84012,
-"date":"2026-11-09",
-"kind":"Tribe",
-"name":"Pechanga Band of Indians",
-"state":"CA"
-},
-{
 "story_id":83991,
 "date":"2026-11-10",
 "kind":"Issue",
@@ -5728,13 +5567,6 @@
 {
 "story_id":85093,
 "date":"2026-12-08",
-"kind":"Tribe",
-"name":"Cheyenne and Arapaho Tribes",
-"state":"OK"
-},
-{
-"story_id":85093,
-"date":"2026-12-08",
 "kind":"Issue",
 "name":"Prediction markets",
 "state":""
@@ -5765,6 +5597,230 @@
 "date":"2026-12-08",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85122,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Catawba Indian Nation",
+"state":"SC/NC"
+},
+{
+"story_id":85122,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85122,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85123,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85123,
+"date":"2026-12-08",
+"kind":"Tribe",
+"name":"Cabazon Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85123,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85128,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85128,
+"date":"2026-12-08",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85126,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85126,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85127,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85127,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85129,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85130,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85130,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85131,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Shingle Springs Band of Miwok Indians",
+"state":"CA"
+},
+{
+"story_id":85131,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85131,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85132,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85132,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85133,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85133,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85133,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85135,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Cherokee Nation",
+"state":"OK"
+},
+{
+"story_id":85135,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85135,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Public safety & justice",
+"state":""
+},
+{
+"story_id":85136,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"United Auburn Indian Community",
+"state":"CA"
+},
+{
+"story_id":85136,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85142,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85143,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Grand Traverse Band of Ottawa and Chippewa Indians",
+"state":"MI"
+},
+{
+"story_id":85143,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85143,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]
