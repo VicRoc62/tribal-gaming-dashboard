@@ -191,6 +191,17 @@
   "source_url": "https://www.fox13now.com/news/politics/judge-rules-against-trump-administration-on-utahs-kalshi-crackdown"
  },
  {
+  "case": "Polymarket US (QCX) v. Utah (Brown)",
+  "jurisdiction": "Utah",
+  "court": "D. Utah",
+  "type": "State regulation",
+  "latest_action": "On Dec 8 Polymarket US sued Attorney General Derek Brown and other Utah officials in federal court after a Nov 10 cease-and-desist letter threatening criminal charges; the complaint argues prediction markets are protected speech under the First Amendment and also raises vagueness and Commodity Exchange Act preemption claims, seeking preliminary and permanent injunctions. Polymarket put Utah users in close-only mode on Dec 2",
+  "date": "2026-12-08",
+  "leaning": "Pending",
+  "next_step": "Utah's response; any ruling on injunctive relief",
+  "source_url": "https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/"
+ },
+ {
   "case": "New York v. Kalshi / CFTC v. New York",
   "jurisdiction": "New York",
   "court": "N.Y. Supreme Court (Manhattan) / S.D.N.Y.",
@@ -211,6 +222,17 @@
   "leaning": "Pending",
   "next_step": "Kalshi's response to the complaint",
   "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports"
+ },
+ {
+  "case": "Crypto.com (OG.com) & Underdog v. California (Bonta)",
+  "jurisdiction": "California",
+  "court": "S.D. Cal.",
+  "type": "State regulation",
+  "latest_action": "Days after the Attorney General sued Kalshi, Crypto.com's OG.com and Underdog filed separate federal suits against Attorney General Rob Bonta and the four members of the California Gambling Control Commission, asking the court to declare California's gambling laws preempted by the Commodity Exchange Act as applied to their CFTC-regulated markets and to permanently bar enforcement",
+  "date": "2026-12",
+  "leaning": "Pending",
+  "next_step": "California's response to the complaints",
+  "source_url": "https://cdcgaming.com/brief/underdog-og-com-sue-california-to-head-off-prediction-markets-crackdown/"
  },
  {
   "case": "United States (CFTC) v. Wisconsin",

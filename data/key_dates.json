@@ -1,5 +1,13 @@
 [
  {
+  "sort_date": "2026-12-14",
+  "when": "Dec 14",
+  "event": "New York City Council hearing on prediction markets; Kalshi, Polymarket, Coinbase, Gemini Titan and Novig to testify",
+  "jurisdiction": "New York City",
+  "type": "Policy",
+  "related": "New York City Council prediction market bills and oversight hearing"
+ },
+ {
   "sort_date": "2026-12-17",
   "when": "Dec 17",
   "event": "New York subpoena-enforcement hearing",
