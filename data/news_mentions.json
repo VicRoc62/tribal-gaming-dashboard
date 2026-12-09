@@ -5645,32 +5645,18 @@
 "story_id":85128,
 "date":"2026-12-08",
 "kind":"Issue",
-"name":"Prediction markets",
+"name":"Courts & lawsuits",
 "state":""
 },
 {
 "story_id":85128,
 "date":"2026-12-08",
 "kind":"Issue",
-"name":"Courts & lawsuits",
+"name":"Prediction markets",
 "state":""
 },
 {
 "story_id":85126,
-"date":"2026-12-09",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":85126,
-"date":"2026-12-09",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":85127,
 "date":"2026-12-09",
 "kind":"Issue",
 "name":"Federal legislation & policy",
@@ -5681,6 +5667,13 @@
 "date":"2026-12-09",
 "kind":"Issue",
 "name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85127,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Federal legislation & policy",
 "state":""
 },
 {
@@ -5716,13 +5709,6 @@
 "date":"2026-12-09",
 "kind":"Issue",
 "name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":85131,
-"date":"2026-12-09",
-"kind":"Issue",
-"name":"Federal legislation & policy",
 "state":""
 },
 {
@@ -5817,10 +5803,66 @@
 "state":""
 },
 {
-"story_id":85143,
+"story_id":85144,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Nisqually Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85144,
 "date":"2026-12-09",
 "kind":"Issue",
-"name":"Economic development & finance",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85167,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Poarch Band of Creek Indians",
+"state":"AL"
+},
+{
+"story_id":85167,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85174,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85174,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85177,
+"date":"2026-12-09",
+"kind":"Tribe",
+"name":"Mashpee Wampanoag Tribe",
+"state":"MA"
+},
+{
+"story_id":85177,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85177,
+"date":"2026-12-09",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
 "state":""
 }
 ]
