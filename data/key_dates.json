@@ -54,5 +54,13 @@
   "jurisdiction": "Federal",
   "type": "Policy",
   "related": "CFTC event contract reporting final rule"
+ },
+ {
+  "sort_date": "2027-02-08",
+  "when": "Feb 8",
+  "event": "CFTC prediction markets public-interest rule (Rule 40.11 framework) takes effect",
+  "jurisdiction": "Federal",
+  "type": "Policy",
+  "related": "CFTC Rule 40.11 event contracts framework"
  }
 ]
