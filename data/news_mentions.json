@@ -5624,13 +5624,6 @@
 "story_id":85190,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":85190,
-"date":"2026-12-10",
-"kind":"Issue",
 "name":"Elections & politics",
 "state":""
 },
@@ -5681,6 +5674,195 @@
 "date":"2026-12-10",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85200,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85200,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85204,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Seminole Tribe of Florida",
+"state":"FL"
+},
+{
+"story_id":85204,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85206,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85206,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85206,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85209,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85210,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Pamunkey Indian Tribe",
+"state":"VA"
+},
+{
+"story_id":85210,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85214,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Quapaw Nation",
+"state":"OK/AR"
+},
+{
+"story_id":85214,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":85214,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85217,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85217,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85218,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Elk Valley Rancheria",
+"state":"CA"
+},
+{
+"story_id":85218,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85218,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85221,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85221,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85222,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85222,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85228,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Kootenai Tribe of Idaho",
+"state":"ID"
+},
+{
+"story_id":85228,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85230,
+"date":"2026-12-10",
+"kind":"Tribe",
+"name":"Navajo Nation",
+"state":"AZ/NM/UT"
+},
+{
+"story_id":85231,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85231,
+"date":"2026-12-10",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]
