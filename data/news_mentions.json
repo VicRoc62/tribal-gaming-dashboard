@@ -1,285 +1,5 @@
 [
 {
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Ho-Chunk Nation",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Bad River Band of Lake Superior Chippewa",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Forest County Potawatomi Community",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Menominee Indian Tribe of Wisconsin",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Red Cliff Band of Lake Superior Chippewa",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Stockbridge-Munsee Community",
-"state":"WI"
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84046,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84048,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84048,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84060,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Fort Belknap Indian Community",
-"state":"MT"
-},
-{
-"story_id":84060,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84060,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84061,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Barona Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84061,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Viejas Band of Kumeyaay Indians",
-"state":"CA"
-},
-{
-"story_id":84061,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84061,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84062,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84063,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Santa Ynez Band of Chumash Indians",
-"state":"CA"
-},
-{
-"story_id":84063,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84064,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Mashpee Wampanoag Tribe",
-"state":"MA"
-},
-{
-"story_id":84064,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Wampanoag Nation",
-"state":"MA"
-},
-{
-"story_id":84065,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":84065,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Alabama-Quassarte Tribal Town",
-"state":"OK"
-},
-{
-"story_id":84065,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84065,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84071,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84071,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":84076,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Mescalero Apache Tribe",
-"state":"NM"
-},
-{
-"story_id":84076,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Pueblo of Isleta",
-"state":"NM"
-},
-{
-"story_id":84076,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Pueblo of Pojoaque",
-"state":"NM"
-},
-{
-"story_id":84076,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84076,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":84078,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":84079,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84079,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84080,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Gila River Indian Community",
-"state":"AZ"
-},
-{
-"story_id":84080,
-"date":"2026-11-11",
-"kind":"Tribe",
-"name":"Salt River Pima-Maricopa Indian Community",
-"state":"AZ"
-},
-{
-"story_id":84080,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84080,
-"date":"2026-11-11",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
 "story_id":84085,
 "date":"2026-11-12",
 "kind":"Tribe",
@@ -5715,14 +5435,14 @@
 "story_id":85206,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Elections & politics",
 "state":""
 },
 {
 "story_id":85206,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Casinos & operations",
 "state":""
 },
 {
@@ -5731,20 +5451,6 @@
 "kind":"Tribe",
 "name":"Mohegan Tribe",
 "state":"CT"
-},
-{
-"story_id":85210,
-"date":"2026-12-10",
-"kind":"Tribe",
-"name":"Pamunkey Indian Tribe",
-"state":"VA"
-},
-{
-"story_id":85210,
-"date":"2026-12-10",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
 },
 {
 "story_id":85214,
@@ -5757,14 +5463,14 @@
 "story_id":85214,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Sports betting",
+"name":"Casinos & operations",
 "state":""
 },
 {
 "story_id":85214,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Sports betting",
 "state":""
 },
 {
@@ -5778,7 +5484,7 @@
 "story_id":85217,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Economic development & finance",
 "state":""
 },
 {
@@ -5824,13 +5530,6 @@
 "state":""
 },
 {
-"story_id":85222,
-"date":"2026-12-10",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85228,
 "date":"2026-12-10",
 "kind":"Tribe",
@@ -5862,7 +5561,140 @@
 "story_id":85231,
 "date":"2026-12-10",
 "kind":"Issue",
-"name":"Economic development & finance",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85234,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85235,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Cherokee Nation",
+"state":"OK"
+},
+{
+"story_id":85235,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85236,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Pit River Tribe",
+"state":"CA"
+},
+{
+"story_id":85236,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85236,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85238,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Federal recognition",
+"state":""
+},
+{
+"story_id":85238,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85239,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Confederated Salish and Kootenai Tribes",
+"state":"MT"
+},
+{
+"story_id":85239,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85239,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85240,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85241,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85241,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85242,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85242,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85242,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85246,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Meskwaki Nation",
+"state":"IA"
+},
+{
+"story_id":85246,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Casinos & operations",
 "state":""
 }
 ]
