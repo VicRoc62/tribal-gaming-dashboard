@@ -5596,13 +5596,6 @@
 "story_id":85236,
 "date":"2026-12-11",
 "kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":85236,
-"date":"2026-12-11",
-"kind":"Issue",
 "name":"Federal legislation & policy",
 "state":""
 },
@@ -5692,6 +5685,76 @@
 },
 {
 "story_id":85246,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85253,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Shingle Springs Band of Miwok Indians",
+"state":"CA"
+},
+{
+"story_id":85253,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85255,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Catawba Indian Nation",
+"state":"SC/NC"
+},
+{
+"story_id":85255,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85255,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85255,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85256,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"Blue Lake Rancheria",
+"state":"CA"
+},
+{
+"story_id":85256,
+"date":"2026-12-11",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85275,
+"date":"2026-12-11",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85275,
 "date":"2026-12-11",
 "kind":"Issue",
 "name":"Casinos & operations",
