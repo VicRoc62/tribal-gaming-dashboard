@@ -224,6 +224,17 @@
   "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports"
  },
  {
+  "case": "Nebraska v. Kalshi",
+  "jurisdiction": "Nebraska",
+  "court": "Lancaster County District Court",
+  "type": "State regulation",
+  "latest_action": "Attorney General Mike Hilgers sued Kalshi, alleging its sports event contracts violate Nebraska's Racetrack Gaming Act (which allows sports wagering only in person at licensed racetracks) and state laws against promoting unlawful gambling, and that Kalshi lets customers as young as 18 trade sports contracts although Nebraska's minimum sports-betting age is 21; seeks temporary and permanent injunctions barring Kalshi from offering sports wagering and certain noncommercial-event contracts to people in Nebraska",
+  "date": "2026-12-11",
+  "leaning": "Pending",
+  "next_step": "Kalshi's response; any ruling on a temporary injunction",
+  "source_url": "https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska"
+ },
+ {
   "case": "Crypto.com (OG.com) & Underdog v. California (Bonta)",
   "jurisdiction": "California",
   "court": "S.D. Cal.",
