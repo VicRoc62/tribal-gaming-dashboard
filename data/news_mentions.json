@@ -5533,7 +5533,7 @@
 "story_id":85287,
 "date":"2026-12-12",
 "kind":"Issue",
-"name":"Sovereignty & jurisdiction",
+"name":"Economic development & finance",
 "state":""
 },
 {
@@ -5548,13 +5548,6 @@
 "date":"2026-12-12",
 "kind":"Issue",
 "name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":85288,
-"date":"2026-12-12",
-"kind":"Issue",
-"name":"Federal legislation & policy",
 "state":""
 },
 {
@@ -5625,13 +5618,6 @@
 "date":"2026-12-12",
 "kind":"Issue",
 "name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":85293,
-"date":"2026-12-12",
-"kind":"Issue",
-"name":"Economic development & finance",
 "state":""
 }
 ]
