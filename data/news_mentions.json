@@ -1,285 +1,5 @@
 [
 {
-"story_id":84085,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Kickapoo Traditional Tribe of Texas",
-"state":"TX"
-},
-{
-"story_id":84085,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":84085,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84091,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84091,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84093,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Muwekma Ohlone Tribe",
-"state":"CA"
-},
-{
-"story_id":84093,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84093,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Federal recognition",
-"state":""
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Northern Cheyenne Tribe",
-"state":"MT"
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Blackfeet Nation",
-"state":"MT"
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Confederated Salish and Kootenai Tribes",
-"state":"MT"
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Fort Peck Assiniboine and Sioux Tribes",
-"state":"MT"
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Oglala Sioux Tribe",
-"state":"SD"
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84094,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84095,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Quinault Indian Nation",
-"state":"WA"
-},
-{
-"story_id":84095,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84095,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84096,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Santa Ynez Band of Chumash Indians",
-"state":"CA"
-},
-{
-"story_id":84096,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84096,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84099,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Blue Lake Rancheria",
-"state":"CA"
-},
-{
-"story_id":84099,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Chicken Ranch Rancheria of Me-Wuk Indians",
-"state":"CA"
-},
-{
-"story_id":84099,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84099,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84120,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Chemehuevi Indian Tribe",
-"state":"CA"
-},
-{
-"story_id":84120,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84121,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84122,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Kalispel Tribe of Indians",
-"state":"WA"
-},
-{
-"story_id":84122,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84122,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84123,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":84123,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84123,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84130,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84130,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84131,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Saginaw Chippewa Indian Tribe",
-"state":"MI"
-},
-{
-"story_id":84131,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84133,
-"date":"2026-11-12",
-"kind":"Tribe",
-"name":"Mescalero Apache Tribe",
-"state":"NM"
-},
-{
-"story_id":84133,
-"date":"2026-11-12",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84126,
 "date":"2026-11-13",
 "kind":"Issue",
@@ -5758,6 +5478,160 @@
 "date":"2026-12-11",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85284,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85284,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85284,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85285,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Saginaw Chippewa Indian Tribe",
+"state":"MI"
+},
+{
+"story_id":85286,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85286,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85287,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85287,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85288,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Ho-Chunk Nation",
+"state":"WI"
+},
+{
+"story_id":85288,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85288,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85289,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"MHA Nation (Three Affiliated Tribes)",
+"state":"ND"
+},
+{
+"story_id":85289,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85290,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Kalispel Tribe of Indians",
+"state":"WA"
+},
+{
+"story_id":85290,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85291,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Seminole Tribe of Florida",
+"state":"FL"
+},
+{
+"story_id":85291,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85291,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85292,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85293,
+"date":"2026-12-12",
+"kind":"Tribe",
+"name":"Coushatta Tribe of Louisiana",
+"state":"LA"
+},
+{
+"story_id":85293,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85293,
+"date":"2026-12-12",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]
