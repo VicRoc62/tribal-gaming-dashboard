@@ -5054,13 +5054,6 @@
 "state":"CA"
 },
 {
-"story_id":85307,
-"date":"2026-12-14",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
 "story_id":85308,
 "date":"2026-12-14",
 "kind":"Tribe",
@@ -5114,6 +5107,76 @@
 "date":"2026-12-14",
 "kind":"Issue",
 "name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85327,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Coushatta Tribe of Louisiana",
+"state":"LA"
+},
+{
+"story_id":85327,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Saint Regis Mohawk Tribe",
+"state":"NY"
+},
+{
+"story_id":85327,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85327,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85329,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85329,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85343,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Navajo Nation",
+"state":"AZ/NM/UT"
+},
+{
+"story_id":85345,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Tunica-Biloxi Tribe",
+"state":"LA"
+},
+{
+"story_id":85345,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85345,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
