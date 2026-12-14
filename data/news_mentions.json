@@ -1,201 +1,5 @@
 [
 {
-"story_id":84170,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84170,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84194,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Northern Arapaho Tribe",
-"state":"WY"
-},
-{
-"story_id":84194,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84194,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84195,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"MHA Nation (Three Affiliated Tribes)",
-"state":"ND"
-},
-{
-"story_id":84196,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Eastern Band of Cherokee Indians",
-"state":"NC"
-},
-{
-"story_id":84197,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Prairie Island Indian Community",
-"state":"MN"
-},
-{
-"story_id":84197,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84198,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Confederated Tribes of the Colville Reservation",
-"state":"WA"
-},
-{
-"story_id":84198,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84198,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84199,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":84200,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Santa Ynez Band of Chumash Indians",
-"state":"CA"
-},
-{
-"story_id":84201,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Miami Tribe of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84201,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84203,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":84203,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"MHA Nation (Three Affiliated Tribes)",
-"state":"ND"
-},
-{
-"story_id":84203,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84204,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84205,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Mohegan Tribe",
-"state":"CT"
-},
-{
-"story_id":84205,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84205,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84206,
-"date":"2026-11-14",
-"kind":"Tribe",
-"name":"Pascua Yaqui Tribe",
-"state":"AZ"
-},
-{
-"story_id":84206,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84208,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84208,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84211,
-"date":"2026-11-14",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
 "story_id":84213,
 "date":"2026-11-15",
 "kind":"Tribe",
@@ -5219,6 +5023,97 @@
 "date":"2026-12-13",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85304,
+"date":"2026-12-13",
+"kind":"Tribe",
+"name":"Eastern Band of Cherokee Indians",
+"state":"NC"
+},
+{
+"story_id":85304,
+"date":"2026-12-13",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85304,
+"date":"2026-12-13",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85306,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Cabazon Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85307,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85308,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Mashpee Wampanoag Tribe",
+"state":"MA"
+},
+{
+"story_id":85308,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Wampanoag Tribe of Gay Head (Aquinnah)",
+"state":"MA"
+},
+{
+"story_id":85309,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85324,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85324,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85325,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Oglala Sioux Tribe",
+"state":"SD"
+},
+{
+"story_id":85326,
+"date":"2026-12-14",
+"kind":"Tribe",
+"name":"Saginaw Chippewa Indian Tribe",
+"state":"MI"
+},
+{
+"story_id":85326,
+"date":"2026-12-14",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
 "state":""
 }
 ]
