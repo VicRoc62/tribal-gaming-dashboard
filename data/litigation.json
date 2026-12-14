@@ -172,12 +172,13 @@
  {
   "case": "Arkansas v. Kalshi / CFTC v. Arkansas",
   "jurisdiction": "Arkansas",
-  "court": "State court and federal court",
+  "court": "E.D. Ark. No. 3:26-cv-00331 (removed from Independence County Circuit Court) and federal court",
   "type": "State vs. federal",
-  "latest_action": "CFTC sued the Arkansas Attorney General after the state sued Kalshi (Nov 4) and Polymarket and Crypto.com sued the state",
-  "date": "2026-11-12",
+  "latest_action": "On Dec 8 Kalshi removed Attorney General Tim Griffin's Nov 4 enforcement suit (alleging illegal gambling under the Arkansas Deceptive Trade Practices Act) from Independence County Circuit Court to federal court in the Eastern District of Arkansas, where it is assigned to Judge Brian S. Miller. The CFTC's Nov 12 suit against Arkansas and Polymarket's and Crypto.com's suits against the state are pending in the same district",
+  "date": "2026-12-08",
   "leaning": "Pending",
-  "next_step": "Initial rulings"
+  "next_step": "Any motion by Arkansas to send the case back to state court; initial rulings in the CFTC's suit",
+  "source_url": "https://rg.org/news/prediction-markets/kalshi-removes-arkansas-griffin-lawsuit-federal-court"
  },
  {
   "case": "Utah v. Kalshi / CFTC v. Utah",
