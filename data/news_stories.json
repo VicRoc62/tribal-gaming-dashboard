@@ -1,68 +1,5 @@
 [
 {
-"story_id":84213,
-"date":"2026-11-15",
-"headline":"Casino Del Sol Vahi Taa’am opens Sunday in Tucson",
-"url":"https://pechanga.net/story-p84213-1.htm",
-"tribes":"Pascua Yaqui Tribe",
-"issues":"Casinos & operations",
-"summary":""
-},
-{
-"story_id":84215,
-"date":"2026-11-15",
-"headline":"Mary Peltola is likely to win Alaska’s Senate race, as vote counting continues",
-"url":"https://pechanga.net/story-p84215-1.htm",
-"tribes":"",
-"issues":"Federal legislation & policy; Elections & politics",
-"summary":""
-},
-{
-"story_id":84217,
-"date":"2026-11-15",
-"headline":"Quinault tribe races against king tides to relocate coastal homes",
-"url":"https://pechanga.net/story-p84217-1.htm",
-"tribes":"Quinault Indian Nation",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84218,
-"date":"2026-11-15",
-"headline":"Montanans are demanding better Indian education, setting an example for other Western states",
-"url":"https://pechanga.net/story-p84218-1.htm",
-"tribes":"",
-"issues":"Culture, history & heritage; Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":84219,
-"date":"2026-11-15",
-"headline":"Deb Haaland breaks political barriers as Native women in her home community face hurdles",
-"url":"https://pechanga.net/story-p84219-1.htm",
-"tribes":"Pueblo of Laguna",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84224,
-"date":"2026-11-15",
-"headline":"Pauma Band Opens Sportsbook at Casino Pauma in California",
-"url":"https://pechanga.net/story-p84224-1.htm",
-"tribes":"Pauma Band of Luiseno Indians",
-"issues":"Sports betting; Sovereignty & jurisdiction",
-"summary":""
-},
-{
-"story_id":84226,
-"date":"2026-11-15",
-"headline":"'Very rewarding': Hard Rock Bristol celebrates 2-year anniversary",
-"url":"https://pechanga.net/story-p84226-1.htm",
-"tribes":"",
-"issues":"",
-"summary":""
-},
-{
 "story_id":84214,
 "date":"2026-11-16",
 "headline":"Trump Issues Presidential Message Honoring National Native American Heritage Month",
@@ -3190,39 +3127,95 @@
 "date":"2026-12-14",
 "headline":"Coushatta Casino Resort Names Scott Freeman as GM",
 "url":"https://pechanga.net/story-p85327-1.htm",
-"category":"",
-"summary":"Coushatta Tribe appoints Scott Freeman as GM of casino resort The Coushatta Tribe of Louisiana has appointed Scott Freeman as General Manager of Coushatta Casino Resort. Freeman brings more than 43 years of experience in the gaming and hosp",
-"tribes":"Coushatta Tribe of Louisiana; Saint Regis Mohawk Tribe",
-"issues":"Casinos & operations; Economic development & finance"
+"tribes":"Coushatta Tribe of Louisiana",
+"issues":"Casinos & operations",
+"summary":"Coushatta Tribe appoints Scott Freeman as GM of casino resort The Coushatta Tribe of Louisiana has appointed Scott Freeman as General Manager of Coushatta Casino Resort. Freeman brings more than 43 years of experience in the gaming and hosp"
 },
 {
 "story_id":85329,
 "date":"2026-12-14",
 "headline":"Mohegan Reports $456.7M in Q4 2026 Net Revenue",
 "url":"https://pechanga.net/mohegan-reports-m-in-q-net-revenue-p85329-177.htm",
-"category":"Tribal Gaming",
-"summary":"Mohegan reports $456.7 million net revenue for Q4 fiscal 2026, up 1% year-over-year Mohegan Tribal Gaming Authority reported net revenue of $456.7 million for the fourth quarter of fiscal 2026, an increase of approximately 1% year-over-year",
 "tribes":"Mohegan Tribe",
-"issues":"Casinos & operations"
+"issues":"",
+"summary":"Mohegan reports $456.7 million net revenue for Q4 fiscal 2026, up 1% year-over-year Mohegan Tribal Gaming Authority reported net revenue of $456.7 million for the fourth quarter of fiscal 2026, an increase of approximately 1% year-over-year"
 },
 {
 "story_id":85343,
 "date":"2026-12-14",
 "headline":"California urges Colorado River settlement for Arizona tribes",
 "url":"https://pechanga.net/california-urges-colorado-river-settlement-for-arizona-tribes-p85343-294.htm",
-"category":"Tribal Gaming",
-"summary":"Navajo Nation water rights settlement to bring life-changing infrastructure Navajo Nation President Buu Nygren grew up hauling groundwater home from a livestock windmill in Utah and digging holes in the frozen ground for outhouses in the wi",
 "tribes":"Navajo Nation",
-"issues":""
+"issues":"",
+"summary":"Navajo Nation water rights settlement to bring life-changing infrastructure Navajo Nation President Buu Nygren grew up hauling groundwater home from a livestock windmill in Utah and digging holes in the frozen ground for outhouses in the wi"
 },
 {
 "story_id":85345,
 "date":"2026-12-14",
 "headline":"Tunica-Biloxi Tribe Makes History With Launch of SaltTrade, First Prediction Market Platform Owned by a Native American Tribe",
 "url":"https://pechanga.net/tunicabiloxi-tribe-makes-history-with-launch-of-salttrade-first-prediction-market-platform-owned-by-a-native-american-tribe-p85345-302.htm",
-"category":"Tribal Gaming",
-"summary":"Tunica-Biloxi Tribe launches SaltTrade, a prediction market platform for sports, politics and crypto The Tunica-Biloxi Tribe of Louisiana has made history with the launch of SaltTrade, becoming the first Native American Tribe to introduce i",
 "tribes":"Tunica-Biloxi Tribe",
-"issues":"Prediction markets; Culture, history & heritage"
+"issues":"Prediction markets; Culture, history & heritage",
+"summary":"Tunica-Biloxi Tribe launches SaltTrade, a prediction market platform for sports, politics and crypto The Tunica-Biloxi Tribe of Louisiana has made history with the launch of SaltTrade, becoming the first Native American Tribe to introduce i"
+},
+{
+"story_id":85365,
+"date":"2026-12-15",
+"headline":"Not Discretionary: When a Nation’s Promises Are Treated as Optional",
+"url":"https://pechanga.net/not-discretionary-when-a-nations-promises-are-treated-as-optional-p85365-213.htm",
+"category":"Tribal Gaming",
+"summary":"The U.S. traded education promises for Native land, then left them to annual discretionary budgets. Congress and successive administrations are handling binding treaty obligations to Native American Tribes as optional. In 1868, the United S",
+"tribes":"",
+"issues":"Land, treaties & sacred sites; Federal legislation & policy"
+},
+{
+"story_id":85366,
+"date":"2026-12-15",
+"headline":"US Rep. Sharice Davids becomes first Native woman to chair committee",
+"url":"https://pechanga.net/us-rep-sharice-davids-becomes-first-native-woman-to-chair-committee-p85366-213.htm",
+"category":"Tribal Gaming",
+"summary":"Sharice Davids becomes first Native American woman to chair a congressional committee U.S. Rep. Sharice Davids, D-Kansas, will make history in January as the first Native American woman to chair a congressional committee. The House Democrat",
+"tribes":"",
+"issues":"Federal legislation & policy; Economic development & finance"
+},
+{
+"story_id":85367,
+"date":"2026-12-15",
+"headline":"University of Minnesota Returns Land to Tribe",
+"url":"https://pechanga.net/university-of-minnesota-returns-land-to-tribe-p85367-255.htm",
+"category":"Tribal Gaming",
+"summary":"The Fond du Lac Band says it’s the biggest land return made by any university nationwide. The University of Minnesota is giving 3,400 acres of land back to a local tribe, the Fond du Lac Band of Lake Superior Chippewa. The university’s Boar",
+"tribes":"Fond du Lac Band of Lake Superior Chippewa",
+"issues":"Land, treaties & sacred sites; Economic development & finance"
+},
+{
+"story_id":85368,
+"date":"2026-12-15",
+"headline":"North Fork Rancheria Looks to a Bright Future Together",
+"url":"https://pechanga.net/north-fork-rancheria-looks-to-a-bright-future-together-p85368-177.htm",
+"category":"Tribal Gaming",
+"summary":"With casino open, Madera tribe begins process of investing in citizens and community. The North Fork Rancheria of Mono Indians of California (NFR, or the Tribe) opened its long-awaited North Fork Mono Casino™ in late October. During a modes",
+"tribes":"",
+"issues":"Casinos & operations; Tribal governance & leadership"
+},
+{
+"story_id":85369,
+"date":"2026-12-15",
+"headline":"Tribes fight plan to sell desert groundwater to drought-stricken Arizona farmers",
+"url":"https://pechanga.net/tribes-fight-plan-to-sell-desert-groundwater-to-droughtstricken-arizona-farmers-p85369-294.htm",
+"category":"Tribal Gaming",
+"summary":"Native American Tribes challenge proposal to supply Arizona farms with Mojave Desert groundwater Native American Tribes are challenging a proposal to supply Arizona farms with groundwater from the Mojave Desert, citing risks to wildlife, sa",
+"tribes":"",
+"issues":"Land, treaties & sacred sites; Culture, history & heritage"
+},
+{
+"story_id":85371,
+"date":"2026-12-15",
+"headline":"Lumbee tribal members urge voters to reject gaming ordinance ahead of referendum",
+"url":"https://pechanga.net/lumbee-tribal-members-urge-voters-to-reject-gaming-ordinance-ahead-of-referendum-p85371-177.htm",
+"category":"Tribal Gaming",
+"summary":"Lumbee tribal members urge voters to reject gaming ordinance Some Lumbee tribal members are urging voters to reject a tribal gaming ordinance in Tuesday's referendum, raising concerns about voting access, transparency and the proposed casin",
+"tribes":"Lumbee Tribe",
+"issues":"Elections & politics; Casinos & operations"
 }
 ]

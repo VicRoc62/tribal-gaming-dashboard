@@ -1,82 +1,5 @@
 [
 {
-"story_id":84213,
-"date":"2026-11-15",
-"kind":"Tribe",
-"name":"Pascua Yaqui Tribe",
-"state":"AZ"
-},
-{
-"story_id":84213,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84215,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84215,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84217,
-"date":"2026-11-15",
-"kind":"Tribe",
-"name":"Quinault Indian Nation",
-"state":"WA"
-},
-{
-"story_id":84218,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84218,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84219,
-"date":"2026-11-15",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":84224,
-"date":"2026-11-15",
-"kind":"Tribe",
-"name":"Pauma Band of Luiseno Indians",
-"state":"CA"
-},
-{
-"story_id":84224,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84224,
-"date":"2026-11-15",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
 "story_id":84214,
 "date":"2026-11-16",
 "kind":"Issue",
@@ -5119,22 +5042,8 @@
 {
 "story_id":85327,
 "date":"2026-12-14",
-"kind":"Tribe",
-"name":"Saint Regis Mohawk Tribe",
-"state":"NY"
-},
-{
-"story_id":85327,
-"date":"2026-12-14",
 "kind":"Issue",
 "name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":85327,
-"date":"2026-12-14",
-"kind":"Issue",
-"name":"Economic development & finance",
 "state":""
 },
 {
@@ -5143,13 +5052,6 @@
 "kind":"Tribe",
 "name":"Mohegan Tribe",
 "state":"CT"
-},
-{
-"story_id":85329,
-"date":"2026-12-14",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
 },
 {
 "story_id":85343,
@@ -5177,6 +5079,104 @@
 "date":"2026-12-14",
 "kind":"Issue",
 "name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85365,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85365,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85366,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85366,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85367,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Fond du Lac Band of Lake Superior Chippewa",
+"state":"MN"
+},
+{
+"story_id":85367,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85367,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85368,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85368,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85369,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85369,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85371,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85371,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85371,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Casinos & operations",
 "state":""
 }
 ]
