@@ -3163,59 +3163,93 @@
 "date":"2026-12-15",
 "headline":"Not Discretionary: When a Nation’s Promises Are Treated as Optional",
 "url":"https://pechanga.net/not-discretionary-when-a-nations-promises-are-treated-as-optional-p85365-213.htm",
-"category":"Tribal Gaming",
-"summary":"The U.S. traded education promises for Native land, then left them to annual discretionary budgets. Congress and successive administrations are handling binding treaty obligations to Native American Tribes as optional. In 1868, the United S",
 "tribes":"",
-"issues":"Land, treaties & sacred sites; Federal legislation & policy"
+"issues":"Land, treaties & sacred sites; Federal legislation & policy",
+"summary":"The U.S. traded education promises for Native land, then left them to annual discretionary budgets. Congress and successive administrations are handling binding treaty obligations to Native American Tribes as optional. In 1868, the United S"
 },
 {
 "story_id":85366,
 "date":"2026-12-15",
 "headline":"US Rep. Sharice Davids becomes first Native woman to chair committee",
 "url":"https://pechanga.net/us-rep-sharice-davids-becomes-first-native-woman-to-chair-committee-p85366-213.htm",
-"category":"Tribal Gaming",
-"summary":"Sharice Davids becomes first Native American woman to chair a congressional committee U.S. Rep. Sharice Davids, D-Kansas, will make history in January as the first Native American woman to chair a congressional committee. The House Democrat",
 "tribes":"",
-"issues":"Federal legislation & policy; Economic development & finance"
+"issues":"Federal legislation & policy; Culture, history & heritage",
+"summary":"Sharice Davids becomes first Native American woman to chair a congressional committee U.S. Rep. Sharice Davids, D-Kansas, will make history in January as the first Native American woman to chair a congressional committee. The House Democrat"
 },
 {
 "story_id":85367,
 "date":"2026-12-15",
 "headline":"University of Minnesota Returns Land to Tribe",
 "url":"https://pechanga.net/university-of-minnesota-returns-land-to-tribe-p85367-255.htm",
-"category":"Tribal Gaming",
-"summary":"The Fond du Lac Band says it’s the biggest land return made by any university nationwide. The University of Minnesota is giving 3,400 acres of land back to a local tribe, the Fond du Lac Band of Lake Superior Chippewa. The university’s Boar",
 "tribes":"Fond du Lac Band of Lake Superior Chippewa",
-"issues":"Land, treaties & sacred sites; Economic development & finance"
+"issues":"Land, treaties & sacred sites",
+"summary":"The Fond du Lac Band says it’s the biggest land return made by any university nationwide. The University of Minnesota is giving 3,400 acres of land back to a local tribe, the Fond du Lac Band of Lake Superior Chippewa. The university’s Boar"
 },
 {
 "story_id":85368,
 "date":"2026-12-15",
 "headline":"North Fork Rancheria Looks to a Bright Future Together",
 "url":"https://pechanga.net/north-fork-rancheria-looks-to-a-bright-future-together-p85368-177.htm",
-"category":"Tribal Gaming",
-"summary":"With casino open, Madera tribe begins process of investing in citizens and community. The North Fork Rancheria of Mono Indians of California (NFR, or the Tribe) opened its long-awaited North Fork Mono Casino™ in late October. During a modes",
 "tribes":"",
-"issues":"Casinos & operations; Tribal governance & leadership"
+"issues":"Casinos & operations",
+"summary":"With casino open, Madera tribe begins process of investing in citizens and community. The North Fork Rancheria of Mono Indians of California (NFR, or the Tribe) opened its long-awaited North Fork Mono Casino™ in late October. During a modes"
 },
 {
 "story_id":85369,
 "date":"2026-12-15",
 "headline":"Tribes fight plan to sell desert groundwater to drought-stricken Arizona farmers",
 "url":"https://pechanga.net/tribes-fight-plan-to-sell-desert-groundwater-to-droughtstricken-arizona-farmers-p85369-294.htm",
-"category":"Tribal Gaming",
-"summary":"Native American Tribes challenge proposal to supply Arizona farms with Mojave Desert groundwater Native American Tribes are challenging a proposal to supply Arizona farms with groundwater from the Mojave Desert, citing risks to wildlife, sa",
 "tribes":"",
-"issues":"Land, treaties & sacred sites; Culture, history & heritage"
+"issues":"",
+"summary":"Native American Tribes challenge proposal to supply Arizona farms with Mojave Desert groundwater Native American Tribes are challenging a proposal to supply Arizona farms with groundwater from the Mojave Desert, citing risks to wildlife, sa"
 },
 {
 "story_id":85371,
 "date":"2026-12-15",
 "headline":"Lumbee tribal members urge voters to reject gaming ordinance ahead of referendum",
 "url":"https://pechanga.net/lumbee-tribal-members-urge-voters-to-reject-gaming-ordinance-ahead-of-referendum-p85371-177.htm",
-"category":"Tribal Gaming",
-"summary":"Lumbee tribal members urge voters to reject gaming ordinance Some Lumbee tribal members are urging voters to reject a tribal gaming ordinance in Tuesday's referendum, raising concerns about voting access, transparency and the proposed casin",
 "tribes":"Lumbee Tribe",
-"issues":"Elections & politics; Casinos & operations"
+"issues":"Elections & politics",
+"summary":"Lumbee tribal members urge voters to reject gaming ordinance Some Lumbee tribal members are urging voters to reject a tribal gaming ordinance in Tuesday's referendum, raising concerns about voting access, transparency and the proposed casin"
+},
+{
+"story_id":85390,
+"date":"2026-12-15",
+"headline":"Lumbee Tribe members vote on gaming ordinance",
+"url":"https://pechanga.net/lumbee-tribe-members-vote-on-gaming-ordinance-p85390-177.htm",
+"category":"Tribal Gaming",
+"summary":"Lumbee Tribe members vote on gaming ordinance affecting proposed casino Polling was busy Tuesday at the Pembroke Boys and Girls Club as Lumbee Tribe members voted on whether to keep a gaming ordinance passed by the Tribal Council in October",
+"tribes":"Lumbee Tribe",
+"issues":"Casinos & operations; Elections & politics"
+},
+{
+"story_id":85391,
+"date":"2026-12-15",
+"headline":"Saginaw Tribe will set own fishing, hunting rules under 1819 treaty deal",
+"url":"https://pechanga.net/saginaw-tribe-will-set-own-fishing-hunting-rules-under-treaty-deal-p85391-255.htm",
+"category":"Tribal Gaming",
+"summary":"Michigan tribe regains hunting and fishing rights on public lands Members of an Indigenous tribe will be able to fish, hunt and gather natural resources under tribal regulations on public lands and waters across a vast swath of the Lower Pe",
+"tribes":"Saginaw Chippewa Indian Tribe",
+"issues":"Land, treaties & sacred sites"
+},
+{
+"story_id":85392,
+"date":"2026-12-15",
+"headline":"How Kalshi Became the New Conquistador",
+"url":"https://pechanga.net/how-kalshi-became-the-new-conquistador-p85392-302.htm",
+"category":"Tribal Gaming",
+"summary":"Native American tribes fight to maintain control over sports betting It’s Tuesday afternoon at the Buffalo Thunder Resort and Casino in northern New Mexico, and the place is already brimming with eager gamblers hoping to beat the house. A w",
+"tribes":"Pueblo of Pojoaque",
+"issues":"Casinos & operations; Prediction markets"
+},
+{
+"story_id":85398,
+"date":"2026-12-15",
+"headline":"Paragon Casino Resort Names Shane Pomeroy as CFO",
+"url":"https://pechanga.net/paragon-casino-resort-names-shane-pomeroy-as-cfo-p85398-263.htm",
+"category":"Tribal Gaming",
+"summary":"Paragon Casino Resort names Shane F. Pomeroy as Chief Financial Officer Paragon Casino Resort has appointed Shane F. Pomeroy as Chief Financial Officer. Pomeroy brings more than 25 years of financial and operational leadership experience in",
+"tribes":"Tunica-Biloxi Tribe",
+"issues":"Casinos & operations; Tribal governance & leadership"
 }
 ]

@@ -5106,7 +5106,7 @@
 "story_id":85366,
 "date":"2026-12-15",
 "kind":"Issue",
-"name":"Economic development & finance",
+"name":"Culture, history & heritage",
 "state":""
 },
 {
@@ -5124,38 +5124,10 @@
 "state":""
 },
 {
-"story_id":85367,
-"date":"2026-12-15",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85368,
 "date":"2026-12-15",
 "kind":"Issue",
 "name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":85368,
-"date":"2026-12-15",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":85369,
-"date":"2026-12-15",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":85369,
-"date":"2026-12-15",
-"kind":"Issue",
-"name":"Culture, history & heritage",
 "state":""
 },
 {
@@ -5173,10 +5145,80 @@
 "state":""
 },
 {
-"story_id":85371,
+"story_id":85390,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85390,
 "date":"2026-12-15",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85390,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85391,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Saginaw Chippewa Indian Tribe",
+"state":"MI"
+},
+{
+"story_id":85391,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85392,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Pueblo of Pojoaque",
+"state":"NM"
+},
+{
+"story_id":85392,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85392,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85398,
+"date":"2026-12-15",
+"kind":"Tribe",
+"name":"Tunica-Biloxi Tribe",
+"state":"LA"
+},
+{
+"story_id":85398,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85398,
+"date":"2026-12-15",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
 "state":""
 }
 ]
