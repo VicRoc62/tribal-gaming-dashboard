@@ -119,11 +119,11 @@
   "jurisdiction": "Nevada",
   "court": "9th Cir.",
   "type": "State regulation",
-  "latest_action": "Ninth Circuit denied Kalshi's petitions for panel rehearing and rehearing en banc, leaving in place its ruling rejecting Kalshi's federal preemption argument",
-  "date": "2026-11-04",
+  "latest_action": "On Dec 14 the Ninth Circuit denied Kalshi's motion to stay its mandate while Kalshi petitions the U.S. Supreme Court, so the dissolution of Kalshi's preliminary injunction against Nevada officials stands; the court had earlier denied panel rehearing and rehearing en banc (Nov 4)",
+  "date": "2026-12-14",
   "leaning": "States",
-  "next_step": "Kalshi has 90 days to petition the U.S. Supreme Court; merits proceed in district court; state-court injunction against Kalshi also in place",
-  "source_url": "https://cdcgaming.com/u-s-appeals-court-denies-kalshis-petition-for-rehearing-in-nevada-case/"
+  "next_step": "Kalshi has 90 days from the Nov 4 rehearing denial to petition the U.S. Supreme Court; merits proceed in district court; state-court injunction against Kalshi also in place",
+  "source_url": "https://defirate.com/news/ninth-circuit-denies-mandate-stay-assad/"
  },
  {
   "case": "Crypto.com (North American Derivatives Exchange) v. Nevada",
@@ -139,13 +139,13 @@
  {
   "case": "Kalshi v. Michigan",
   "jurisdiction": "Michigan",
-  "court": "Michigan state court / 6th Cir.",
+  "court": "Ingham County Circuit Court No. 26-1087-CZ (Judge Rosemarie Aquilina) / 6th Cir.",
   "type": "State regulation",
-  "latest_action": "Contempt hearing held Nov 24 on the Attorney General's motion over Kalshi's sports-wagering ads targeted at Michigan residents; Judge Rosemarie Aquilina called the ads \"extreme and targeted\" but issued no ruling. Kalshi's Sixth Circuit appeal continues",
-  "date": "2026-11-24",
+  "latest_action": "Kalshi settled the Attorney General's and Gaming Control Board's civil contempt motion over its Michigan-targeted sports-wagering ads, agreeing to pay $150,000 for the state's investigation and motion costs without admitting wrongdoing (settlement effective Dec 11, announced Dec 15); the parties withdrew the motion and asked the court to cancel the Dec 15 show-cause hearing. The Sept 1 preliminary injunction barring Kalshi's sports event contracts in Michigan stays in force, and the state's lawsuit continues",
+  "date": "2026-12-15",
   "leaning": "States",
-  "next_step": "Ruling on the contempt motion (AG seeks $7,500 per violation)",
-  "source_url": "https://news.bloomberglaw.com/daily-labor-report/kalshi-stares-down-contempt-for-michigan-sports-wagering-ads"
+  "next_step": "Merits of the state's suit in Ingham County; Kalshi's Sixth Circuit appeal continues",
+  "source_url": "https://www.michigan.gov/mgcb/news/2026/12/15/kalshi-contempt-settlement"
  },
  {
   "case": "KalshiEX v. Flaherty (New Jersey)",
