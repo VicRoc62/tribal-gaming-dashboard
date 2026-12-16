@@ -5166,13 +5166,6 @@
 "state":""
 },
 {
-"story_id":85425,
-"date":"2026-12-16",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85426,
 "date":"2026-12-16",
 "kind":"Tribe",
@@ -5198,6 +5191,139 @@
 "date":"2026-12-16",
 "kind":"Issue",
 "name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85440,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85440,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Estom Yumeka Maidu Tribe",
+"state":"CA"
+},
+{
+"story_id":85440,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85440,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85441,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85441,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85442,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Tunica-Biloxi Tribe",
+"state":"LA"
+},
+{
+"story_id":85442,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85443,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Nisqually Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85443,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85443,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Sovereignty & jurisdiction",
+"state":""
+},
+{
+"story_id":85444,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Puyallup Tribe",
+"state":"WA"
+},
+{
+"story_id":85444,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85444,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85445,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85445,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85445,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85456,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85456,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Sports betting",
 "state":""
 }
 ]
