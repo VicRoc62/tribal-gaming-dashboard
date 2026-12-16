@@ -1,103 +1,5 @@
 [
 {
-"story_id":84214,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84214,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84231,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84231,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84234,
-"date":"2026-11-16",
-"kind":"Tribe",
-"name":"Saginaw Chippewa Indian Tribe",
-"state":"MI"
-},
-{
-"story_id":84234,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84235,
-"date":"2026-11-16",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":84235,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84237,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84237,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84246,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84246,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84250,
-"date":"2026-11-16",
-"kind":"Tribe",
-"name":"Kalispel Tribe of Indians",
-"state":"WA"
-},
-{
-"story_id":84250,
-"date":"2026-11-16",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
 "story_id":84238,
 "date":"2026-11-17",
 "kind":"Tribe",
@@ -5155,22 +5057,15 @@
 "story_id":85390,
 "date":"2026-12-15",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Elections & politics",
 "state":""
 },
 {
 "story_id":85390,
 "date":"2026-12-15",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Casinos & operations",
 "state":""
-},
-{
-"story_id":85391,
-"date":"2026-12-15",
-"kind":"Tribe",
-"name":"Saginaw Chippewa Indian Tribe",
-"state":"MI"
 },
 {
 "story_id":85391,
@@ -5219,6 +5114,90 @@
 "date":"2026-12-15",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85414,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Mississippi Band of Choctaw Indians",
+"state":"MS"
+},
+{
+"story_id":85414,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85421,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85423,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Blackfeet Nation",
+"state":"MT"
+},
+{
+"story_id":85423,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85424,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Choctaw Nation of Oklahoma",
+"state":"OK"
+},
+{
+"story_id":85424,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Public safety & justice",
+"state":""
+},
+{
+"story_id":85425,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85426,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Catawba Indian Nation",
+"state":"SC/NC"
+},
+{
+"story_id":85426,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85429,
+"date":"2026-12-16",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85429,
+"date":"2026-12-16",
+"kind":"Issue",
+"name":"Federal legislation & policy",
 "state":""
 }
 ]
