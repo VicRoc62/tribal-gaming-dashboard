@@ -229,11 +229,11 @@
   "jurisdiction": "California",
   "court": "Sacramento County Superior Court",
   "type": "State regulation",
-  "latest_action": "Attorney General Rob Bonta sued Kalshi, alleging its sports event contracts are illegal bookmaking and sports gambling under California law; seeks an injunction ending Kalshi's sports operations in the state, civil penalties, disgorgement and restitution. The filing cites the Ninth Circuit's Blue Lake Rancheria ruling for the tribes",
-  "date": "2026-12-02",
+  "latest_action": "On Dec 15 Attorney General Rob Bonta announced a motion for a preliminary injunction asking Judge Richard C. Miadich to bar Kalshi from offering sports event contracts to anyone in California while the case proceeds, under the state's Unfair Competition Law. Bonta sued Kalshi Dec 2, alleging its sports event contracts are illegal bookmaking and sports gambling; the complaint cites the Ninth Circuit's Blue Lake Rancheria ruling for the tribes",
+  "date": "2026-12-15",
   "leaning": "Pending",
-  "next_step": "Kalshi's response to the complaint",
-  "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-files-lawsuit-against-kalshi-operating-illegal-sports"
+  "next_step": "Hearing on the preliminary injunction motion (date not yet confirmed); Kalshi's response",
+  "source_url": "https://oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against"
  },
  {
   "case": "Nebraska v. Kalshi",
@@ -245,6 +245,17 @@
   "leaning": "Pending",
   "next_step": "Kalshi's response; any ruling on a temporary injunction",
   "source_url": "https://ago.nebraska.gov/news/attorney-general-hilgers-sues-kalshi-stop-illegal-online-gambling-nebraska"
+ },
+ {
+  "case": "Crypto.com (OG.com) & Underdog v. Nebraska (Hilgers)",
+  "jurisdiction": "Nebraska",
+  "court": "D. Neb. (Underdog: No. 4:26-cv-03413, Chief Judge Brian Buescher)",
+  "type": "State regulation",
+  "latest_action": "On Dec 14, days after the Attorney General sued Kalshi, Underdog and Crypto.com's OG.com filed separate federal suits against Attorney General Mike Hilgers and the members of the Nebraska Racing and Gaming Commission, arguing their CFTC-regulated event contracts are lawful and that state officials are improperly trying to regulate them; they seek declaratory and injunctive relief",
+  "date": "2026-12-14",
+  "leaning": "Pending",
+  "next_step": "Nebraska's response to the complaints; any motion for preliminary relief",
+  "source_url": "https://dockets.justia.com/docket/nebraska/nedce/4:2026cv03413/114046"
  },
  {
   "case": "Crypto.com (OG.com) & Underdog v. California (Bonta)",
