@@ -5001,14 +5001,14 @@
 "story_id":85465,
 "date":"2026-12-17",
 "kind":"Issue",
-"name":"Courts & lawsuits",
+"name":"Prediction markets",
 "state":""
 },
 {
 "story_id":85465,
 "date":"2026-12-17",
 "kind":"Issue",
-"name":"Prediction markets",
+"name":"Courts & lawsuits",
 "state":""
 },
 {
@@ -5121,6 +5121,69 @@
 "date":"2026-12-17",
 "kind":"Issue",
 "name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85512,
+"date":"2026-12-17",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85512,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85512,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85520,
+"date":"2026-12-17",
+"kind":"Tribe",
+"name":"Little River Band of Ottawa Indians",
+"state":"MI"
+},
+{
+"story_id":85520,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85520,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85521,
+"date":"2026-12-17",
+"kind":"Tribe",
+"name":"Jamul Indian Village",
+"state":"CA"
+},
+{
+"story_id":85521,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85521,
+"date":"2026-12-17",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
