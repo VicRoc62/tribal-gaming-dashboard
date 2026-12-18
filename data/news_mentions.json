@@ -4886,20 +4886,6 @@
 "state":""
 },
 {
-"story_id":85530,
-"date":"2026-12-18",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":85536,
-"date":"2026-12-18",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
 "story_id":85536,
 "date":"2026-12-18",
 "kind":"Issue",
@@ -4907,10 +4893,10 @@
 "state":""
 },
 {
-"story_id":85536,
+"story_id":85537,
 "date":"2026-12-18",
 "kind":"Issue",
-"name":"Prediction markets",
+"name":"Sports betting",
 "state":""
 },
 {
@@ -4918,13 +4904,6 @@
 "date":"2026-12-18",
 "kind":"Issue",
 "name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":85537,
-"date":"2026-12-18",
-"kind":"Issue",
-"name":"Prediction markets",
 "state":""
 },
 {
@@ -5020,6 +4999,76 @@
 },
 {
 "story_id":85549,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85560,
+"date":"2026-12-18",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85560,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85564,
+"date":"2026-12-18",
+"kind":"Tribe",
+"name":"Little River Band of Ottawa Indians",
+"state":"MI"
+},
+{
+"story_id":85564,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85564,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85575,
+"date":"2026-12-18",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85575,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85575,
+"date":"2026-12-18",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85582,
+"date":"2026-12-18",
+"kind":"Tribe",
+"name":"Coeur d'Alene Tribe",
+"state":"ID"
+},
+{
+"story_id":85582,
 "date":"2026-12-18",
 "kind":"Issue",
 "name":"Casinos & operations",
