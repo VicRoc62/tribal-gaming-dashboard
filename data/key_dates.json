@@ -1,13 +1,5 @@
 [
  {
-  "sort_date": "2026-12-17",
-  "when": "Dec 17",
-  "event": "New York subpoena-enforcement hearing",
-  "jurisdiction": "New York",
-  "type": "Court",
-  "related": "Kalshi v. New York"
- },
- {
   "sort_date": "2026-12-21",
   "when": "Dec 21",
   "event": "Kalshi's opening brief due in Ho-Chunk Nation appeal",
@@ -54,5 +46,13 @@
   "jurisdiction": "Federal",
   "type": "Policy",
   "related": "CFTC Rule 40.11 event contracts framework"
+ },
+ {
+  "sort_date": "2027-02-16",
+  "when": "Feb 16",
+  "event": "Seventh Circuit oral argument in CFTC/Kalshi v. Wisconsin appeals (Chicago)",
+  "jurisdiction": "7th Circuit",
+  "type": "Court",
+  "related": "United States (CFTC) v. Wisconsin"
  }
 ]

@@ -68,10 +68,11 @@
   "jurisdiction": "Maryland",
   "court": "4th Cir.",
   "type": "State regulation",
-  "latest_action": "2–1 panel affirmed denial of Kalshi's preliminary injunction; Maryland may enforce its sports wagering laws",
-  "date": "2026-11-17",
+  "latest_action": "On Dec 16 Kalshi petitioned for rehearing and rehearing en banc of the 2–1 panel decision (Nov 17) that affirmed denial of its preliminary injunction; Maryland may enforce its sports wagering laws meanwhile",
+  "date": "2026-12-16",
   "leaning": "States",
-  "next_step": "Kalshi may seek rehearing by the full Fourth Circuit; Baltimore City's separate suit continues"
+  "next_step": "Fourth Circuit decision on the rehearing petition; Baltimore City's separate suit continues",
+  "source_url": "https://www.law360.com/articles/2568481/kalshi-asks-for-full-4th-circ-review-of-md-gambling-ruling"
  },
  {
   "case": "Kalshi v. New York",
@@ -81,7 +82,7 @@
   "latest_action": "Second Circuit denied Kalshi an injunction pending appeal, so New York may enforce its gambling laws",
   "date": "2026-11-03",
   "leaning": "States",
-  "next_step": "Appeal on the merits; NY subpoena-enforcement hearing Dec 17"
+  "next_step": "Appeal on the merits; outcome of the Dec 17 state-court subpoena-enforcement hearing not yet reported"
  },
  {
   "case": "Kalshi & Coinbase v. Connecticut",
@@ -249,7 +250,7 @@
  {
   "case": "Crypto.com (OG.com) & Underdog v. Nebraska (Hilgers) / Nebraska v. OG.com & Underdog",
   "jurisdiction": "Nebraska",
-  "court": "D. Neb. (Underdog: No. 4:26-cv-03413, Chief Judge Brian Buescher); state's suits (court not yet named in public announcements)",
+  "court": "D. Neb. (Underdog: No. 4:26-cv-03413, Chief Judge Brian Buescher); state's suits in Lancaster County District Court",
   "type": "State regulation",
   "latest_action": "On Dec 16 Attorney General Mike Hilgers sued OG.com and Underdog, alleging they offer illegal online sports betting in Nebraska (including on Nebraska college events and to bettors under 21) and seeking temporary and permanent injunctions; this followed the operators' Dec 14 federal suits against Hilgers and the Racing and Gaming Commission arguing their CFTC-regulated event contracts are lawful",
   "date": "2026-12-16",
@@ -282,11 +283,12 @@
  {
   "case": "United States (CFTC) v. Wisconsin",
   "jurisdiction": "Wisconsin",
-  "court": "E.D. Wis. / 7th Cir.",
+  "court": "E.D. Wis. / 7th Cir. Nos. 26-2636, 26-2675, 26-2696",
   "type": "State vs. federal",
-  "latest_action": "Preliminary injunction against Wisconsin denied; CFTC, Kalshi and AGA appeals consolidated",
-  "date": "2026-07",
+  "latest_action": "Seventh Circuit set oral argument in the consolidated CFTC, Kalshi and AGA appeals of the denial of a preliminary injunction against Wisconsin for 9:30 a.m. Feb 16, 2027, in Chicago (20 minutes each for the United States and Wisconsin, 10 each for Kalshi and the AGA)",
+  "date": "2026-12-16",
   "leaning": "States",
-  "next_step": "Seventh Circuit appeal; district case administratively closed"
+  "next_step": "Oral argument Feb 16, 2027; district case administratively closed",
+  "source_url": "https://pmpulse.substack.com/p/the-pm-pulse-111"
  }
 ]
