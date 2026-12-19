@@ -1,131 +1,5 @@
 [
 {
-"story_id":84333,
-"date":"2026-11-19",
-"headline":"Peltola wins Alaska US Senate seat, giving Democrats a 56 seat majority",
-"url":"https://pechanga.net/story-p84333-1.htm",
-"tribes":"",
-"issues":"Federal legislation & policy; Elections & politics",
-"summary":""
-},
-{
-"story_id":84357,
-"date":"2026-11-19",
-"headline":"QCI Offers AI Enablement for Casino Resorts",
-"url":"https://pechanga.net/story-p84357-1.htm",
-"tribes":"",
-"issues":"Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":84366,
-"date":"2026-11-19",
-"headline":"Northern Arapaho leaders withdraw from tribal coalition over BAAJA",
-"url":"https://pechanga.net/story-p84366-1.htm",
-"tribes":"Northern Arapaho Tribe",
-"issues":"Federal legislation & policy",
-"summary":""
-},
-{
-"story_id":84370,
-"date":"2026-11-19",
-"headline":"U.S. appeals court questions Tulsa DA over non-Muscogee jurisdiction",
-"url":"https://pechanga.net/story-p84370-1.htm",
-"tribes":"Muscogee (Creek) Nation",
-"issues":"Courts & lawsuits; Sovereignty & jurisdiction",
-"summary":""
-},
-{
-"story_id":84371,
-"date":"2026-11-19",
-"headline":"National Congress of American Indians calls on Trump to reverse Lake Ontario change",
-"url":"https://pechanga.net/story-p84371-1.htm",
-"tribes":"Seneca Nation",
-"issues":"Federal legislation & policy; Culture, history & heritage",
-"summary":""
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"headline":"Tillman: Osage Nation is ‘very aggressive’ in pursuing non-gaming revenue",
-"url":"https://pechanga.net/story-p84372-1.htm",
-"tribes":"Cherokee Nation; Muscogee (Creek) Nation; Osage Nation; Choctaw Nation of Oklahoma",
-"issues":"Economic development & finance; Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":84373,
-"date":"2026-11-19",
-"headline":"Florida attorney general warns DraftKings over alleged gambling site",
-"url":"https://pechanga.net/story-p84373-1.htm",
-"tribes":"Seminole Tribe of Florida",
-"issues":"Sports betting; Gaming compacts",
-"summary":""
-},
-{
-"story_id":84374,
-"date":"2026-11-19",
-"headline":"Osage Nation Defends Reservation Status in Federal Court",
-"url":"https://pechanga.net/story-p84374-1.htm",
-"tribes":"Osage Nation",
-"issues":"Courts & lawsuits; Sovereignty & jurisdiction",
-"summary":""
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"headline":"Oklahoma Tribes Lose Casino Compact Lawsuit Despite State Supreme Court Ruling",
-"url":"https://pechanga.net/story-p84375-1.htm",
-"tribes":"Chickasaw Nation; Comanche Nation; Otoe-Missouria Tribe; Citizen Potawatomi Nation",
-"issues":"Courts & lawsuits; Gaming compacts",
-"summary":""
-},
-{
-"story_id":84386,
-"date":"2026-11-19",
-"headline":"AGA Survey Finds 82% Favor Gambling Regulation for Sports Prediction Markets",
-"url":"https://pechanga.net/story-p84386-1.htm",
-"tribes":"",
-"issues":"Sports betting",
-"summary":""
-},
-{
-"story_id":84396,
-"date":"2026-11-19",
-"headline":"Jamul Casino Resort Celebrates 10th Anniversary",
-"url":"https://pechanga.net/story-p84396-1.htm",
-"tribes":"Jamul Indian Village",
-"issues":"Casinos & operations",
-"summary":""
-},
-{
-"story_id":84397,
-"date":"2026-11-19",
-"headline":"Navajo Gaming Repays $246M Loan to Navajo Nation",
-"url":"https://pechanga.net/story-p84397-1.htm",
-"tribes":"Navajo Nation",
-"issues":"Economic development & finance",
-"summary":""
-},
-{
-"story_id":84408,
-"date":"2026-11-19",
-"headline":"CFTC Sports Contract Rule Draws Just 140 Comments as Tribal Groups Lead Opposition",
-"url":"https://pechanga.net/story-p84408-1.htm",
-"tribes":"",
-"issues":"Prediction markets",
-"summary":""
-},
-{
-"story_id":84410,
-"date":"2026-11-19",
-"headline":"Fontainebleau Partnering With Margaritaville to Revamp Florida Casino",
-"url":"https://pechanga.net/story-p84410-1.htm",
-"tribes":"Seminole Tribe of Florida",
-"issues":"",
-"summary":""
-},
-{
 "story_id":84415,
 "date":"2026-11-20",
 "headline":"Sycuan Band of the Kumeyaay Nation distributes 1,000 turkeys to families in San Diego",
@@ -3235,49 +3109,74 @@
 "date":"2026-12-18",
 "headline":"NCPG Exodus Continues as Mass. Gaming Commission, San Manuel Exit",
 "url":"https://pechanga.net/ncpg-exodus-continues-as-mass-gaming-commission-san-manuel-exit-p85560-302.htm",
-"category":"Tribal Gaming",
-"summary":"NCPG loses members due to prediction markets controversy The National Council on Problem Gambling (NCPG) is down another two members as backlash over its embrace of prediction markets intensifies. The NCPG continues to face pushback after i",
 "tribes":"San Manuel Band of Mission Indians",
-"issues":"Prediction markets"
+"issues":"Prediction markets",
+"summary":"NCPG loses members due to prediction markets controversy The National Council on Problem Gambling (NCPG) is down another two members as backlash over its embrace of prediction markets intensifies. The NCPG continues to face pushback after i"
 },
 {
 "story_id":85564,
 "date":"2026-12-18",
 "headline":"As tribes fight prediction markets in court, a handful see a business opportunity",
 "url":"https://pechanga.net/as-tribes-fight-prediction-markets-in-court-a-handful-see-a-business-opportunity-p85564-302.htm",
-"category":"Tribal Gaming",
-"summary":"Tribes partner with Kalshi to boost rural economies For the Redwood Valley Little River Band of Pomo Indians, economic self-reliance has proved elusive. The tribe, which the federal government once tried to dissolve through a policy called ",
 "tribes":"Little River Band of Ottawa Indians",
-"issues":"Prediction markets; Economic development & finance"
+"issues":"Prediction markets; Courts & lawsuits",
+"summary":"Tribes partner with Kalshi to boost rural economies For the Redwood Valley Little River Band of Pomo Indians, economic self-reliance has proved elusive. The tribe, which the federal government once tried to dissolve through a policy called "
 },
 {
 "story_id":85575,
 "date":"2026-12-18",
 "headline":"Mohegan’s Niagara Casino Revenue Falls 7.8% as Ontario Extends Bid Deadline",
 "url":"https://pechanga.net/mohegans-niagara-casino-revenue-falls-as-ontario-extends-bid-deadline-p85575-177.htm",
-"category":"Tribal Gaming",
-"summary":"Niagara Falls casino revenue declines 7.8%, impacting Ontario's tourism plans A 7.8% decline in gaming revenue at Niagara Falls’ two existing casinos could offer further insight into the challenges facing Ontario’s ambitious “Las Vegas Nort",
 "tribes":"Mohegan Tribe",
-"issues":"Casinos & operations; Economic development & finance"
+"issues":"Casinos & operations",
+"summary":"Niagara Falls casino revenue declines 7.8%, impacting Ontario's tourism plans A 7.8% decline in gaming revenue at Niagara Falls’ two existing casinos could offer further insight into the challenges facing Ontario’s ambitious “Las Vegas Nort"
 },
 {
 "story_id":85576,
 "date":"2026-12-18",
 "headline":"BREAKING: Pat Vegas, Founder of Redbone, Has Died",
 "url":"https://pechanga.net/breaking-pat-vegas-founder-of-redbone-has-died-p85576-284.htm",
-"category":"Tribal Gaming",
-"summary":"Pat Vegas, co-founder of Redbone, dies at 85, leaving legacy in Native American music Pat Vegas, the Yaqui, Shoshone, and Mexican-American musician and co-founder of the acclaimed classic rock band Redbone, has died at 85. Redbone is best k",
 "tribes":"",
-"issues":""
+"issues":"",
+"summary":"Pat Vegas, co-founder of Redbone, dies at 85, leaving legacy in Native American music Pat Vegas, the Yaqui, Shoshone, and Mexican-American musician and co-founder of the acclaimed classic rock band Redbone, has died at 85. Redbone is best k"
 },
 {
 "story_id":85582,
 "date":"2026-12-18",
 "headline":"Coeur d'Alene Casino Resort Hotel names marketing managers",
 "url":"https://pechanga.net/coeur-dalene-casino-resort-hotel-names-marketing-managers-p85582-263.htm",
-"category":"Tribal Gaming",
-"summary":"Coeur d'Alene Casino Resort Hotel promotes Ray Sepulveda and Sydney Micheletty Ray Sepulveda has been promoted to marketing manager and Sydney Micheletty to advertising manager at the Coeur d'Alene Casino Resort Hotel. Sepulveda, a Coeur d’",
 "tribes":"Coeur d'Alene Tribe",
+"issues":"Casinos & operations",
+"summary":"Coeur d'Alene Casino Resort Hotel promotes Ray Sepulveda and Sydney Micheletty Ray Sepulveda has been promoted to marketing manager and Sydney Micheletty to advertising manager at the Coeur d'Alene Casino Resort Hotel. Sepulveda, a Coeur d’"
+},
+{
+"story_id":85589,
+"date":"2026-12-19",
+"headline":"Grey Eagle Casino owner Tsuut’ina Nation approved to launch Alberta iGaming",
+"url":"https://pechanga.net/grey-eagle-casino-owner-tsuutina-nation-approved-to-launch-alberta-igaming-p85589-216.htm",
+"category":"Tribal Gaming",
+"summary":"Tsuut'ina Nation receives approval to launch online casino in Alberta More First Nations are preparing to enter Alberta’s iGaming market. The Tsuut’ina Nation received regulatory approval to launch online casino on Dec. 9. The Tsuut’ina Nat",
+"tribes":"",
 "issues":"Casinos & operations"
+},
+{
+"story_id":85590,
+"date":"2026-12-19",
+"headline":"Connecticut casinos' sportsbook revenue tumbled in November",
+"url":"https://pechanga.net/connecticut-casinos-sportsbook-revenue-tumbled-in-november-p85590-315.htm",
+"category":"Tribal Gaming",
+"summary":"Tribal gaming revenue in November showed a decline in sportsbooks but strong online casino gains Revenue from sportsbooks operated by the Mashantucket Pequot Tribal Nation and Mohegan Tribe took a dive in November, but revenue gains remaine",
+"tribes":"Mashantucket Pequot Tribal Nation; Mohegan Tribe",
+"issues":"Casinos & operations; Sports betting"
+},
+{
+"story_id":85591,
+"date":"2026-12-19",
+"headline":"State Prepares Groundbreaking Report Designed to Improve Relationship With Native Californians",
+"url":"https://pechanga.net/state-prepares-groundbreaking-report-designed-to-improve-relationship-with-native-californians-p85591-213.htm",
+"category":"Tribal Gaming",
+"summary":"The Truth and Healing Report includes hundreds of recommendations for how government, businesses and individuals can support indigenous residents. This winter, the Governor’s Office of Tribal Affairs will publish California’s first report o",
+"tribes":"",
+"issues":"Casinos & operations; Economic development & finance"
 }
 ]

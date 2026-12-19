@@ -1,257 +1,5 @@
 [
 {
-"story_id":84333,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84333,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84357,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84366,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Northern Arapaho Tribe",
-"state":"WY"
-},
-{
-"story_id":84366,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84370,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":84370,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84370,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84371,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":84371,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84371,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Osage Nation",
-"state":"OK"
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84372,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84373,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":84373,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84373,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":84374,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Osage Nation",
-"state":"OK"
-},
-{
-"story_id":84374,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84374,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Chickasaw Nation",
-"state":"OK"
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Comanche Nation",
-"state":"OK"
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Otoe-Missouria Tribe",
-"state":"OK"
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Citizen Potawatomi Nation",
-"state":"OK"
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84375,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
-"story_id":84386,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84396,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Jamul Indian Village",
-"state":"CA"
-},
-{
-"story_id":84396,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84397,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Navajo Nation",
-"state":"AZ/NM/UT"
-},
-{
-"story_id":84397,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84408,
-"date":"2026-11-19",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84410,
-"date":"2026-11-19",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
 "story_id":84415,
 "date":"2026-11-20",
 "kind":"Tribe",
@@ -5036,7 +4784,7 @@
 "story_id":85564,
 "date":"2026-12-18",
 "kind":"Issue",
-"name":"Economic development & finance",
+"name":"Courts & lawsuits",
 "state":""
 },
 {
@@ -5054,13 +4802,6 @@
 "state":""
 },
 {
-"story_id":85575,
-"date":"2026-12-18",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85582,
 "date":"2026-12-18",
 "kind":"Tribe",
@@ -5072,6 +4813,55 @@
 "date":"2026-12-18",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85589,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85590,
+"date":"2026-12-19",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":85590,
+"date":"2026-12-19",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85590,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85590,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":85591,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85591,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]
