@@ -4840,14 +4840,14 @@
 "story_id":85590,
 "date":"2026-12-19",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Sports betting",
 "state":""
 },
 {
 "story_id":85590,
 "date":"2026-12-19",
 "kind":"Issue",
-"name":"Sports betting",
+"name":"Casinos & operations",
 "state":""
 },
 {
@@ -4862,6 +4862,62 @@
 "date":"2026-12-19",
 "kind":"Issue",
 "name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85592,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85593,
+"date":"2026-12-19",
+"kind":"Tribe",
+"name":"Navajo Nation",
+"state":"AZ/NM/UT"
+},
+{
+"story_id":85593,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85593,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85594,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85595,
+"date":"2026-12-19",
+"kind":"Tribe",
+"name":"Forest County Potawatomi Community",
+"state":"WI"
+},
+{
+"story_id":85595,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85595,
+"date":"2026-12-19",
+"kind":"Issue",
+"name":"Sports betting",
 "state":""
 }
 ]
