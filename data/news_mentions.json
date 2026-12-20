@@ -4772,5 +4772,26 @@
 "kind":"Issue",
 "name":"Land, treaties & sacred sites",
 "state":""
+},
+{
+"story_id":85625,
+"date":"2026-12-20",
+"kind":"Tribe",
+"name":"Oneida Indian Nation",
+"state":"NY"
+},
+{
+"story_id":85625,
+"date":"2026-12-20",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85625,
+"date":"2026-12-20",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
 }
 ]
