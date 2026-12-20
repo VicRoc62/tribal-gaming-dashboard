@@ -1,131 +1,5 @@
 [
 {
-"story_id":84415,
-"date":"2026-11-20",
-"headline":"Sycuan Band of the Kumeyaay Nation distributes 1,000 turkeys to families in San Diego",
-"url":"https://pechanga.net/story-p84415-1.htm",
-"tribes":"Sycuan Band of the Kumeyaay Nation",
-"issues":"Culture, history & heritage",
-"summary":""
-},
-{
-"story_id":84417,
-"date":"2026-11-20",
-"headline":"Catawba Two Kings Casino to install JCM Global products",
-"url":"https://pechanga.net/story-p84417-1.htm",
-"tribes":"Catawba Indian Nation",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84420,
-"date":"2026-11-20",
-"headline":"What Is A Swap? Kalshi, Polymarket, Tribes, Casinos, And Cboe Debate Proposed CFTC Definitions",
-"url":"https://pechanga.net/story-p84420-1.htm",
-"tribes":"",
-"issues":"Prediction markets; Sports betting",
-"summary":""
-},
-{
-"story_id":84421,
-"date":"2026-11-20",
-"headline":"Trump Chief of Staff Stephen Miller Pulls Markwayne Mullin Off TV",
-"url":"https://pechanga.net/story-p84421-1.htm",
-"tribes":"",
-"issues":"Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":84422,
-"date":"2026-11-20",
-"headline":"First look at Martha’s Forest of Wonder at Yaamava’ Resort & Casino",
-"url":"https://pechanga.net/story-p84422-1.htm",
-"tribes":"San Manuel Band of Mission Indians",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84423,
-"date":"2026-11-20",
-"headline":"Sky River Casino Launches 5th Annual Wreaths of Hope",
-"url":"https://pechanga.net/story-p84423-1.htm",
-"tribes":"Wilton Rancheria",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84424,
-"date":"2026-11-20",
-"headline":"Graton Resort & Casino Opens New High Limit Baccarat Section",
-"url":"https://pechanga.net/story-p84424-1.htm",
-"tribes":"Federated Indians of Graton Rancheria",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84425,
-"date":"2026-11-20",
-"headline":"Trump’s DOJ drops challenge to Alaska Senate race won by Mary Peltola",
-"url":"https://pechanga.net/story-p84425-1.htm",
-"tribes":"",
-"issues":"Federal legislation & policy; Elections & politics",
-"summary":""
-},
-{
-"story_id":84426,
-"date":"2026-11-20",
-"headline":"Data Centers and Gambling Show How Power Works at the Texas Capitol",
-"url":"https://pechanga.net/story-p84426-1.htm",
-"tribes":"",
-"issues":"Economic development & finance",
-"summary":""
-},
-{
-"story_id":84430,
-"date":"2026-11-20",
-"headline":"Tuberville contends Alabama missing major financial opportunity without gambling reform",
-"url":"https://pechanga.net/story-p84430-1.htm",
-"tribes":"Poarch Band of Creek Indians",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84433,
-"date":"2026-11-20",
-"headline":"Online casinos, sportsbooks see boost in October",
-"url":"https://pechanga.net/story-p84433-1.htm",
-"tribes":"Mohegan Tribe; Mashantucket Pequot Tribal Nation",
-"issues":"Sports betting; Casinos & operations",
-"summary":""
-},
-{
-"story_id":84455,
-"date":"2026-11-20",
-"headline":"Light & Wonder Debuts Kong: Skull Island Unchained at Pechanga",
-"url":"https://pechanga.net/story-p84455-1.htm",
-"tribes":"Pechanga Band of Indians",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84458,
-"date":"2026-11-20",
-"headline":"JCM Products Featured Across Catawba Two Kings Casino Slot Floor",
-"url":"https://pechanga.net/story-p84458-1.htm",
-"tribes":"Catawba Indian Nation",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84461,
-"date":"2026-11-20",
-"headline":"Pauma Band opens sportsbook in California, raising questions over tribal gaming authority",
-"url":"https://pechanga.net/story-p84461-1.htm",
-"tribes":"Pauma Band of Luiseno Indians",
-"issues":"Sports betting; Gaming compacts",
-"summary":""
-},
-{
 "story_id":84444,
 "date":"2026-11-21",
 "headline":"Alabama governor-elect Tuberville pushes for gambling reform",
@@ -3181,39 +3055,46 @@
 "date":"2026-12-19",
 "headline":"Disappearing Federal Water Protections Could Burden Tribes",
 "url":"https://pechanga.net/disappearing-federal-water-protections-could-burden-tribes-p85592-294.htm",
-"category":"Tribal Gaming",
-"summary":"Trump proposal threatens US water quality and tribal resources Millions of miles of streams and the vast majority of the country’s wetlands could be excluded from federal protections under a Trump administration proposal to change the defin",
 "tribes":"",
-"issues":"Culture, history & heritage"
+"issues":"",
+"summary":"Trump proposal threatens US water quality and tribal resources Millions of miles of streams and the vast majority of the country’s wetlands could be excluded from federal protections under a Trump administration proposal to change the defin"
 },
 {
 "story_id":85593,
 "date":"2026-12-19",
 "headline":"Navajo Nation Welcomes New Route 66 Centennial Sign at Twin Arrows Casino Resort",
 "url":"https://pechanga.net/navajo-nation-welcomes-new-route-centennial-sign-at-twin-arrows-casino-resort-p85593-188.htm",
-"category":"Tribal Gaming",
-"summary":"Commemorative landmark outside Flagstaff, Arizona, celebrates 100 years of America’s Mother Road and the Navajo Nation’s connection to the historic highway. The Navajo Nation and Navajo Nation Gaming Enterprise (NNGE) unveiled a new commemo",
 "tribes":"Navajo Nation",
-"issues":"Casinos & operations; Economic development & finance"
-},
-{
-"story_id":85594,
-"date":"2026-12-19",
-"headline":"Indian Affairs Awards $3M to Support Native Business Incubators",
-"url":"https://pechanga.net/indian-affairs-awards-m-to-support-native-business-incubators-p85594-188.htm",
-"category":"Tribal Gaming",
-"summary":"US awards $3 million to support Native business incubators The Office of the Assistant Secretary for Indian Affairs’ Office of Indian Economic Development has announced $3 million in grants through the Indian Business Incubator Program to e",
-"tribes":"",
-"issues":"Economic development & finance"
+"issues":"Casinos & operations; Economic development & finance",
+"summary":"Commemorative landmark outside Flagstaff, Arizona, celebrates 100 years of America’s Mother Road and the Navajo Nation’s connection to the historic highway. The Navajo Nation and Navajo Nation Gaming Enterprise (NNGE) unveiled a new commemo"
 },
 {
 "story_id":85595,
 "date":"2026-12-19",
 "headline":"Potawatomi Casino Hotel Launches Exclusive New Year’s Pop-Up Event",
 "url":"https://pechanga.net/potawatomi-casino-hotel-launches-exclusive-new-years-popup-event-p85595-219.htm",
-"category":"Tribal Gaming",
-"summary":"Celebrate NYE at Potawatomi Casino Hotel's Bubbles & Blanco pop-up Head over to Potawatomi Casino Hotel this New Year’s season, and you’ll find one of Milwaukee’s most elegant destinations. For a limited time, The Annex space (located just ",
 "tribes":"Forest County Potawatomi Community",
-"issues":"Casinos & operations; Sports betting"
+"issues":"Casinos & operations",
+"summary":"Celebrate NYE at Potawatomi Casino Hotel's Bubbles & Blanco pop-up Head over to Potawatomi Casino Hotel this New Year’s season, and you’ll find one of Milwaukee’s most elegant destinations. For a limited time, The Annex space (located just "
+},
+{
+"story_id":85607,
+"date":"2026-12-20",
+"headline":"Scotts Valley removes modular buildings from proposed Vallejo casino site",
+"url":"https://pechanga.net/scotts-valley-removes-modular-buildings-from-proposed-vallejo-casino-site-p85607-177.htm",
+"category":"Tribal Gaming",
+"summary":"Move comes nearly three months after Judge Trevor McFadden denied the tribe's motion for a preliminary injunction Scotts Valley Band of Pomo Indians isn’t cashing in its chips on a proposed casino in Vallejo, but the group is moving away fr",
+"tribes":"Scotts Valley Band of Pomo Indians",
+"issues":"Courts & lawsuits; Casinos & operations"
+},
+{
+"story_id":85613,
+"date":"2026-12-20",
+"headline":"Trump’s border wall threatens cacti of spiritual importance for a Native American tribe",
+"url":"https://pechanga.net/trumps-border-wall-threatens-cacti-of-spiritual-importance-for-a-native-american-tribe-p85613-281.htm",
+"category":"Tribal Gaming",
+"summary":"Federal officials to uproot sacred saguaro cacti for border wall Federal officials plan to dig up potentially hundreds of saguaro cacti, a species of towering, fragile plants so important to some Native Americans that they’re considered sac",
+"tribes":"",
+"issues":"Land, treaties & sacred sites"
 }
 ]

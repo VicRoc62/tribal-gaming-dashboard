@@ -1,159 +1,5 @@
 [
 {
-"story_id":84415,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Sycuan Band of the Kumeyaay Nation",
-"state":"CA"
-},
-{
-"story_id":84415,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84417,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Catawba Indian Nation",
-"state":"SC/NC"
-},
-{
-"story_id":84420,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84420,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84421,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84422,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84423,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Wilton Rancheria",
-"state":"CA"
-},
-{
-"story_id":84424,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Federated Indians of Graton Rancheria",
-"state":"CA"
-},
-{
-"story_id":84425,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84425,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84426,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84430,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Poarch Band of Creek Indians",
-"state":"AL"
-},
-{
-"story_id":84433,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Mohegan Tribe",
-"state":"CT"
-},
-{
-"story_id":84433,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Mashantucket Pequot Tribal Nation",
-"state":"CT"
-},
-{
-"story_id":84433,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84433,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84455,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Pechanga Band of Indians",
-"state":"CA"
-},
-{
-"story_id":84458,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Catawba Indian Nation",
-"state":"SC/NC"
-},
-{
-"story_id":84461,
-"date":"2026-11-20",
-"kind":"Tribe",
-"name":"Pauma Band of Luiseno Indians",
-"state":"CA"
-},
-{
-"story_id":84461,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84461,
-"date":"2026-11-20",
-"kind":"Issue",
-"name":"Gaming compacts",
-"state":""
-},
-{
 "story_id":84444,
 "date":"2026-11-21",
 "kind":"Tribe",
@@ -4865,13 +4711,6 @@
 "state":""
 },
 {
-"story_id":85592,
-"date":"2026-12-19",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
 "story_id":85593,
 "date":"2026-12-19",
 "kind":"Tribe",
@@ -4893,13 +4732,6 @@
 "state":""
 },
 {
-"story_id":85594,
-"date":"2026-12-19",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
 "story_id":85595,
 "date":"2026-12-19",
 "kind":"Tribe",
@@ -4914,10 +4746,31 @@
 "state":""
 },
 {
-"story_id":85595,
-"date":"2026-12-19",
+"story_id":85607,
+"date":"2026-12-20",
+"kind":"Tribe",
+"name":"Scotts Valley Band of Pomo Indians",
+"state":"CA"
+},
+{
+"story_id":85607,
+"date":"2026-12-20",
 "kind":"Issue",
-"name":"Sports betting",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85607,
+"date":"2026-12-20",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85613,
+"date":"2026-12-20",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
 "state":""
 }
 ]
