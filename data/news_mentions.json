@@ -4564,13 +4564,6 @@
 "state":""
 },
 {
-"story_id":85632,
-"date":"2026-12-21",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
 "story_id":85633,
 "date":"2026-12-21",
 "kind":"Tribe",
@@ -4625,5 +4618,110 @@
 "kind":"Tribe",
 "name":"Navajo Nation",
 "state":"AZ/NM/UT"
+},
+{
+"story_id":85650,
+"date":"2026-12-21",
+"kind":"Tribe",
+"name":"Seminole Tribe of Florida",
+"state":"FL"
+},
+{
+"story_id":85650,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Sports betting",
+"state":""
+},
+{
+"story_id":85650,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85660,
+"date":"2026-12-21",
+"kind":"Tribe",
+"name":"MHA Nation (Three Affiliated Tribes)",
+"state":"ND"
+},
+{
+"story_id":85660,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85660,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85666,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85666,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85670,
+"date":"2026-12-21",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85670,
+"date":"2026-12-21",
+"kind":"Tribe",
+"name":"Cabazon Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85670,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85670,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85676,
+"date":"2026-12-21",
+"kind":"Tribe",
+"name":"Santa Ynez Band of Chumash Indians",
+"state":"CA"
+},
+{
+"story_id":85676,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85676,
+"date":"2026-12-21",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
 }
 ]
