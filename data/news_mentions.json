@@ -4497,7 +4497,7 @@
 "story_id":85677,
 "date":"2026-12-22",
 "kind":"Issue",
-"name":"Courts & lawsuits",
+"name":"Sovereignty & jurisdiction",
 "state":""
 },
 {
@@ -4518,14 +4518,14 @@
 "story_id":85682,
 "date":"2026-12-22",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Federal recognition",
 "state":""
 },
 {
 "story_id":85682,
 "date":"2026-12-22",
 "kind":"Issue",
-"name":"Federal recognition",
+"name":"Federal legislation & policy",
 "state":""
 },
 {
@@ -4547,13 +4547,6 @@
 "date":"2026-12-22",
 "kind":"Issue",
 "name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":85684,
-"date":"2026-12-22",
-"kind":"Issue",
-"name":"Culture, history & heritage",
 "state":""
 },
 {
@@ -4596,6 +4589,90 @@
 "date":"2026-12-22",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85703,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85703,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85718,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"MHA Nation (Three Affiliated Tribes)",
+"state":"ND"
+},
+{
+"story_id":85718,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85718,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85723,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85723,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Cabazon Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85723,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85723,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85725,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85725,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85725,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Elections & politics",
 "state":""
 }
 ]
