@@ -69,7 +69,7 @@
   "jurisdiction": "Maryland",
   "court": "4th Cir.",
   "type": "State regulation",
-  "latest_action": "On Dec 16 Kalshi petitioned for rehearing and rehearing en banc of the 2\u20131 panel decision (Nov 17) that affirmed denial of its preliminary injunction; Maryland may enforce its sports wagering laws meanwhile",
+  "latest_action": "On Dec 16 Kalshi petitioned for rehearing and rehearing en banc of the 2–1 panel decision (Nov 17) that affirmed denial of its preliminary injunction; Maryland may enforce its sports wagering laws meanwhile",
   "date": "2026-12-16",
   "leaning": "States",
   "next_step": "Fourth Circuit decision on the rehearing petition; Baltimore City's separate suit continues",
@@ -165,7 +165,7 @@
   "jurisdiction": "New Jersey",
   "court": "3rd Cir. / U.S. Supreme Court",
   "type": "State regulation",
-  "latest_action": "On Dec 17 New Jersey filed its reply brief urging the Supreme Court to grant its petition (No. 26-299) now, arguing the circuits are split on preemption, the CFTC's new rules do not resolve the question, and there is no need to seek the Solicitor General's views; Kalshi's Dec 7 opposition had asked the Court to defer review while lower courts assess the new rules. The 2\u20131 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
+  "latest_action": "On Dec 17 New Jersey filed its reply brief urging the Supreme Court to grant its petition (No. 26-299) now, arguing the circuits are split on preemption, the CFTC's new rules do not resolve the question, and there is no need to seek the Solicitor General's views; Kalshi's Dec 7 opposition had asked the Court to defer review while lower courts assess the new rules. The 2–1 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
   "date": "2026-12-17",
   "leaning": "Kalshi",
   "next_step": "Court to distribute the petition for a conference (date not yet set)",
@@ -238,15 +238,15 @@
   "source_url": "https://nextpredict.io/market-news/legal/kalshi-new-york-dismissal-bid/"
  },
  {
-  "case": "California v. Kalshi",
+  "case": "California v. Kalshi / CFTC v. California",
   "jurisdiction": "California",
-  "court": "Sacramento County Superior Court",
-  "type": "State regulation",
-  "latest_action": "On Dec 15 Attorney General Rob Bonta announced a motion for a preliminary injunction asking Judge Richard C. Miadich to bar Kalshi from offering sports event contracts to anyone in California while the case proceeds, under the state's Unfair Competition Law. Bonta sued Kalshi Dec 2, alleging its sports event contracts are illegal bookmaking and sports gambling; the complaint cites the Ninth Circuit's Blue Lake Rancheria ruling for the tribes",
-  "date": "2026-12-15",
+  "court": "E.D. Cal. (Sacramento; removed from Sacramento County Superior Court) and federal court",
+  "type": "State vs. federal",
+  "latest_action": "On Dec 21 the CFTC and the United States sued California, Attorney General Rob Bonta, the California Gambling Control Commission and its four members in federal court in Sacramento, arguing Kalshi's sports event contracts are swaps under the Commodity Exchange Act's exclusive federal jurisdiction and seeking preliminary and permanent injunctions against the state's enforcement; it is the 13th state the CFTC has sued. On Dec 17 Kalshi removed Bonta's Dec 2 suit (alleging illegal bookmaking under the Unfair Competition Law) to the same federal court, where Bonta's preliminary injunction motion is pending",
+  "date": "2026-12-21",
   "leaning": "Pending",
-  "next_step": "Hearing on the preliminary injunction motion (date not yet confirmed); Kalshi's response",
-  "source_url": "https://oag.ca.gov/news/press-releases/all-illegal-bets-are-attorney-general-bonta-files-preliminary-injunction-against"
+  "next_step": "Any motion by California to send its case back to state court; rulings on the CFTC's and the state's injunction requests (no hearing dates confirmed)",
+  "source_url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
  },
  {
   "case": "Nebraska v. Kalshi",
