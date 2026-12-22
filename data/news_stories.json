@@ -1,104 +1,5 @@
 [
 {
-"story_id":84482,
-"date":"2026-11-22",
-"headline":"California has banned sports gambling. So, how did a tribe get around the law to open a sportsbook?",
-"url":"https://pechanga.net/story-p84482-1.htm",
-"tribes":"Pauma Band of Luiseno Indians",
-"issues":"Sports betting",
-"summary":""
-},
-{
-"story_id":84483,
-"date":"2026-11-22",
-"headline":"Despite Strong Tribal Opposition, U.S. Senate Approves BAAJA in Late-Night Vote",
-"url":"https://pechanga.net/story-p84483-1.htm",
-"tribes":"",
-"issues":"Federal legislation & policy; Land, treaties & sacred sites",
-"summary":""
-},
-{
-"story_id":84485,
-"date":"2026-11-22",
-"headline":"VIDEO: Who Owns Indigenous Artifacts?",
-"url":"https://pechanga.net/story-p84485-1.htm",
-"tribes":"",
-"issues":"Culture, history & heritage",
-"summary":""
-},
-{
-"story_id":84486,
-"date":"2026-11-22",
-"headline":"Trump’s ‘Lake America’ Order Challenged Over George Washington Treaty",
-"url":"https://pechanga.net/story-p84486-1.htm",
-"tribes":"Seneca Nation",
-"issues":"Land, treaties & sacred sites; Federal legislation & policy",
-"summary":""
-},
-{
-"story_id":84487,
-"date":"2026-11-22",
-"headline":"Utah lawmaker to seek program to help solve missing person, murder cases in Native community",
-"url":"https://pechanga.net/story-p84487-1.htm",
-"tribes":"Shoshone-Bannock Tribes",
-"issues":"Public safety & justice",
-"summary":""
-},
-{
-"story_id":84488,
-"date":"2026-11-22",
-"headline":"Bill to Expand Barona Reservation Advances in Congress",
-"url":"https://pechanga.net/story-p84488-1.htm",
-"tribes":"Barona Band of Mission Indians; Viejas Band of Kumeyaay Indians",
-"issues":"Federal legislation & policy; Land, treaties & sacred sites",
-"summary":""
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"headline":"Five tribal nations sue to reverse Trump’s cuts to Utah monuments",
-"url":"https://pechanga.net/story-p84489-1.htm",
-"tribes":"Hopi Tribe; Pueblo of Zuni; Ute Mountain Ute Tribe",
-"issues":"Land, treaties & sacred sites; Courts & lawsuits",
-"summary":""
-},
-{
-"story_id":84490,
-"date":"2026-11-22",
-"headline":"Northern Cheyenne Leadership Dispute Raises Funding Concerns as Council Misses Meeting",
-"url":"https://pechanga.net/story-p84490-1.htm",
-"tribes":"Northern Cheyenne Tribe",
-"issues":"Tribal governance & leadership",
-"summary":""
-},
-{
-"story_id":84491,
-"date":"2026-11-22",
-"headline":"House Bill Would Restore Interest Owed to Shoshone-Paiute Tribes",
-"url":"https://pechanga.net/story-p84491-1.htm",
-"tribes":"Shoshone-Paiute Tribes of the Duck Valley Reservation",
-"issues":"Federal legislation & policy",
-"summary":""
-},
-{
-"story_id":84492,
-"date":"2026-11-22",
-"headline":"Federal judge denies tribal claim for increased law enforcement funding",
-"url":"https://pechanga.net/story-p84492-1.htm",
-"tribes":"Northern Cheyenne Tribe; Fort Belknap Indian Community",
-"issues":"Courts & lawsuits; Public safety & justice",
-"summary":""
-},
-{
-"story_id":84493,
-"date":"2026-11-22",
-"headline":"Native voters are issue-driven and underserved by both parties",
-"url":"https://pechanga.net/story-p84493-1.htm",
-"tribes":"Pueblo of Laguna; White Earth Nation",
-"issues":"Elections & politics; Federal legislation & policy",
-"summary":""
-},
-{
 "story_id":84497,
 "date":"2026-11-23",
 "headline":"Last words: The fight to revitalize Indigenous languages",
@@ -3055,49 +2956,124 @@
 "date":"2026-12-21",
 "headline":"Hard Rock Bet plots entry into Pennsylvania iGaming market",
 "url":"https://pechanga.net/story-p85650-1.htm",
-"category":"",
-"summary":"Hard Rock Digital plans US online casino launch in Pennsylvania Seminole Tribe-owned online gaming business Hard Rock Digital appears to be eyeing a third US online casino state launch in Pennsylvania. Hard Rock is planning on launching spo",
 "tribes":"Seminole Tribe of Florida",
-"issues":"Sports betting; Casinos & operations"
+"issues":"Casinos & operations; Economic development & finance",
+"summary":"Hard Rock Digital plans US online casino launch in Pennsylvania Seminole Tribe-owned online gaming business Hard Rock Digital appears to be eyeing a third US online casino state launch in Pennsylvania. Hard Rock is planning on launching spo"
 },
 {
 "story_id":85660,
 "date":"2026-12-21",
 "headline":"Chairman of Three Affiliated Tribes of the Fort Berthold wants to sell Las Vegas Strip land",
 "url":"https://pechanga.net/chairman-of-three-affiliated-tribes-of-the-fort-berthold-wants-to-sell-las-vegas-strip-land-p85660-230.htm",
-"category":"Tribal Gaming",
-"summary":"New chairman of Three Affiliated Tribes considers selling 23 acres of land on Las Vegas Strip The new chairman of a North Dakota tribal nation with land holdings on the Las Vegas Strip says he’d like to sell the plots. Darwin “Dave” William",
 "tribes":"MHA Nation (Three Affiliated Tribes)",
-"issues":"Tribal governance & leadership; Casinos & operations"
+"issues":"Tribal governance & leadership",
+"summary":"New chairman of Three Affiliated Tribes considers selling 23 acres of land on Las Vegas Strip The new chairman of a North Dakota tribal nation with land holdings on the Las Vegas Strip says he’d like to sell the plots. Darwin “Dave” William"
 },
 {
 "story_id":85666,
 "date":"2026-12-21",
 "headline":"Five federally recognized tribes pool resources for prediction market platform powered by Kalshi",
 "url":"https://pechanga.net/five-federally-recognized-tribes-pool-resources-for-prediction-market-platform-powered-by-kalshi-p85666-302.htm",
-"category":"Tribal Gaming",
-"summary":"Five US tribes form digital market platform to diversify revenue Five federally recognized tribes have formed a jointly owned digital prediction market platform powered by Kalshi. The tribal nations describe the initiative as a means to ear",
 "tribes":"",
-"issues":"Prediction markets; Economic development & finance"
+"issues":"Prediction markets",
+"summary":"Five US tribes form digital market platform to diversify revenue Five federally recognized tribes have formed a jointly owned digital prediction market platform powered by Kalshi. The tribal nations describe the initiative as a means to ear"
 },
 {
 "story_id":85670,
 "date":"2026-12-21",
 "headline":"Morongo Tribe announces plans to expand its casino resort",
 "url":"https://pechanga.net/morongo-tribe-announces-plans-to-expand-its-casino-resort-p85670-252.htm",
-"category":"Tribal Gaming",
-"summary":"Morongo Casino Resort & Spa expands with new rooms, concert venue and amenities Morongo tribal leaders on Monday announced an expansion of Morongo Casino Resort & Spa in Cabazon, California. The expansion is being called “the largest and mo",
 "tribes":"Morongo Band of Mission Indians; Cabazon Band of Mission Indians",
-"issues":"Casinos & operations; Culture, history & heritage"
+"issues":"Casinos & operations",
+"summary":"Morongo Casino Resort & Spa expands with new rooms, concert venue and amenities Morongo tribal leaders on Monday announced an expansion of Morongo Casino Resort & Spa in Cabazon, California. The expansion is being called “the largest and mo"
 },
 {
 "story_id":85676,
 "date":"2026-12-21",
 "headline":"Chumash Casino Resorts \"Project Pink\" Campaign Raises $10,911 for the Breast Cancer Resource Center of Santa Barbara",
 "url":"https://pechanga.net/chumash-casino-resorts-project-pink-campaign-raises-for-the-breast-cancer-resource-center-of-santa-barbara-p85676-224.htm",
-"category":"Tribal Gaming",
-"summary":"Chumash Indians donate $10,911 to Breast Cancer Resource Center The Santa Ynez Band of Chumash Indians recently presented a check for $10,911 to the Breast Cancer Resource Center of Santa Barbara, to help provide free, non-medical support a",
 "tribes":"Santa Ynez Band of Chumash Indians",
-"issues":"Casinos & operations; Elections & politics"
+"issues":"Casinos & operations; Elections & politics",
+"summary":"Chumash Indians donate $10,911 to Breast Cancer Resource Center The Santa Ynez Band of Chumash Indians recently presented a check for $10,911 to the Breast Cancer Resource Center of Santa Barbara, to help provide free, non-medical support a"
+},
+{
+"story_id":85677,
+"date":"2026-12-22",
+"headline":"Moron Argues for Federal Prediction Market Oversight Amid State Dispute",
+"url":"https://pechanga.net/moron-argues-for-federal-prediction-market-oversight-amid-state-dispute-p85677-289.htm",
+"category":"Tribal Gaming",
+"summary":"Phil Kerpen argues for uniform federal regulation of prediction markets Phil Kerpen argues that prediction markets should remain under uniform federal regulation rather than state and tribal gambling jurisdiction, warning in a RealClearMark",
+"tribes":"",
+"issues":"Prediction markets; Courts & lawsuits"
+},
+{
+"story_id":85681,
+"date":"2026-12-22",
+"headline":"Cheyenne and Arapaho Tribes plan casino in Woodward",
+"url":"https://pechanga.net/cheyenne-and-arapaho-tribes-plan-casino-in-woodward-p85681-252.htm",
+"category":"Tribal Gaming",
+"summary":"Cheyenne and Arapaho Tribes plan casino development The Cheyenne and Arapaho Tribes are planning a casino development that could include a hotel, truck stop, dining and entertainment on approximately 75 acres of tribal land south of town.",
+"tribes":"Cheyenne and Arapaho Tribes",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85682,
+"date":"2026-12-22",
+"headline":"Hochul Vetoes Montaukett Recognition Bill Again Despite Unanimous Legislative Votes",
+"url":"https://pechanga.net/hochul-vetoes-montaukett-recognition-bill-again-despite-unanimous-legislative-votes-p85682-189.htm",
+"category":"Tribal Gaming",
+"summary":"Governor Kathy Hochul vetoes Montaukett recognition bill Governor Kathy Hochul vetoed legislation on Saturday, Dec. 19, that would have restored New York State recognition to the Montaukett Indian Nation, rejecting a measure that cleared bo",
+"tribes":"",
+"issues":"Elections & politics; Federal recognition"
+},
+{
+"story_id":85683,
+"date":"2026-12-22",
+"headline":"Q&A: How the new homegrown governor could reset a tough relationship between Alaska and its tribes",
+"url":"https://pechanga.net/qa-how-the-new-homegrown-governor-could-reset-a-tough-relationship-between-alaska-and-its-tribes-p85683-213.htm",
+"category":"Tribal Gaming",
+"summary":"Tribal consultation “should be the law,” says the head of Sitka’s tribal council. When Yeidikook’áa, the chairwoman of Sitka’s tribal government, introduced Alaska’s new governor at his inauguration this month, she led with humor.",
+"tribes":"",
+"issues":"Tribal governance & leadership; Elections & politics"
+},
+{
+"story_id":85684,
+"date":"2026-12-22",
+"headline":"Victory! Chaco Canyon Remains Off-Limits to New Drilling Following Overwhelming Tribal and Public Opposition",
+"url":"https://pechanga.net/victory-chaco-canyon-remains-offlimits-to-new-drilling-following-overwhelming-tribal-and-public-opposition-p85684-218.htm",
+"category":"Tribal Gaming",
+"summary":"\"This decision honors the living and ancestral connection of Tribal communities to this landscape and protects the historic views and night skies that move and shape visitors to the park.\" -Maude Dinan, New Mexico Program Manager, NPCA The ",
+"tribes":"",
+"issues":"Land, treaties & sacred sites; Culture, history & heritage"
+},
+{
+"story_id":85685,
+"date":"2026-12-22",
+"headline":"Christmas Angels program brings holiday joy to families near Fort Hall",
+"url":"https://pechanga.net/christmas-angels-program-brings-holiday-joy-to-families-near-fort-hall-p85685-224.htm",
+"category":"Tribal Gaming",
+"summary":"Shoshone-Bannock Casino Hotel employees help local families Employees at the Shoshone-Bannock Casino Hotel are spreading some holiday cheer by helping families across southeastern Idaho.",
+"tribes":"Shoshone-Bannock Tribes",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85686,
+"date":"2026-12-22",
+"headline":"Congress Passes 860-Acre Pechanga Land Transfer Bill",
+"url":"https://pechanga.net/congress-passes-acre-pechanga-land-transfer-bill-p85686-255.htm",
+"category":"Tribal Gaming",
+"summary":"Legislation to transfer 860 acres to Pechanga Band passes Senate Legislation that would place 860 acres of Bureau of Land Management (BLM) land into trust for the Pechanga Band of Indians has passed the Senate and now heads to the President",
+"tribes":"Pechanga Band of Indians",
+"issues":"Federal legislation & policy; Land, treaties & sacred sites"
+},
+{
+"story_id":85687,
+"date":"2026-12-22",
+"headline":"Tribal rancheria, casino donate 60 turkeys to Oroville food bank",
+"url":"https://pechanga.net/tribal-rancheria-casino-donate-turkeys-to-oroville-food-bank-p85687-224.htm",
+"category":"Tribal Gaming",
+"summary":"Local food bank receives 60 donated turkeys to help feed families A local food bank is getting a major boost to help feed thousands of families this holiday season.",
+"tribes":"",
+"issues":"Casinos & operations"
 }
 ]

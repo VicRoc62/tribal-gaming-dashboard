@@ -1,222 +1,5 @@
 [
 {
-"story_id":84482,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Pauma Band of Luiseno Indians",
-"state":"CA"
-},
-{
-"story_id":84482,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84483,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84483,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84485,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84486,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Seneca Nation",
-"state":"NY"
-},
-{
-"story_id":84486,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84486,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84487,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Shoshone-Bannock Tribes",
-"state":"ID"
-},
-{
-"story_id":84487,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Public safety & justice",
-"state":""
-},
-{
-"story_id":84488,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Barona Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84488,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Viejas Band of Kumeyaay Indians",
-"state":"CA"
-},
-{
-"story_id":84488,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84488,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Hopi Tribe",
-"state":"AZ"
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Pueblo of Zuni",
-"state":"NM"
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Ute Mountain Ute Tribe",
-"state":"CO/NM/UT"
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84489,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84490,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Northern Cheyenne Tribe",
-"state":"MT"
-},
-{
-"story_id":84490,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84491,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Shoshone-Paiute Tribes of the Duck Valley Reservation",
-"state":"NV/ID"
-},
-{
-"story_id":84491,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84492,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Northern Cheyenne Tribe",
-"state":"MT"
-},
-{
-"story_id":84492,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Fort Belknap Indian Community",
-"state":"MT"
-},
-{
-"story_id":84492,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84492,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Public safety & justice",
-"state":""
-},
-{
-"story_id":84493,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"Pueblo of Laguna",
-"state":"NM"
-},
-{
-"story_id":84493,
-"date":"2026-11-22",
-"kind":"Tribe",
-"name":"White Earth Nation",
-"state":"MN"
-},
-{
-"story_id":84493,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84493,
-"date":"2026-11-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
 "story_id":84497,
 "date":"2026-11-23",
 "kind":"Issue",
@@ -4630,14 +4413,14 @@
 "story_id":85650,
 "date":"2026-12-21",
 "kind":"Issue",
-"name":"Sports betting",
+"name":"Casinos & operations",
 "state":""
 },
 {
 "story_id":85650,
 "date":"2026-12-21",
 "kind":"Issue",
-"name":"Casinos & operations",
+"name":"Economic development & finance",
 "state":""
 },
 {
@@ -4655,24 +4438,10 @@
 "state":""
 },
 {
-"story_id":85660,
-"date":"2026-12-21",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":85666,
 "date":"2026-12-21",
 "kind":"Issue",
 "name":"Prediction markets",
-"state":""
-},
-{
-"story_id":85666,
-"date":"2026-12-21",
-"kind":"Issue",
-"name":"Economic development & finance",
 "state":""
 },
 {
@@ -4697,13 +4466,6 @@
 "state":""
 },
 {
-"story_id":85670,
-"date":"2026-12-21",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
 "story_id":85676,
 "date":"2026-12-21",
 "kind":"Tribe",
@@ -4722,6 +4484,118 @@
 "date":"2026-12-21",
 "kind":"Issue",
 "name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85677,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85677,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85681,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Cheyenne and Arapaho Tribes",
+"state":"OK"
+},
+{
+"story_id":85681,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85682,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85682,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Federal recognition",
+"state":""
+},
+{
+"story_id":85683,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85683,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85684,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85684,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85685,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Shoshone-Bannock Tribes",
+"state":"ID"
+},
+{
+"story_id":85685,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85686,
+"date":"2026-12-22",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85686,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85686,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85687,
+"date":"2026-12-22",
+"kind":"Issue",
+"name":"Casinos & operations",
 "state":""
 }
 ]
