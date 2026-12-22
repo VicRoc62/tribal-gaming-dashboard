@@ -1,13 +1,5 @@
 [
  {
-  "sort_date": "2026-12-21",
-  "when": "Dec 21",
-  "event": "Kalshi's opening brief due in Ho-Chunk Nation appeal",
-  "jurisdiction": "7th Circuit",
-  "type": "Court",
-  "related": "Ho-Chunk Nation v. Kalshi"
- },
- {
   "sort_date": "2027-01-01",
   "when": "Jan 1",
   "event": "North Carolina 6% prediction market tax takes effect",
@@ -54,5 +46,13 @@
   "jurisdiction": "7th Circuit",
   "type": "Court",
   "related": "United States (CFTC) v. Wisconsin"
+ },
+ {
+  "sort_date": "2027-03-24",
+  "when": "Mar 24",
+  "event": "Preliminary injunction hearing in prediction-market operators' suits against Missouri",
+  "jurisdiction": "Missouri",
+  "type": "Court",
+  "related": "Kalshi, Crypto.com, Novig, Underdog, Polymarket US & Robinhood v. Missouri (Hanaway)"
  }
 ]

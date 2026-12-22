@@ -4,10 +4,11 @@
   "jurisdiction": "California",
   "court": "N.D. Cal. / 9th Cir.",
   "type": "Tribal",
-  "latest_action": "Preliminary injunction granted barring Kalshi sports contracts on plaintiff tribes' lands — first tribal injunction against Kalshi",
-  "date": "2026-11-04",
+  "latest_action": "On Dec 18 Kalshi and Robinhood each moved to dismiss the tribes' second amended complaint. The Nov 4 preliminary injunction barring Kalshi sports contracts on the plaintiff tribes' lands (the first tribal injunction against Kalshi) remains in effect",
+  "date": "2026-12-18",
   "leaning": "Tribes",
-  "next_step": "Kalshi compliance report due within 21 days of the order"
+  "next_step": "Ruling on the motions to dismiss (hearing date not yet confirmed)",
+  "source_url": "https://defirate.com/prediction-markets/legal/"
  },
  {
   "case": "Alabama-Quassarte Tribal Town v. Kalshi",
@@ -38,7 +39,7 @@
   "latest_action": "Seventh Circuit accepted Kalshi's interlocutory appeal of the ruling that the IGRA claim can proceed and docketed it as No. 26-3339 (Nov 10); district case stayed",
   "date": "2026-11-10",
   "leaning": "Pending",
-  "next_step": "Kalshi's opening brief due Dec 21",
+  "next_step": "Kalshi's opening brief was due Dec 21 (filing not yet confirmed); Ho-Chunk Nation's response brief to follow",
   "source_url": "https://dockets.justia.com/docket/circuit-courts/ca7/26-3339"
  },
  {
@@ -68,7 +69,7 @@
   "jurisdiction": "Maryland",
   "court": "4th Cir.",
   "type": "State regulation",
-  "latest_action": "On Dec 16 Kalshi petitioned for rehearing and rehearing en banc of the 2–1 panel decision (Nov 17) that affirmed denial of its preliminary injunction; Maryland may enforce its sports wagering laws meanwhile",
+  "latest_action": "On Dec 16 Kalshi petitioned for rehearing and rehearing en banc of the 2\u20131 panel decision (Nov 17) that affirmed denial of its preliminary injunction; Maryland may enforce its sports wagering laws meanwhile",
   "date": "2026-12-16",
   "leaning": "States",
   "next_step": "Fourth Circuit decision on the rehearing petition; Baltimore City's separate suit continues",
@@ -164,7 +165,7 @@
   "jurisdiction": "New Jersey",
   "court": "3rd Cir. / U.S. Supreme Court",
   "type": "State regulation",
-  "latest_action": "On Dec 17 New Jersey filed its reply brief urging the Supreme Court to grant its petition (No. 26-299) now, arguing the circuits are split on preemption, the CFTC's new rules do not resolve the question, and there is no need to seek the Solicitor General's views; Kalshi's Dec 7 opposition had asked the Court to defer review while lower courts assess the new rules. The 2–1 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
+  "latest_action": "On Dec 17 New Jersey filed its reply brief urging the Supreme Court to grant its petition (No. 26-299) now, arguing the circuits are split on preemption, the CFTC's new rules do not resolve the question, and there is no need to seek the Solicitor General's views; Kalshi's Dec 7 opposition had asked the Court to defer review while lower courts assess the new rules. The 2\u20131 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
   "date": "2026-12-17",
   "leaning": "Kalshi",
   "next_step": "Court to distribute the petition for a conference (date not yet set)",
@@ -186,11 +187,11 @@
   "jurisdiction": "Missouri",
   "court": "E.D. Mo. / W.D. Mo.",
   "type": "State regulation",
-  "latest_action": "After Attorney General Catherine Hanaway's September cease-and-desist letters, six prediction-market operators sued Missouri officials in federal court to block enforcement of state gambling laws against their sports event contracts: Crypto.com and Novig (Oct 16), Kalshi (Oct 27), Underdog (Nov 8, with a preliminary injunction motion), and Polymarket US and Robinhood (Nov 9). On Nov 9 Hanaway also filed counterclaims against Novig under UIGEA, the Missouri Merchandising Practices Act and state public-nuisance law, seeking an injunction, restitution and civil penalties",
-  "date": "2026-11-09",
+  "latest_action": "After Attorney General Catherine Hanaway's September cease-and-desist letters, six prediction-market operators sued Missouri officials in federal court to block enforcement of state gambling laws against their sports event contracts: Crypto.com and Novig (Oct 16), Kalshi (Oct 27), Underdog (Nov 8, with a preliminary injunction motion), and Polymarket US and Robinhood (Nov 9). On Nov 9 Hanaway also filed counterclaims against Novig under UIGEA, the Missouri Merchandising Practices Act and state public-nuisance law, seeking an injunction, restitution and civil penalties. On Dec 18 Kalshi, Novig, Polymarket US and Robinhood filed a joint preliminary injunction motion, set to be heard March 24, 2027",
+  "date": "2026-12-18",
   "leaning": "Pending",
-  "next_step": "Rulings on the operators' preliminary injunction motions and on Missouri's counterclaims against Novig",
-  "source_url": "https://deadspin.com/prediction-markets/legal-news/missouri-officials-sued-by-prediction-markets-polymarket-us-and-robinhood/"
+  "next_step": "Preliminary injunction hearing March 24, 2027; ruling on Missouri's counterclaims against Novig",
+  "source_url": "https://ticker-tracker.com/legal/litigation-tracker"
  },
  {
   "case": "Arkansas v. Kalshi / CFTC v. Arkansas",
