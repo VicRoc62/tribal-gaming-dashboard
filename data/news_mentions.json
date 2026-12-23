@@ -4513,5 +4513,222 @@
 "kind":"Tribe",
 "name":"Passamaquoddy Tribe",
 "state":"ME"
+},
+{
+"story_id":85732,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Sault Ste. Marie Tribe of Chippewa Indians",
+"state":"MI"
+},
+{
+"story_id":85732,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85732,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85733,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Lummi Nation",
+"state":"WA"
+},
+{
+"story_id":85733,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85733,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85734,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Mescalero Apache Tribe",
+"state":"NM"
+},
+{
+"story_id":85734,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85735,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85736,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85736,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85737,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85737,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85738,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":85738,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85739,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Confederated Tribes of the Colville Reservation",
+"state":"WA"
+},
+{
+"story_id":85739,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85740,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Jamul Indian Village",
+"state":"CA"
+},
+{
+"story_id":85740,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85741,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Federated Indians of Graton Rancheria",
+"state":"CA"
+},
+{
+"story_id":85741,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85744,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Stillaguamish Tribe",
+"state":"WA"
+},
+{
+"story_id":85745,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Pokagon Band of Potawatomi",
+"state":"MI/IN"
+},
+{
+"story_id":85745,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85747,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Mashantucket Pequot Tribal Nation",
+"state":"CT"
+},
+{
+"story_id":85747,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85748,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Puyallup Tribe",
+"state":"WA"
+},
+{
+"story_id":85748,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85748,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85757,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Cabazon Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85757,
+"date":"2026-12-23",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
 }
 ]
