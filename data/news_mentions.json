@@ -1,152 +1,5 @@
 [
 {
-"story_id":84497,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84498,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Santa Ynez Band of Chumash Indians",
-"state":"CA"
-},
-{
-"story_id":84498,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Pechanga Band of Indians",
-"state":"CA"
-},
-{
-"story_id":84498,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Yurok Tribe",
-"state":"CA"
-},
-{
-"story_id":84498,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Kumeyaay Nation",
-"state":"CA"
-},
-{
-"story_id":84498,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84499,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84499,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84500,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Chinook Indian Nation",
-"state":"WA"
-},
-{
-"story_id":84500,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Federal recognition",
-"state":""
-},
-{
-"story_id":84502,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Wilton Rancheria",
-"state":"CA"
-},
-{
-"story_id":84502,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84522,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84523,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84523,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84533,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84537,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84537,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84548,
-"date":"2026-11-23",
-"kind":"Tribe",
-"name":"Morongo Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84548,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84548,
-"date":"2026-11-23",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84556,
 "date":"2026-11-24",
 "kind":"Tribe",
@@ -4592,20 +4445,6 @@
 "state":""
 },
 {
-"story_id":85703,
-"date":"2026-12-22",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":85703,
-"date":"2026-12-22",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
 "story_id":85718,
 "date":"2026-12-22",
 "kind":"Tribe",
@@ -4617,13 +4456,6 @@
 "date":"2026-12-22",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":85718,
-"date":"2026-12-22",
-"kind":"Issue",
-"name":"Casinos & operations",
 "state":""
 },
 {
@@ -4674,5 +4506,12 @@
 "kind":"Issue",
 "name":"Elections & politics",
 "state":""
+},
+{
+"story_id":85728,
+"date":"2026-12-23",
+"kind":"Tribe",
+"name":"Passamaquoddy Tribe",
+"state":"ME"
 }
 ]
