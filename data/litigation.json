@@ -120,13 +120,13 @@
  {
   "case": "KalshiEX v. Assad (Nevada)",
   "jurisdiction": "Nevada",
-  "court": "9th Cir.",
+  "court": "U.S. Supreme Court No. 26-770 / 9th Cir. No. 25-7516",
   "type": "State regulation",
-  "latest_action": "On Dec 15 Kalshi petitioned the U.S. Supreme Court to vacate the Ninth Circuit's August ruling for Nevada and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand). On Dec 14 the Ninth Circuit had denied Kalshi's motion to stay its mandate, so the dissolution of Kalshi's preliminary injunction against Nevada officials stands",
-  "date": "2026-12-15",
+  "latest_action": "On Dec 21 Nevada's state respondents and the Nevada Resort Association filed briefs opposing Kalshi's Supreme Court petition (No. 26-770), nearly a month before the Jan 19, 2027 deadline. Kalshi's Dec 15 petition asks the Court to vacate the Ninth Circuit's August ruling for Nevada and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand). On Dec 14 the Ninth Circuit denied Kalshi's motion to stay its mandate, so the dissolution of Kalshi's preliminary injunction against Nevada officials stands",
+  "date": "2026-12-21",
   "leaning": "States",
-  "next_step": "Nevada's response to the petition; merits proceed in district court; state-court injunction against Kalshi also in place",
-  "source_url": "https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520"
+  "next_step": "Kalshi's reply, then distribution for a Supreme Court conference (not yet scheduled); merits proceed in district court; state-court injunction against Kalshi also in place",
+  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-770.html"
  },
  {
   "case": "Crypto.com (North American Derivatives Exchange) v. Nevada",
@@ -166,11 +166,11 @@
   "jurisdiction": "New Jersey",
   "court": "3rd Cir. / U.S. Supreme Court",
   "type": "State regulation",
-  "latest_action": "On Dec 17 New Jersey filed its reply brief urging the Supreme Court to grant its petition (No. 26-299) now, arguing the circuits are split on preemption, the CFTC's new rules do not resolve the question, and there is no need to seek the Solicitor General's views; Kalshi's Dec 7 opposition had asked the Court to defer review while lower courts assess the new rules. The 2–1 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
-  "date": "2026-12-17",
+  "latest_action": "On Dec 22 New Jersey's petition (No. 26-299) was distributed for the Justices' Jan 8, 2027 conference, where they will consider whether to take the case. New Jersey's Dec 17 reply urged the Court to grant review now, arguing the circuits are split on preemption and the CFTC's new rules do not resolve the question; Kalshi's Dec 7 opposition had asked the Court to defer review. The 2–1 Third Circuit ruling accepting Kalshi's preemption argument remains the only circuit win for Kalshi",
+  "date": "2026-12-22",
   "leaning": "Kalshi",
-  "next_step": "Court to distribute the petition for a conference (date not yet set)",
-  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-299.html"
+  "next_step": "Supreme Court conference Jan 8, 2027 on whether to grant review",
+  "source_url": "https://rg.org/news/prediction-markets/nevada-early-response-kalshi-26-770-robinhood-26-338-scotus-jan-8-ln"
  },
  {
   "case": "Louisiana v. prediction markets / CFTC v. Louisiana",
