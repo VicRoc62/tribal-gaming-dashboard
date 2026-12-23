@@ -122,22 +122,22 @@
   "jurisdiction": "Nevada",
   "court": "U.S. Supreme Court No. 26-770 / 9th Cir. No. 25-7516",
   "type": "State regulation",
-  "latest_action": "On Dec 21 Nevada's state respondents and the Nevada Resort Association filed briefs opposing Kalshi's Supreme Court petition (No. 26-770), nearly a month before the Jan 19, 2027 deadline. Kalshi's Dec 15 petition asks the Court to vacate the Ninth Circuit's August ruling for Nevada and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand). On Dec 14 the Ninth Circuit denied Kalshi's motion to stay its mandate, so the dissolution of Kalshi's preliminary injunction against Nevada officials stands",
-  "date": "2026-12-21",
+  "latest_action": "On Dec 22 the Ninth Circuit issued its mandate, making its Aug 28, 2026 judgment for Nevada effective and finalizing the dissolution of Kalshi's preliminary injunction against Nevada officials (the court had denied Kalshi's motion to stay the mandate on Dec 14). On Dec 21 Nevada's state respondents and the Nevada Resort Association filed briefs opposing Kalshi's Supreme Court petition (No. 26-770), nearly a month before the Jan 19, 2027 deadline. Kalshi's Dec 15 petition asks the Court to vacate the Ninth Circuit's August ruling and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand)",
+  "date": "2026-12-22",
   "leaning": "States",
-  "next_step": "Kalshi's reply, then distribution for a Supreme Court conference (not yet scheduled); merits proceed in district court; state-court injunction against Kalshi also in place",
-  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-770.html"
+  "next_step": "Kalshi's reply, then distribution for a Supreme Court conference (not yet scheduled); merits proceed in district court; state-court injunction against Kalshi also in place. The mandate may bear on Arizona's pending request to vacate its federal injunction",
+  "source_url": "https://crypto.news/kalshi-nevada-ruling-arizona-gambling-injunction/"
  },
  {
   "case": "Crypto.com (North American Derivatives Exchange) v. Nevada",
   "jurisdiction": "Nevada",
   "court": "U.S. Supreme Court No. 26-344 / 9th Cir. No. 25-7187",
   "type": "State regulation",
-  "latest_action": "On Dec 18 Crypto.com filed its reply brief in support of its petition. Earlier, on Dec 7, Nevada's state respondents filed their brief agreeing the Supreme Court should grant Crypto.com's petition to review the Ninth Circuit's Aug 28 ruling for Nevada; amicus briefs were filed the same day by Ohio with 33 other states and D.C., Indian tribes and tribal organizations, the American Gaming Association, gaming regulators and former CFTC Chairman Gary Gensler, while the Nevada Resort Association filed in opposition",
-  "date": "2026-12-18",
+  "latest_action": "On Dec 22 the petition was distributed for the Justices' Jan 8, 2027 conference, together with Robinhood's petition in its Nevada case (Robinhood Derivatives v. Dreitzer, No. 26-338) and New Jersey's petition in its Kalshi case (No. 26-299). Crypto.com filed its reply brief Dec 18; on Dec 7 Nevada's state respondents agreed the Court should grant review of the Ninth Circuit's Aug 28 ruling for Nevada, with amicus support from Ohio and 33 other states and D.C., Indian tribes and tribal organizations, the American Gaming Association, gaming regulators and former CFTC Chairman Gary Gensler, while the Nevada Resort Association filed in opposition",
+  "date": "2026-12-22",
   "leaning": "States",
-  "next_step": "Briefing is complete; the Court will distribute the petition for a conference (date not yet set)",
-  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-344.html"
+  "next_step": "Supreme Court conference Jan 8, 2027 on whether to take the case",
+  "source_url": "https://rg.org/news/prediction-markets/nevada-early-response-kalshi-26-770-robinhood-26-338-scotus-jan-8-ln"
  },
  {
   "case": "KalshiEX v. Johnson (Arizona) / Arizona v. Kalshi",
