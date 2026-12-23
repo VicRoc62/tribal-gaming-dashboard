@@ -111,10 +111,11 @@
   "jurisdiction": "Illinois",
   "court": "Federal court / 7th Cir.",
   "type": "State regulation",
-  "latest_action": "Federal court ruled for Kalshi, Coinbase and the CFTC against Illinois officials",
-  "date": "2026-09-02",
+  "latest_action": "On Dec 21 a bipartisan coalition of 41 attorneys general (including California and the District of Columbia) filed an amicus brief in the Seventh Circuit backing Illinois's appeal in the consolidated KalshiEX v. Raoul, Coinbase v. Raoul and United States v. Illinois cases, asking the court to reverse the Sept 2 district court ruling for Kalshi, Coinbase and the CFTC that held the Commodity Exchange Act preempts Illinois's sports wagering laws",
+  "date": "2026-12-21",
   "leaning": "Kalshi",
-  "next_step": "Illinois appeal at the Seventh Circuit"
+  "next_step": "Seventh Circuit briefing continues on Illinois's appeal (no argument date confirmed)",
+  "source_url": "https://oag.ca.gov/news/press-releases/attorney-general-bonta-joins-amicus-brief-defending-state-jurisdiction-over"
  },
  {
   "case": "KalshiEX v. Assad (Nevada)",
