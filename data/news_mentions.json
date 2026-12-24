@@ -4651,13 +4651,6 @@
 "story_id":85777,
 "date":"2026-12-24",
 "kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":85777,
-"date":"2026-12-24",
-"kind":"Issue",
 "name":"Elections & politics",
 "state":""
 },
@@ -4673,6 +4666,20 @@
 "date":"2026-12-24",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85785,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85785,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Culture, history & heritage",
 "state":""
 }
 ]
