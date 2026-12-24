@@ -303,5 +303,16 @@
   "leaning": "States",
   "next_step": "Oral argument Feb 16, 2027; district case administratively closed",
   "source_url": "https://pmpulse.substack.com/p/the-pm-pulse-111"
+ },
+ {
+  "case": "United States (CFTC), Kalshi & Polymarket US (QCX) v. Minnesota (Ellison)",
+  "jurisdiction": "Minnesota",
+  "court": "D. Minn. Nos. 0:26-cv-02661, 0:26-cv-02778, 0:26-cv-02841 (consolidated)",
+  "type": "State vs. federal",
+  "latest_action": "On Dec 23 Magistrate Judge David T. Schultz denied the plaintiffs' request to pause the case pending federal rulemaking and appeals, and allowed four months of limited discovery on whether Kalshi and Polymarket US transactions are swaps, including the exchanges' CFTC self-certifications and related CFTC communications. A July preliminary injunction by Judge Katherine Menendez still blocks enforcement of Minnesota's prediction-market ban (S.F. 3432) against CFTC-registered exchanges",
+  "date": "2026-12-23",
+  "leaning": "Kalshi",
+  "next_step": "Four-month fact discovery period on the swap question; preliminary injunction remains in place",
+  "source_url": "https://rg.org/news/prediction-markets/minnesota-judge-schultz-orders-swap-discovery-kalshi-polymarket-cftc-le"
  }
 ]
