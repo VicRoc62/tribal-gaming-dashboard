@@ -1,152 +1,5 @@
 [
 {
-"story_id":84556,
-"date":"2026-11-24",
-"kind":"Tribe",
-"name":"Cherokee Nation",
-"state":"OK"
-},
-{
-"story_id":84557,
-"date":"2026-11-24",
-"kind":"Tribe",
-"name":"Sault Ste. Marie Tribe of Chippewa Indians",
-"state":"MI"
-},
-{
-"story_id":84557,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84557,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84558,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84559,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84560,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84560,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84562,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84562,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84563,
-"date":"2026-11-24",
-"kind":"Tribe",
-"name":"Mooretown Rancheria",
-"state":"CA"
-},
-{
-"story_id":84563,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84571,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84571,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84578,
-"date":"2026-11-24",
-"kind":"Tribe",
-"name":"Morongo Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84578,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84578,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84598,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84598,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84609,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84609,
-"date":"2026-11-24",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
 "story_id":84611,
 "date":"2026-11-25",
 "kind":"Issue",
@@ -4538,22 +4391,15 @@
 {
 "story_id":85733,
 "date":"2026-12-23",
-"kind":"Tribe",
-"name":"Lummi Nation",
-"state":"WA"
-},
-{
-"story_id":85733,
-"date":"2026-12-23",
 "kind":"Issue",
-"name":"Land, treaties & sacred sites",
+"name":"Courts & lawsuits",
 "state":""
 },
 {
 "story_id":85733,
 "date":"2026-12-23",
 "kind":"Issue",
-"name":"Courts & lawsuits",
+"name":"Land, treaties & sacred sites",
 "state":""
 },
 {
@@ -4729,6 +4575,104 @@
 "date":"2026-12-23",
 "kind":"Issue",
 "name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85769,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Muckleshoot Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85769,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85770,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85771,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85773,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85774,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Wampanoag Tribe of Gay Head (Aquinnah)",
+"state":"MA"
+},
+{
+"story_id":85775,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Tohono O'odham Nation",
+"state":"AZ"
+},
+{
+"story_id":85775,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85775,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85777,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85777,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85777,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85778,
+"date":"2026-12-24",
+"kind":"Tribe",
+"name":"Mohegan Tribe",
+"state":"CT"
+},
+{
+"story_id":85778,
+"date":"2026-12-24",
+"kind":"Issue",
+"name":"Casinos & operations",
 "state":""
 }
 ]
