@@ -4373,5 +4373,47 @@
 "kind":"Issue",
 "name":"Casinos & operations",
 "state":""
+},
+{
+"story_id":85804,
+"date":"2026-12-26",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85804,
+"date":"2026-12-26",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85806,
+"date":"2026-12-26",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85806,
+"date":"2026-12-26",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85810,
+"date":"2026-12-26",
+"kind":"Tribe",
+"name":"Table Mountain Rancheria",
+"state":"CA"
+},
+{
+"story_id":85810,
+"date":"2026-12-26",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
 }
 ]
