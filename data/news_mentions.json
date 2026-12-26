@@ -1,159 +1,5 @@
 [
 {
-"story_id":84649,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Mescalero Apache Tribe",
-"state":"NM"
-},
-{
-"story_id":84649,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84649,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84657,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Picayune Rancheria of Chukchansi Indians",
-"state":"CA"
-},
-{
-"story_id":84657,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84657,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84658,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84658,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84659,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84659,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84660,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"MHA Nation (Three Affiliated Tribes)",
-"state":"ND"
-},
-{
-"story_id":84660,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84661,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Absentee Shawnee Tribe",
-"state":"OK"
-},
-{
-"story_id":84661,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Eastern Shawnee Tribe of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84661,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Shawnee Tribe",
-"state":"OK"
-},
-{
-"story_id":84661,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84662,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Pamunkey Indian Tribe",
-"state":"VA"
-},
-{
-"story_id":84662,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84662,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84663,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Mashpee Wampanoag Tribe",
-"state":"MA"
-},
-{
-"story_id":84669,
-"date":"2026-11-26",
-"kind":"Tribe",
-"name":"Pascua Yaqui Tribe",
-"state":"AZ"
-},
-{
-"story_id":84669,
-"date":"2026-11-26",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":84675,
 "date":"2026-11-27",
 "kind":"Tribe",
@@ -4434,14 +4280,14 @@
 "story_id":85788,
 "date":"2026-12-25",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Tribal governance & leadership",
 "state":""
 },
 {
 "story_id":85788,
 "date":"2026-12-25",
 "kind":"Issue",
-"name":"Tribal governance & leadership",
+"name":"Elections & politics",
 "state":""
 },
 {
