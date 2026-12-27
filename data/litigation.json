@@ -243,11 +243,11 @@
   "jurisdiction": "California",
   "court": "E.D. Cal. (Sacramento; removed from Sacramento County Superior Court) and federal court",
   "type": "State vs. federal",
-  "latest_action": "On Dec 21 the CFTC and the United States sued California, Attorney General Rob Bonta, the California Gambling Control Commission and its four members in federal court in Sacramento, arguing Kalshi's sports event contracts are swaps under the Commodity Exchange Act's exclusive federal jurisdiction and seeking preliminary and permanent injunctions against the state's enforcement; it is the 13th state the CFTC has sued. On Dec 17 Kalshi removed Bonta's Dec 2 suit (alleging illegal bookmaking under the Unfair Competition Law) to the same federal court, where Bonta's preliminary injunction motion is pending",
-  "date": "2026-12-21",
+  "latest_action": "On Dec 23 Sacramento County Superior Court Judge Richard C. Miadich signed an order directing Kalshi to show cause at a Jan 12, 2027 hearing why it should not be preliminarily enjoined from offering sports event contracts in California (no injunction granted; it is unclear whether the hearing will proceed because Kalshi removed Attorney General Rob Bonta's Dec 2 suit to federal court on Dec 17). On Dec 21 the CFTC and the United States sued California, Bonta, the California Gambling Control Commission and its four members in federal court in Sacramento, arguing Kalshi's sports event contracts are swaps under the Commodity Exchange Act's exclusive federal jurisdiction and seeking preliminary and permanent injunctions against the state's enforcement; it is the 13th state the CFTC has sued",
+  "date": "2026-12-23",
   "leaning": "Pending",
-  "next_step": "Any motion by California to send its case back to state court; rulings on the CFTC's and the state's injunction requests (no hearing dates confirmed)",
-  "source_url": "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593"
+  "next_step": "State-court order-to-show-cause hearing Jan 12, 2027 (Kalshi's opposition due Jan 5), if it proceeds after removal; any motion by California to send its case back to state court; rulings on the CFTC's and the state's injunction requests in federal court",
+  "source_url": "https://defirate.com/prediction-markets/legal/"
  },
  {
   "case": "Nebraska v. Kalshi",

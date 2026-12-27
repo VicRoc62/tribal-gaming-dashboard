@@ -32,6 +32,14 @@
   "related": "Crypto.com (North American Derivatives Exchange) v. Nevada"
  },
  {
+  "sort_date": "2027-01-12",
+  "when": "Jan 12",
+  "event": "Sacramento Superior Court order-to-show-cause hearing on a preliminary injunction against Kalshi (may not proceed because the case was removed to federal court)",
+  "jurisdiction": "California",
+  "type": "Court",
+  "related": "California v. Kalshi / CFTC v. California"
+ },
+ {
   "sort_date": "2027-01-14",
   "when": "Jan 14",
   "event": "Final briefs due on Louisiana's remand motion",
