@@ -1,187 +1,5 @@
 [
 {
-"story_id":84675,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"MHA Nation (Three Affiliated Tribes)",
-"state":"ND"
-},
-{
-"story_id":84675,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84676,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"Oglala Sioux Tribe",
-"state":"SD"
-},
-{
-"story_id":84676,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84678,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84678,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84678,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84679,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"Nottawaseppi Huron Band of the Potawatomi",
-"state":"MI"
-},
-{
-"story_id":84679,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84679,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84680,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84682,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"Havasupai Tribe",
-"state":"AZ"
-},
-{
-"story_id":84684,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84684,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84685,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84685,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84686,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84686,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Land, treaties & sacred sites",
-"state":""
-},
-{
-"story_id":84687,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84687,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84688,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"Muscogee (Creek) Nation",
-"state":"OK"
-},
-{
-"story_id":84688,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Courts & lawsuits",
-"state":""
-},
-{
-"story_id":84688,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84689,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84691,
-"date":"2026-11-27",
-"kind":"Tribe",
-"name":"Oneida Indian Nation",
-"state":"NY"
-},
-{
-"story_id":84691,
-"date":"2026-11-27",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":84677,
 "date":"2026-11-28",
 "kind":"Issue",
@@ -4400,6 +4218,41 @@
 "date":"2026-12-26",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85824,
+"date":"2026-12-27",
+"kind":"Tribe",
+"name":"Morongo Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85824,
+"date":"2026-12-27",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
+"state":""
+},
+{
+"story_id":85824,
+"date":"2026-12-27",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85825,
+"date":"2026-12-27",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85826,
+"date":"2026-12-27",
+"kind":"Issue",
+"name":"Federal legislation & policy",
 "state":""
 }
 ]
