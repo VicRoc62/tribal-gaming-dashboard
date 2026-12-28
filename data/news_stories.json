@@ -1,41 +1,5 @@
 [
 {
-"story_id":84677,
-"date":"2026-11-28",
-"headline":"How the National Native American Veterans Memorial Came to Be and How to Visit",
-"url":"https://pechanga.net/how-the-national-native-american-veterans-memorial-came-to-be-and-how-to-visit-p84677-257.htm",
-"tribes":"",
-"issues":"Culture, history & heritage",
-"summary":""
-},
-{
-"story_id":84704,
-"date":"2026-11-28",
-"headline":"Crow Tribe sued by EPA over struggles with sewage dumping and water treatment",
-"url":"https://pechanga.net/crow-tribe-sued-by-epa-over-struggles-with-sewage-dumping-and-water-treatment-p84704-281.htm",
-"tribes":"Crow Tribe",
-"issues":"Courts & lawsuits; Federal legislation & policy",
-"summary":""
-},
-{
-"story_id":84706,
-"date":"2026-11-28",
-"headline":"Annual Choctaw Nation Gaming & Hospitality Golf Tournament raises over $450,000 for scholarships",
-"url":"https://pechanga.net/annual-choctaw-nation-gaming-hospitality-golf-tournament-raises-over-for-scholarships-p84706-224.htm",
-"tribes":"Choctaw Nation of Oklahoma",
-"issues":"",
-"summary":""
-},
-{
-"story_id":84707,
-"date":"2026-11-28",
-"headline":"The Legend of the Titanic Opens at Mohegan Sun",
-"url":"https://pechanga.net/the-legend-of-the-titanic-opens-at-mohegan-sun-p84707-219.htm",
-"tribes":"Mohegan Tribe",
-"issues":"Casinos & operations",
-"summary":""
-},
-{
 "story_id":84723,
 "date":"2026-11-29",
 "headline":"Texas Senate Resolution Proposes Kickapoo Gaming Compact",
@@ -2875,39 +2839,95 @@
 "date":"2026-12-27",
 "headline":"Tohono O'odham Nation Wins Emergency Court Order Blocking DHS Trespass",
 "url":"https://pechanga.net/tohono-oodham-nation-wins-emergency-court-order-blocking-dhs-trespass-p85828-255.htm",
-"category":"Tribal Gaming",
-"summary":"Court temporarily blocks border wall construction on Tohono O'odham lands Today, the U.S. Court of Appeals for the District of Columbia temporarily blocked the federal government from trespassing on Tohono O’odham roads for border wall cons",
 "tribes":"Tohono O'odham Nation",
-"issues":"Courts & lawsuits; Land, treaties & sacred sites"
+"issues":"Courts & lawsuits; Federal legislation & policy",
+"summary":"Court temporarily blocks border wall construction on Tohono O'odham lands Today, the U.S. Court of Appeals for the District of Columbia temporarily blocked the federal government from trespassing on Tohono O’odham roads for border wall cons"
 },
 {
 "story_id":85829,
 "date":"2026-12-27",
 "headline":"Agencies work to increase attention on cases of missing or murdered Native Americans",
 "url":"https://pechanga.net/agencies-work-to-increase-attention-on-cases-of-missing-or-murdered-native-americans-p85829-223.htm",
-"category":"Tribal Gaming",
-"summary":"US has 4200 unsolved cases of missing and murdered Indigenous people The U.S. Bureau of Indian Affairs estimates there are 4,200 unsolved cases of missing and murdered Indigenous people nationally.",
 "tribes":"",
-"issues":"Public safety & justice; Federal legislation & policy"
+"issues":"Public safety & justice; Federal legislation & policy",
+"summary":"US has 4200 unsolved cases of missing and murdered Indigenous people The U.S. Bureau of Indian Affairs estimates there are 4,200 unsolved cases of missing and murdered Indigenous people nationally."
 },
 {
 "story_id":85830,
 "date":"2026-12-27",
 "headline":"Federal government defends Shinnecock Nation's land rights over Southampton's objections",
 "url":"https://pechanga.net/federal-government-defends-shinnecock-nations-land-rights-over-southamptons-objections-p85830-255.htm",
-"category":"Tribal Gaming",
-"summary":"US backs Shinnecock Nation's control over land in Hampton Bays The federal government is backing the Shinnecock Indian Nation's effort to assert control over Hampton Bays land where it has built prominent roadside billboards and begun const",
 "tribes":"Shinnecock Indian Nation",
-"issues":"Federal legislation & policy"
+"issues":"Federal legislation & policy",
+"summary":"US backs Shinnecock Nation's control over land in Hampton Bays The federal government is backing the Shinnecock Indian Nation's effort to assert control over Hampton Bays land where it has built prominent roadside billboards and begun const"
 },
 {
 "story_id":85831,
 "date":"2026-12-27",
 "headline":"The Miami Nation of Indiana hasn't given up its hope to regain federal recognition",
 "url":"https://pechanga.net/story-p85831-1.htm",
-"category":"",
-"summary":"Miami Nation of Indiana hosts annual All Nations Gathering and powwow The Miami Nation of Indiana recently hosted its 18th annual All Nations Gathering — a two-day event and public powwow where members of the state’s Indigenous population s",
 "tribes":"",
-"issues":"Culture, history & heritage; Federal recognition"
+"issues":"Culture, history & heritage; Federal recognition",
+"summary":"Miami Nation of Indiana hosts annual All Nations Gathering and powwow The Miami Nation of Indiana recently hosted its 18th annual All Nations Gathering — a two-day event and public powwow where members of the state’s Indigenous population s"
+},
+{
+"story_id":85832,
+"date":"2026-12-28",
+"headline":"Red Hawk Casino given 'all-clear' after evacuation",
+"url":"https://pechanga.net/story-p85832-1.htm",
+"category":"",
+"summary":"Red Hawk Casino evacuated due to police activity, later given all-clear Red Hawk Casino was briefly evacuated Sunday as a precaution due to “an ongoing investigation and police presence,” the casino said.",
+"tribes":"Shingle Springs Band of Miwok Indians",
+"issues":"Casinos & operations; Public safety & justice"
+},
+{
+"story_id":85833,
+"date":"2026-12-28",
+"headline":"The basketball player who has a whole tribe watching him",
+"url":"https://pechanga.net/the-basketball-player-who-has-a-whole-tribe-watching-him-p85833-257.htm",
+"category":"Tribal Gaming",
+"summary":"RaeQuan Battle's journey from Tulalip Reservation to pro basketball The Tulalip Native American Reservation is not usually somewhere people leave to pursue their sporting dreams.",
+"tribes":"Tulalip Tribes",
+"issues":""
+},
+{
+"story_id":85835,
+"date":"2026-12-28",
+"headline":"AGA CEO Bill Miller targets Kalshi, CFTC in year-end letter to gaming industry",
+"url":"https://pechanga.net/aga-ceo-bill-miller-targets-kalshi-cftc-in-yearend-letter-to-gaming-industry-p85835-309.htm",
+"category":"Prediction Markets",
+"summary":"“It was a consequential year battling an existential threat: prediction market operators like Kalshi, emboldened by their rubber stamp at the CFTC, are waging a well-funded crusade to dismantle decades of effective state and tribal regulati",
+"tribes":"",
+"issues":"Prediction markets; Federal legislation & policy"
+},
+{
+"story_id":85851,
+"date":"2026-12-28",
+"headline":"Tachi Palace to Launch Professional Boxing Series",
+"url":"https://pechanga.net/tachi-palace-to-launch-professional-boxing-series-p85851-274.htm",
+"category":"Tribal Gaming",
+"summary":"Tachi Palace introduces 209 Fight Series, a new pro boxing series in California Tachi Palace Casino Resort is introducing the 209 Fight Series in 2027, a new professional boxing series featuring three events at Yokut Hall throughout the yea",
+"tribes":"Tachi Yokut Tribe",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85860,
+"date":"2026-12-28",
+"headline":"In Memoriam: Indigenous trailblazers lost in 2026",
+"url":"https://pechanga.net/in-memoriam-indigenous-trailblazers-lost-in-p85860-257.htm",
+"category":"Tribal Gaming",
+"summary":"ICT remembers notable figures in Indian Country who left lasting impacts In 2026, ICT reported and republished obituaries on notable figures in Indian Country. They left lasting impacts on their communities and in history. These are the peo",
+"tribes":"Chippewa Cree Tribe",
+"issues":"Tribal governance & leadership; Culture, history & heritage"
+},
+{
+"story_id":85861,
+"date":"2026-12-28",
+"headline":"Major changes planned for Highway 30 near Meskwaki Bingo Casino Hotel",
+"url":"https://pechanga.net/major-changes-planned-for-highway-near-meskwaki-bingo-casino-hotel-p85861-255.htm",
+"category":"Tribal Gaming",
+"summary":"A $22-25 million road project proposed for Highway 30 in Tama County Road construction has been a constant throughout Tama County for most of the year, and another massive project may be on the horizon for its busiest highway and the area a",
+"tribes":"Meskwaki Nation",
+"issues":"Casinos & operations"
 }
 ]
