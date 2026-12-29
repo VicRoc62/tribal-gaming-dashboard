@@ -4321,20 +4321,6 @@
 {
 "story_id":85860,
 "date":"2026-12-28",
-"kind":"Tribe",
-"name":"Chippewa Cree Tribe",
-"state":"MT"
-},
-{
-"story_id":85860,
-"date":"2026-12-28",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":85860,
-"date":"2026-12-28",
 "kind":"Issue",
 "name":"Culture, history & heritage",
 "state":""
@@ -4351,6 +4337,27 @@
 "date":"2026-12-28",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85862,
+"date":"2026-12-28",
+"kind":"Tribe",
+"name":"Mississippi Band of Choctaw Indians",
+"state":"MS"
+},
+{
+"story_id":85862,
+"date":"2026-12-28",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85862,
+"date":"2026-12-28",
+"kind":"Issue",
+"name":"Economic development & finance",
 "state":""
 }
 ]
