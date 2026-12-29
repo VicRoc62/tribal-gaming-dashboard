@@ -287,11 +287,11 @@
   "jurisdiction": "Nebraska",
   "court": "D. Neb. (Underdog: No. 4:26-cv-03413, Chief Judge Brian Buescher); state's suits in Lancaster County District Court",
   "type": "State regulation",
-  "latest_action": "On Dec 16 Attorney General Mike Hilgers sued OG.com and Underdog, alleging they offer illegal online sports betting in Nebraska (including on Nebraska college events and to bettors under 21) and seeking temporary and permanent injunctions; this followed the operators' Dec 14 federal suits against Hilgers and the Racing and Gaming Commission arguing their CFTC-regulated event contracts are lawful",
-  "date": "2026-12-16",
+  "latest_action": "On Dec 28 Attorney General Mike Hilgers and the Nebraska Racing and Gaming Commission moved to dismiss Underdog's federal preemption suit (No. 4:26-cv-03413, Doc. 26) without prejudice under Younger abstention, arguing the federal court should defer to the state's enforcement case once it is sent back to state court, and asked that the motion be decided on an expedited basis together with the state's Dec 23 motion to remand that case (Underdog removed it to federal court on Dec 17, No. 4:26-cv-03424). The state sued OG.com and Underdog in Lancaster County District Court on Dec 16, alleging illegal online sports betting, after the operators' Dec 14 federal suits arguing their CFTC-regulated event contracts are lawful",
+  "date": "2026-12-28",
   "leaning": "Pending",
-  "next_step": "Any ruling on the state's injunction requests; Nebraska's response to the operators' federal complaints",
-  "source_url": "https://ago.nebraska.gov/attorney-general-hilgers-sues-two-more-prediction-markets-stop-illegal-online-gambling-nebraska"
+  "next_step": "Rulings on Nebraska's remand motion and its request to dismiss Underdog's federal suit; any ruling on the state's injunction requests",
+  "source_url": "https://rg.org/news/prediction-markets/nebraska-moves-dismiss-underdog-federal-prediction-market-suit-le"
  },
  {
   "case": "Crypto.com (OG.com) & Underdog v. California (Bonta)",
