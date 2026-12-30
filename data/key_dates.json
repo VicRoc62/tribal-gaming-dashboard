@@ -8,6 +8,14 @@
   "related": "North Carolina prediction market tax (6%)"
  },
  {
+  "sort_date": "2027-01-05",
+  "when": "Jan 5",
+  "event": "CFTC deadline to comply with S.D.N.Y. order staying its approvals of Kalshi, Coinbase and Bitnomial single-stock perpetuals",
+  "jurisdiction": "Federal",
+  "type": "Court",
+  "related": "Capital Markets Alliance Association v. CFTC (Kalshi, Coinbase & Bitnomial single-stock perpetuals)"
+ },
+ {
   "sort_date": "2027-01-08",
   "when": "Jan 8",
   "event": "New York preliminary injunction hearing against Kalshi",

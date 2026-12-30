@@ -336,5 +336,16 @@
   "leaning": "Kalshi",
   "next_step": "Four-month fact discovery period on the swap question; preliminary injunction remains in place",
   "source_url": "https://rg.org/news/prediction-markets/minnesota-judge-schultz-orders-swap-discovery-kalshi-polymarket-cftc-le"
+ },
+ {
+  "case": "Capital Markets Alliance Association v. CFTC (Kalshi, Coinbase & Bitnomial single-stock perpetuals)",
+  "jurisdiction": "Federal",
+  "court": "S.D.N.Y. No. 1:26-cv-09608 (Judge Lorna G. Schofield)",
+  "type": "Federal regulation",
+  "latest_action": "On Dec 29 Judge Schofield granted a preliminary injunction and stay (Doc. 110) of the CFTC's Nov 3, 2026 approvals allowing KalshiEX, Coinbase Derivatives and Bitnomial to list single-stock perpetual contracts, and barred the CFTC from taking further action to give those approvals effect. The court found the plaintiff, a trade group whose members include Cboe Global Markets and Citadel Securities, likely to show the products are security-based swaps under SEC jurisdiction rather than futures. Kalshi's event contracts are not affected",
+  "date": "2026-12-29",
+  "leaning": "Pending",
+  "next_step": "CFTC must comply within seven days (by Jan 5, 2027); CFTC Chairman Michael Selig has said the agency intends to appeal to the Second Circuit. Injunction stays in place until final judgment unless dissolved or modified",
+  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
  }
 ]
