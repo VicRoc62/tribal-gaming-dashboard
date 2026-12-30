@@ -2790,53 +2790,69 @@
 "summary":"Casinos face string of unfounded bomb threats, latest incident at California tribal casino Hoaxers continue to target casinos with unfounded bomb threats and other false alarms. The latest incident came over the weekend, when a tribal casin"
 },
 {
-"story_id":85895,
-"date":"2026-12-29",
-"headline":"Schiff to join Senate Indian Affairs Committee, ending California’s 120-year absence",
-"url":"https://pechanga.net/schiff-to-join-senate-indian-affairs-committee-ending-californias-year-absence-p85895-213.htm",
-"category":"Tribal Gaming",
-"summary":"Sen. Adam Schiff joins Senate Committee on Indian Affairs, giving California representation U.S. Sen. Adam Schiff, D-Calif., announced Tuesday that he will join the Senate Committee on Indian Affairs in January, giving California its first ",
-"tribes":"",
-"issues":"Federal legislation & policy; Culture, history & heritage"
-},
-{
 "story_id":85900,
 "date":"2026-12-29",
 "headline":"Flanagan, Peltola land Senate committee seats overseeing spending, housing and tribal affairs",
 "url":"https://pechanga.net/flanagan-peltola-land-senate-committee-seats-overseeing-spending-housing-and-tribal-affairs-p85900-213.htm",
-"category":"Tribal Gaming",
-"summary":"First Native American women elected to US Senate to serve on key committees The first two Native American women elected to the U.S. Senate will serve on committees with jurisdiction over federal spending, banking, housing, infrastructure an",
-"tribes":"White Earth Nation",
-"issues":"Federal legislation & policy; Economic development & finance"
+"tribes":"",
+"issues":"Federal legislation & policy; Sovereignty & jurisdiction",
+"summary":"First Native American women elected to US Senate to serve on key committees The first two Native American women elected to the U.S. Senate will serve on committees with jurisdiction over federal spending, banking, housing, infrastructure an"
 },
 {
 "story_id":85884,
 "date":"2026-12-30",
 "headline":"How Gavin Newsom reshaped California’s relationship with tribes — and where he drew the line",
 "url":"https://pechanga.net/how-gavin-newsom-reshaped-californias-relationship-with-tribes-and-where-he-drew-the-line-p85884-213.htm",
-"category":"Tribal Gaming",
-"summary":"Gov. Gavin Newsom's legacy on Native American issues remains unfinished When Gov. Gavin Newsom stood before tribal leaders in 2019 and called California’s treatment of Native Americans a genocide, he promised the state would follow its apol",
 "tribes":"",
-"issues":"Culture, history & heritage"
+"issues":"",
+"summary":"Gov. Gavin Newsom's legacy on Native American issues remains unfinished When Gov. Gavin Newsom stood before tribal leaders in 2019 and called California’s treatment of Native Americans a genocide, he promised the state would follow its apol"
 },
 {
 "story_id":85903,
 "date":"2026-12-30",
 "headline":"Cowlitz Tribe concludes a year of change with plans for expansion at ilani Casino Resort",
 "url":"https://pechanga.net/cowlitz-tribe-concludes-a-year-of-change-with-plans-for-expansion-at-ilani-casino-resort-p85903-252.htm",
-"category":"Tribal Gaming",
-"summary":"ilani Casino Resort expands with new lounge Vibe ilani Casino Resort is continuing to reshape its entertainment, dining and hospitality offerings as the Cowlitz Indian Tribe prepares for another major expansion of its entertainment offering",
 "tribes":"Cowlitz Indian Tribe",
-"issues":"Casinos & operations"
+"issues":"Casinos & operations",
+"summary":"ilani Casino Resort expands with new lounge Vibe ilani Casino Resort is continuing to reshape its entertainment, dining and hospitality offerings as the Cowlitz Indian Tribe prepares for another major expansion of its entertainment offering"
 },
 {
 "story_id":85904,
 "date":"2026-12-30",
 "headline":"Indian Tribes Nationwide To Convene In Temecula For 2027 Pechanga Powwow",
 "url":"https://pechanga.net/indian-tribes-nationwide-to-convene-in-temecula-for-pechanga-powwow-p85904-257.htm",
-"category":"Tribal Gaming",
-"summary":"Celebrate Native American culture at the 2027 Pechanga Powwow Members of Indian tribes nationwide will convene in Temecula next week for a three-day celebration of Native American culture during the 2027 Pechanga Powwow, featuring tradition",
 "tribes":"Pechanga Band of Indians",
-"issues":"Culture, history & heritage; Casinos & operations"
+"issues":"Culture, history & heritage",
+"summary":"Celebrate Native American culture at the 2027 Pechanga Powwow Members of Indian tribes nationwide will convene in Temecula next week for a three-day celebration of Native American culture during the 2027 Pechanga Powwow, featuring tradition"
+},
+{
+"story_id":85905,
+"date":"2026-12-30",
+"headline":"ilani's year of change and expansion with new lounge, restaurants and plans for 6,400-seat theater",
+"url":"https://pechanga.net/ilanis-year-of-change-and-expansion-with-new-lounge-restaurants-and-plans-for-seat-theater-p85905-252.htm",
+"category":"Tribal Gaming",
+"summary":"ilani Casino Resort expands with new Vibe lounge and dining options ilani Casino Resort is continuing to reshape its entertainment, dining and hospitality offerings as the Cowlitz Indian Tribe prepares for another major expansion of its ent",
+"tribes":"Cowlitz Indian Tribe",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85907,
+"date":"2026-12-30",
+"headline":"FireKeepers Casino opens smoking lounge with nearly 100 games",
+"url":"https://pechanga.net/firekeepers-casino-opens-smoking-lounge-with-nearly-games-p85907-288.htm",
+"category":"Tribal Gaming",
+"summary":"FireKeepers Casino opens 2,250 sq ft smoking lounge with slots and electronic games FireKeepers Casino Hotel, 11177 E. Michigan Ave. in Battle Creek, has opened a 2,250-square-foot smoking lounge featuring nearly 100 slot machine titles and",
+"tribes":"Nottawaseppi Huron Band of the Potawatomi",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85919,
+"date":"2026-12-30",
+"headline":"Tribe upset by lack of consultation in killing of Wisconsin wolves",
+"url":"https://pechanga.net/tribe-upset-by-lack-of-consultation-in-killing-of-wisconsin-wolves-p85919-281.htm",
+"category":"Tribal Gaming",
+"summary":"Ojibwe officials upset over killing of gray wolves in Wisconsin In the Ojibwe tradition, gray wolves carry deep spiritual, cultural, and ecological significance. To this day, the tribe lives in co-existence with gray wolves in the Upper Gre",
+"tribes":"",
+"issues":"Culture, history & heritage; Tribal governance & leadership"
 }
 ]

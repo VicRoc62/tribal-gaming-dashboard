@@ -4137,27 +4137,6 @@
 "state":""
 },
 {
-"story_id":85895,
-"date":"2026-12-29",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":85895,
-"date":"2026-12-29",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":85900,
-"date":"2026-12-29",
-"kind":"Tribe",
-"name":"White Earth Nation",
-"state":"MN"
-},
-{
 "story_id":85900,
 "date":"2026-12-29",
 "kind":"Issue",
@@ -4168,14 +4147,7 @@
 "story_id":85900,
 "date":"2026-12-29",
 "kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":85884,
-"date":"2026-12-30",
-"kind":"Issue",
-"name":"Culture, history & heritage",
+"name":"Sovereignty & jurisdiction",
 "state":""
 },
 {
@@ -4207,10 +4179,45 @@
 "state":""
 },
 {
-"story_id":85904,
+"story_id":85905,
+"date":"2026-12-30",
+"kind":"Tribe",
+"name":"Cowlitz Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85905,
 "date":"2026-12-30",
 "kind":"Issue",
 "name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85907,
+"date":"2026-12-30",
+"kind":"Tribe",
+"name":"Nottawaseppi Huron Band of the Potawatomi",
+"state":"MI"
+},
+{
+"story_id":85907,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85919,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85919,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Tribal governance & leadership",
 "state":""
 }
 ]
