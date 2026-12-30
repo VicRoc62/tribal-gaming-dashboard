@@ -1,138 +1,5 @@
 [
 {
-"story_id":84736,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Choctaw Nation of Oklahoma",
-"state":"OK"
-},
-{
-"story_id":84736,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84736,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84740,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84741,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Penobscot Nation",
-"state":"ME"
-},
-{
-"story_id":84741,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Passamaquoddy Tribe",
-"state":"ME"
-},
-{
-"story_id":84742,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Economic development & finance",
-"state":""
-},
-{
-"story_id":84742,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84752,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Morongo Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84752,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84770,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84772,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Seminole Tribe of Florida",
-"state":"FL"
-},
-{
-"story_id":84772,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84775,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Mashantucket Pequot Tribal Nation",
-"state":"CT"
-},
-{
-"story_id":84775,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84778,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
-"story_id":84778,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84783,
-"date":"2026-11-30",
-"kind":"Tribe",
-"name":"Morongo Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84783,
-"date":"2026-11-30",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":84768,
 "date":"2026-12-01",
 "kind":"Issue",
@@ -4263,22 +4130,85 @@
 "state":""
 },
 {
-"story_id":85872,
+"story_id":85883,
 "date":"2026-12-29",
 "kind":"Issue",
-"name":"Tribal governance & leadership",
+"name":"Casinos & operations",
 "state":""
 },
 {
-"story_id":85883,
+"story_id":85895,
+"date":"2026-12-29",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85895,
+"date":"2026-12-29",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85900,
 "date":"2026-12-29",
 "kind":"Tribe",
-"name":"Shingle Springs Band of Miwok Indians",
+"name":"White Earth Nation",
+"state":"MN"
+},
+{
+"story_id":85900,
+"date":"2026-12-29",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85900,
+"date":"2026-12-29",
+"kind":"Issue",
+"name":"Economic development & finance",
+"state":""
+},
+{
+"story_id":85884,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85903,
+"date":"2026-12-30",
+"kind":"Tribe",
+"name":"Cowlitz Indian Tribe",
+"state":"WA"
+},
+{
+"story_id":85903,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85904,
+"date":"2026-12-30",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
 "state":"CA"
 },
 {
-"story_id":85883,
-"date":"2026-12-29",
+"story_id":85904,
+"date":"2026-12-30",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85904,
+"date":"2026-12-30",
 "kind":"Issue",
 "name":"Casinos & operations",
 "state":""
