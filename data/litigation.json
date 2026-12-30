@@ -122,11 +122,11 @@
   "jurisdiction": "Nevada",
   "court": "U.S. Supreme Court No. 26-770 / 9th Cir. No. 25-7516",
   "type": "State regulation",
-  "latest_action": "On Dec 22 the Ninth Circuit issued its mandate, making its Aug 28, 2026 judgment for Nevada effective and finalizing the dissolution of Kalshi's preliminary injunction against Nevada officials (the court had denied Kalshi's motion to stay the mandate on Dec 14). On Dec 21 Nevada's state respondents and the Nevada Resort Association filed briefs opposing Kalshi's Supreme Court petition (No. 26-770), nearly a month before the Jan 19, 2027 deadline. Kalshi's Dec 15 petition asks the Court to vacate the Ninth Circuit's August ruling and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand)",
-  "date": "2026-12-22",
+  "latest_action": "On Dec 29 Kalshi filed its reply in support of its Supreme Court petition (No. 26-770), after waiving on Dec 28 the 14-day waiting period so the petition could be distributed Dec 30 for the Justices' Jan 15, 2027 conference (distribution not yet shown on the docket). On Dec 22 the Ninth Circuit issued its mandate, making its Aug 28, 2026 judgment for Nevada effective and finalizing the dissolution of Kalshi's preliminary injunction against Nevada officials (the court had denied Kalshi's motion to stay the mandate on Dec 14). On Dec 21 Nevada's state respondents and the Nevada Resort Association filed briefs opposing Kalshi's Supreme Court petition (No. 26-770), nearly a month before the Jan 19, 2027 deadline. Kalshi's Dec 15 petition asks the Court to vacate the Ninth Circuit's August ruling and send the case back for reconsideration in light of the CFTC's new event-contract rules (grant, vacate and remand)",
+  "date": "2026-12-29",
   "leaning": "States",
-  "next_step": "Kalshi's reply, then distribution for a Supreme Court conference (not yet scheduled); merits proceed in district court; state-court injunction against Kalshi also in place. The mandate may bear on Arizona's pending request to vacate its federal injunction",
-  "source_url": "https://crypto.news/kalshi-nevada-ruling-arizona-gambling-injunction/"
+  "next_step": "Supreme Court conference expected Jan 15, 2027 if the petition is distributed as Kalshi requested; merits proceed in district court; state-court injunction against Kalshi also in place. The mandate may bear on Arizona's pending request to vacate its federal injunction",
+  "source_url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-770.html"
  },
  {
   "case": "Crypto.com (North American Derivatives Exchange) v. Nevada",
