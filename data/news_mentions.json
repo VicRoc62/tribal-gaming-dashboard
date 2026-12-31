@@ -3948,13 +3948,6 @@
 "state":"OK"
 },
 {
-"story_id":85925,
-"date":"2026-12-30",
-"kind":"Issue",
-"name":"Elections & politics",
-"state":""
-},
-{
 "story_id":85930,
 "date":"2026-12-30",
 "kind":"Tribe",
@@ -3990,14 +3983,196 @@
 "state":""
 },
 {
-"story_id":85940,
+"story_id":85942,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85943,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85943,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85944,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Saint Regis Mohawk Tribe",
+"state":"NY"
+},
+{
+"story_id":85944,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85944,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85945,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85945,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85945,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85946,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Lumbee Tribe",
+"state":"NC"
+},
+{
+"story_id":85946,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85946,
 "date":"2026-12-31",
 "kind":"Issue",
 "name":"Tribal governance & leadership",
 "state":""
 },
 {
-"story_id":85942,
+"story_id":85948,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Courts & lawsuits",
+"state":""
+},
+{
+"story_id":85948,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Prediction markets",
+"state":""
+},
+{
+"story_id":85949,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85950,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85950,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85953,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85953,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Culture, history & heritage",
+"state":""
+},
+{
+"story_id":85954,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"San Manuel Band of Mission Indians",
+"state":"CA"
+},
+{
+"story_id":85954,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Casinos & operations",
+"state":""
+},
+{
+"story_id":85955,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85955,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85968,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Cheyenne and Arapaho Tribes",
+"state":"OK"
+},
+{
+"story_id":85968,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Elections & politics",
+"state":""
+},
+{
+"story_id":85974,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85974,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85974,
 "date":"2026-12-31",
 "kind":"Issue",
 "name":"Federal legislation & policy",

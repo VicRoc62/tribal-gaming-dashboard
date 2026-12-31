@@ -2686,49 +2686,184 @@
 "date":"2026-12-30",
 "headline":"Four Winds Casinos Donate $100K to Beacon Children’s Hospital",
 "url":"https://pechanga.net/four-winds-casinos-donate-k-to-beacon-childrens-hospital-p85922-224.htm",
-"category":"Tribal Gaming",
-"summary":"Four Winds Invitational donates $100k to Beacon Children's Hospital The Pokagon Band of Potawatomi Indians of Michigan and Indiana and its Four Winds Casinos announced that a donation of $100,000 was presented to Beacon Children’s Hospital ",
 "tribes":"Pokagon Band of Potawatomi",
-"issues":"Casinos & operations"
+"issues":"Casinos & operations",
+"summary":"Four Winds Invitational donates $100k to Beacon Children's Hospital The Pokagon Band of Potawatomi Indians of Michigan and Indiana and its Four Winds Casinos announced that a donation of $100,000 was presented to Beacon Children’s Hospital "
 },
 {
 "story_id":85925,
 "date":"2026-12-30",
 "headline":"Chickasaw Nation Earns International Top 10 Marketing Team Award",
 "url":"https://pechanga.net/chickasaw-nation-earns-international-top-marketing-team-award-p85925-188.htm",
-"category":"Tribal Gaming",
-"summary":"Chickasaw Nation Marketing Division named Top 10 Marketing Team at OnCon Icon Awards The Chickasaw Nation Marketing Division has been named a 2026 Top 10 Marketing Team at the international OnCon Icon Awards. The recognition places the divi",
 "tribes":"Chickasaw Nation",
-"issues":"Elections & politics"
+"issues":"",
+"summary":"Chickasaw Nation Marketing Division named Top 10 Marketing Team at OnCon Icon Awards The Chickasaw Nation Marketing Division has been named a 2026 Top 10 Marketing Team at the international OnCon Icon Awards. The recognition places the divi"
 },
 {
 "story_id":85930,
 "date":"2026-12-30",
 "headline":"Homeland Security is claiming powers it doesn't have, tribe tells court",
 "url":"https://pechanga.net/homeland-security-is-claiming-powers-it-doesnt-have-tribe-tells-court-p85930-255.htm",
-"category":"Tribal Gaming",
-"summary":"Tohono O'odham Nation challenges US immigration laws he Tohono O'odham Nation is telling a federal court that U.S. immigration laws directing Homeland Security Secretary Markwayne Mullin to do what he can to build new border walls do not ov",
 "tribes":"Tohono O'odham Nation",
-"issues":"Courts & lawsuits; Land, treaties & sacred sites"
+"issues":"Courts & lawsuits; Land, treaties & sacred sites",
+"summary":"Tohono O'odham Nation challenges US immigration laws he Tohono O'odham Nation is telling a federal court that U.S. immigration laws directing Homeland Security Secretary Markwayne Mullin to do what he can to build new border walls do not ov"
 },
 {
 "story_id":85940,
 "date":"2026-12-31",
 "headline":"Tribe’s gaming ordinance sent to NIGC for federal approval",
 "url":"https://pechanga.net/tribes-gaming-ordinance-sent-to-nigc-for-federal-approval-p85940-177.htm",
-"category":"Tribal Gaming",
-"summary":"Lumbee Tribe submits gaming ordinance to NIGC for review The Lumbee Tribe has submitted its gaming ordinance to the National Indian Gaming Commission (NIGC) for review, with the transmission being completed on Tuesday night following a reso",
 "tribes":"Lumbee Tribe",
-"issues":"Federal legislation & policy; Tribal governance & leadership"
+"issues":"Federal legislation & policy",
+"summary":"Lumbee Tribe submits gaming ordinance to NIGC for review The Lumbee Tribe has submitted its gaming ordinance to the National Indian Gaming Commission (NIGC) for review, with the transmission being completed on Tuesday night following a reso"
 },
 {
 "story_id":85942,
 "date":"2026-12-31",
 "headline":"Trump Vetoes Water Project, Tribal Safeguards, Land Bill",
 "url":"https://pechanga.net/trump-vetoes-water-project-tribal-safeguards-land-bill-p85942-255.htm",
-"category":"Tribal Gaming",
-"summary":"President Trump vetoes bills on water, tribal rights and land in the West President Trump wielded his veto pen three times Wednesday, blocking measures tied to water, tribal rights, and land in the West. One bill would have advanced Colorad",
 "tribes":"",
-"issues":"Federal legislation & policy"
+"issues":"Federal legislation & policy",
+"summary":"President Trump vetoes bills on water, tribal rights and land in the West President Trump wielded his veto pen three times Wednesday, blocking measures tied to water, tribal rights, and land in the West. One bill would have advanced Colorad"
+},
+{
+"story_id":85943,
+"date":"2026-12-31",
+"headline":"Oklahoma Tribal leaders adopt resolutions, elect officers and outline priorities for 2027",
+"url":"https://pechanga.net/story-p85943-1.htm",
+"category":"",
+"summary":"Tribal sovereignty, gaming exclusivity, federal and state policy, and cultural preservation among key issues following UINO Annual Meeting Tribal leaders from across Oklahoma gathered this month for the United Indian Nations of Oklahoma (UI",
+"tribes":"",
+"issues":"Culture, history & heritage; Elections & politics"
+},
+{
+"story_id":85944,
+"date":"2026-12-31",
+"headline":"U.S. President Signs Akwesasne Mohawk Land Claim Settlement into Law",
+"url":"https://pechanga.net/us-president-signs-akwesasne-mohawk-land-claim-settlement-into-law-p85944-255.htm",
+"category":"Tribal Gaming",
+"summary":"US President signs law resolving Akwesasne Mohawk land claim after decades of litigation On December 30, 2026, the U.S. President signed into law H.R. 2916 to Authorize, Ratify, and Confirm the Agreement of Settlement and Compromise to Reso",
+"tribes":"Saint Regis Mohawk Tribe",
+"issues":"Courts & lawsuits; Federal legislation & policy"
+},
+{
+"story_id":85945,
+"date":"2026-12-31",
+"headline":"U.S. Sen. Alex Padilla Slams Trump’s Veto of Pechanga Land Bill",
+"url":"https://pechanga.net/story-p85945-1.htm",
+"category":"",
+"summary":"Trump vetoes bipartisan bill to return land to Pechanga Band of Indians U.S. Sen. Alex Padilla, D-Calif., condemned President Donald Trump’s veto of bipartisan legislation to return ancestral land to the Pechanga Band of Indians, accusing t",
+"tribes":"Pechanga Band of Indians",
+"issues":"Federal legislation & policy; Land, treaties & sacred sites"
+},
+{
+"story_id":85946,
+"date":"2026-12-31",
+"headline":"Lumbee Tribe’s gaming ordinance sent to NIGC for federal approval",
+"url":"https://pechanga.net/lumbee-tribes-gaming-ordinance-sent-to-nigc-for-federal-approval-p85946-249.htm",
+"category":"Tribal Gaming",
+"summary":"Lumbee Tribe submits gaming ordinance to NIGC for review The Lumbee Tribe has submitted its gaming ordinance to the National Indian Gaming Commission (NIGC) for review, with the transmission being completed on Tuesday night following a reso",
+"tribes":"Lumbee Tribe",
+"issues":"Federal legislation & policy; Tribal governance & leadership"
+},
+{
+"story_id":85947,
+"date":"2026-12-31",
+"headline":"Arizona tribal gaming delivers nearly $46 million for schools, emergency care",
+"url":"https://pechanga.net/arizona-tribal-gaming-delivers-nearly-million-for-schools-emergency-care-p85947-224.htm",
+"category":"Tribal Gaming",
+"summary":"Arizona tribal gaming contributions reach $46 million for quarter Arizona’s tribal gaming contributions to the Arizona Benefits Fund reached nearly $46 million for a fiscal year 2027 quarter, an increase of about 2.4% from the same period a",
+"tribes":"",
+"issues":""
+},
+{
+"story_id":85948,
+"date":"2026-12-31",
+"headline":"Kalshi Appeals New Mexico Tribal-Lands Injunction to 10th Circuit",
+"url":"https://pechanga.net/kalshi-appeals-new-mexico-triballands-injunction-to-th-circuit-p85948-302.htm",
+"category":"Tribal Gaming",
+"summary":"Kalshi appeals injunction on sports contracts on tribal lands A New Mexico federal court order barring the platform from offering sports event contracts on the lands of four tribal nations has been appealed by Kalshi Inc. and KalshiEX LLC, ",
+"tribes":"",
+"issues":"Courts & lawsuits; Prediction markets"
+},
+{
+"story_id":85949,
+"date":"2026-12-31",
+"headline":"California releases first-in-the-nation report on state’s past and future with California Native Americans",
+"url":"https://pechanga.net/california-releases-firstinthenation-report-on-states-past-and-future-with-california-native-americans-p85949-213.htm",
+"category":"Tribal Gaming",
+"summary":"California releases report on its past and future with Native Americans Governor Gavin Newsom today announced the release of the California Truth & Healing Council report — the first state-initiated, Native-led reckoning of its kind in the ",
+"tribes":"",
+"issues":"Elections & politics"
+},
+{
+"story_id":85950,
+"date":"2026-12-31",
+"headline":"Flanagan, first Native American woman elected to Senate, lands Indian Affairs Committee seat",
+"url":"https://pechanga.net/flanagan-first-native-american-woman-elected-to-senate-lands-indian-affairs-committee-seat-p85950-213.htm",
+"category":"Tribal Gaming",
+"summary":"Minnesota Sen.-elect Peggy Flanagan assigned to Senate committees Minnesota Sen.-elect Peggy Flanagan has been assigned to four Senate committees, including Judiciary and Agriculture, following announcements from Senate Majority Leader Chuc",
+"tribes":"",
+"issues":"Federal legislation & policy; Culture, history & heritage"
+},
+{
+"story_id":85953,
+"date":"2026-12-31",
+"headline":"Pechanga Pow Wow will celebrate culture across three-day event",
+"url":"https://pechanga.net/pechanga-pow-wow-will-celebrate-culture-across-threeday-event-p85953-257.htm",
+"category":"Tribal Gaming",
+"summary":"Festivities begin Friday, Jan. 8, and will include \"bird dancing,\" drum chants Members of Indian tribes nationwide will convene near Temecula next week for a three-day celebration of Native American culture during the 2027 Pechanga Pow Wow.",
+"tribes":"Pechanga Band of Indians",
+"issues":"Culture, history & heritage"
+},
+{
+"story_id":85954,
+"date":"2026-12-31",
+"headline":"Miracles for Kids Named ’40 For 40′ Grant Recipient by Yuhaaviatam of San Manuel Nation",
+"url":"https://pechanga.net/miracles-for-kids-named-for-grant-recipient-by-yuhaaviatam-of-san-manuel-nation-p85954-218.htm",
+"category":"Tribal Gaming",
+"summary":"Miracles for Kids receives $40,000 grant from Yuhaaviatam of San Manuel Nation Miracles for Kids is honored to announce it has received a generous $40,000 grant from Yuhaaviatam of San Manuel Nation as part of the Tribe’s “40 For 40” Giving",
+"tribes":"San Manuel Band of Mission Indians",
+"issues":"Casinos & operations"
+},
+{
+"story_id":85955,
+"date":"2026-12-31",
+"headline":"Trump vetoes follow-up to permitting bill, setting up fight with Congress",
+"url":"https://pechanga.net/trump-vetoes-followup-to-permitting-bill-setting-up-fight-with-congress-p85955-213.htm",
+"category":"Tribal Gaming",
+"summary":"Trump vetoes bill to protect Native American sites and farmers President Donald Trump on Wednesday vetoed legislation that would have strengthened protections for Native American sacred sites and farmers under a sweeping new law designed to",
+"tribes":"",
+"issues":"Federal legislation & policy; Land, treaties & sacred sites"
+},
+{
+"story_id":85968,
+"date":"2026-12-31",
+"headline":"United Indian Nations of Oklahoma Sets 2027 Priorities",
+"url":"https://pechanga.net/united-indian-nations-of-oklahoma-sets-priorities-p85968-213.htm",
+"category":"Tribal Gaming",
+"summary":"Tribal leaders gather to address key issues and elect officers Tribal leaders from across Oklahoma gathered for the United Indian Nations of Oklahoma (UINO) annual meeting and elections to address key issues facing Indian Country, adopt two",
+"tribes":"Cheyenne and Arapaho Tribes",
+"issues":"Elections & politics"
+},
+{
+"story_id":85969,
+"date":"2026-12-31",
+"headline":"Arizona Tribal Gaming Contributions Reach $46M in Q2 FY 2027",
+"url":"https://pechanga.net/arizona-tribal-gaming-contributions-reach-m-in-q-fy-p85969-177.htm",
+"category":"Tribal Gaming",
+"summary":"Arizona tribal gaming contributions increase 2.4% in FY 2027 The Arizona Department of Gaming (ADG) has announced $45,973,937 in tribal gaming contributions to the Arizona Benefits Fund for the second quarter of fiscal year (FY) 2027, an in",
+"tribes":"",
+"issues":""
+},
+{
+"story_id":85974,
+"date":"2026-12-31",
+"headline":"NCAI Opposes Trump Vetoes of Pechanga Land Restoration and Tribal Sovereignty Amendments",
+"url":"https://pechanga.net/ncai-opposes-trump-vetoes-of-pechanga-land-restoration-and-tribal-sovereignty-amendments-p85974-255.htm",
+"category":"Tribal Gaming",
+"summary":"NCAI opposes Trump's vetoes of legislation protecting Tribal homelands and sovereignty The National Congress of American Indians (NCAI) is strongly opposing President Donald Trump’s vetoes of two pieces of legislation that sought to address",
+"tribes":"Pechanga Band of Indians",
+"issues":"Land, treaties & sacred sites; Federal legislation & policy"
 }
 ]
