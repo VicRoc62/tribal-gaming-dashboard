@@ -177,11 +177,11 @@
   "jurisdiction": "Washington",
   "court": "King County Superior Court (Judge John McHale); remanded from W.D. Wash. No. 2:26-cv-01062",
   "type": "State regulation",
-  "latest_action": "On July 20 Judge John McHale granted Attorney General Nick Brown a preliminary injunction, finding the state likely to succeed on claims that Kalshi's event contracts violate the Washington Gambling Act and Consumer Protection Act and rejecting Kalshi's argument that the Commodity Exchange Act preempts state gambling law. The case had been remanded to state court after Kalshi removed it to federal court",
-  "date": "2026-07-20",
+  "latest_action": "In a contempt order made public Dec 29, Judge John McHale found Kalshi in contempt of the court's preliminary injunction for continuing to offer barred event contracts in Washington through 14 broker intermediaries, imposing a $125,000 civil penalty plus $120,000 per day from Nov 5 until Kalshi is found in compliance (the daily amount may be halved if it complies by Jan 19). The Attorney General's Office says it is the first U.S. ruling holding a prediction market in contempt of an injunction enforcing state gambling law. The July 20 preliminary injunction rejected Kalshi's Commodity Exchange Act preemption defense",
+  "date": "2026-12-29",
   "leaning": "States",
-  "next_step": "Merits proceedings in King County Superior Court; any Kalshi appeal",
-  "source_url": "https://www.atg.wa.gov/news/news-releases/judge-finds-kalshi-s-online-gambling-likely-violates-state-law"
+  "next_step": "Kalshi compliance deadline Jan 19, 2027, after which the state may seek further sanctions; any Kalshi appeal; merits proceedings",
+  "source_url": "https://www.atg.wa.gov/news/news-releases/wa-judge-finds-kalshi-contempt-court-order"
  },
  {
   "case": "Underdog & Novig (Ludlow Exchange) v. Washington (Brown)",

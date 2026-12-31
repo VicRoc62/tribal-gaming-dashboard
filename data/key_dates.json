@@ -64,6 +64,14 @@
   "related": "KalshiEX v. Assad (Nevada)"
  },
  {
+  "sort_date": "2027-01-19",
+  "when": "Jan 19",
+  "event": "Deadline for Kalshi to show compliance with Washington court's contempt order; state may seek additional sanctions after",
+  "jurisdiction": "Washington",
+  "type": "Court",
+  "related": "Washington v. KalshiEX"
+ },
+ {
   "sort_date": "2027-01-29",
   "when": "Jan 29",
   "event": "CFTC event contract data reporting rule takes effect; public trade data begins",
