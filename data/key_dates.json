@@ -56,6 +56,14 @@
   "related": "Louisiana v. prediction markets / CFTC v. Louisiana"
  },
  {
+  "sort_date": "2027-01-15",
+  "when": "Jan 15",
+  "event": "U.S. Supreme Court conference on Kalshi's petition in its Nevada case (No. 26-770)",
+  "jurisdiction": "U.S. Supreme Court",
+  "type": "Court",
+  "related": "KalshiEX v. Assad (Nevada)"
+ },
+ {
   "sort_date": "2027-01-29",
   "when": "Jan 29",
   "event": "CFTC event contract data reporting rule takes effect; public trade data begins",
