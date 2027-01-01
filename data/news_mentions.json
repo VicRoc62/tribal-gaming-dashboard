@@ -1,96 +1,5 @@
 [
 {
-"story_id":84844,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Culture, history & heritage",
-"state":""
-},
-{
-"story_id":84844,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Sovereignty & jurisdiction",
-"state":""
-},
-{
-"story_id":84845,
-"date":"2026-12-02",
-"kind":"Tribe",
-"name":"Pechanga Band of Indians",
-"state":"CA"
-},
-{
-"story_id":84845,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84846,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84846,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
-"story_id":84849,
-"date":"2026-12-02",
-"kind":"Tribe",
-"name":"Mooretown Rancheria",
-"state":"CA"
-},
-{
-"story_id":84849,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
-"story_id":84858,
-"date":"2026-12-02",
-"kind":"Tribe",
-"name":"San Manuel Band of Mission Indians",
-"state":"CA"
-},
-{
-"story_id":84868,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Sports betting",
-"state":""
-},
-{
-"story_id":84868,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Federal legislation & policy",
-"state":""
-},
-{
-"story_id":84874,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Prediction markets",
-"state":""
-},
-{
-"story_id":84874,
-"date":"2026-12-02",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":84889,
 "date":"2026-12-03",
 "kind":"Tribe",
@@ -4000,7 +3909,7 @@
 "story_id":85943,
 "date":"2026-12-31",
 "kind":"Issue",
-"name":"Elections & politics",
+"name":"Sovereignty & jurisdiction",
 "state":""
 },
 {
@@ -4060,13 +3969,6 @@
 "state":""
 },
 {
-"story_id":85946,
-"date":"2026-12-31",
-"kind":"Issue",
-"name":"Tribal governance & leadership",
-"state":""
-},
-{
 "story_id":85948,
 "date":"2026-12-31",
 "kind":"Issue",
@@ -4123,13 +4025,6 @@
 "state":"CA"
 },
 {
-"story_id":85954,
-"date":"2026-12-31",
-"kind":"Issue",
-"name":"Casinos & operations",
-"state":""
-},
-{
 "story_id":85955,
 "date":"2026-12-31",
 "kind":"Issue",
@@ -4142,13 +4037,6 @@
 "kind":"Issue",
 "name":"Land, treaties & sacred sites",
 "state":""
-},
-{
-"story_id":85968,
-"date":"2026-12-31",
-"kind":"Tribe",
-"name":"Cheyenne and Arapaho Tribes",
-"state":"OK"
 },
 {
 "story_id":85968,
@@ -4168,14 +4056,84 @@
 "story_id":85974,
 "date":"2026-12-31",
 "kind":"Issue",
-"name":"Land, treaties & sacred sites",
+"name":"Sovereignty & jurisdiction",
 "state":""
 },
 {
 "story_id":85974,
 "date":"2026-12-31",
 "kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85975,
+"date":"2026-12-31",
+"kind":"Tribe",
+"name":"Pechanga Band of Indians",
+"state":"CA"
+},
+{
+"story_id":85975,
+"date":"2026-12-31",
+"kind":"Issue",
 "name":"Federal legislation & policy",
+"state":""
+},
+{
+"story_id":85975,
+"date":"2026-12-31",
+"kind":"Issue",
+"name":"Land, treaties & sacred sites",
+"state":""
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Tribe",
+"name":"Oneida Nation (Wisconsin)",
+"state":"WI"
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Tribe",
+"name":"Ho-Chunk Nation",
+"state":"WI"
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Tribe",
+"name":"Menominee Indian Tribe of Wisconsin",
+"state":"WI"
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Tribe",
+"name":"Lac du Flambeau Band of Lake Superior Chippewa",
+"state":"WI"
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Tribe",
+"name":"Lac Courte Oreilles Band",
+"state":"WI"
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Issue",
+"name":"Gaming compacts",
+"state":""
+},
+{
+"story_id":85979,
+"date":"2027-01-01",
+"kind":"Issue",
+"name":"Sports betting",
 "state":""
 }
 ]
