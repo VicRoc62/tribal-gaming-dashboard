@@ -4090,41 +4090,6 @@
 {
 "story_id":85979,
 "date":"2027-01-01",
-"kind":"Tribe",
-"name":"Oneida Nation (Wisconsin)",
-"state":"WI"
-},
-{
-"story_id":85979,
-"date":"2027-01-01",
-"kind":"Tribe",
-"name":"Ho-Chunk Nation",
-"state":"WI"
-},
-{
-"story_id":85979,
-"date":"2027-01-01",
-"kind":"Tribe",
-"name":"Menominee Indian Tribe of Wisconsin",
-"state":"WI"
-},
-{
-"story_id":85979,
-"date":"2027-01-01",
-"kind":"Tribe",
-"name":"Lac du Flambeau Band of Lake Superior Chippewa",
-"state":"WI"
-},
-{
-"story_id":85979,
-"date":"2027-01-01",
-"kind":"Tribe",
-"name":"Lac Courte Oreilles Band",
-"state":"WI"
-},
-{
-"story_id":85979,
-"date":"2027-01-01",
 "kind":"Issue",
 "name":"Gaming compacts",
 "state":""
