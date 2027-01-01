@@ -48,6 +48,14 @@
   "related": "California v. Kalshi / CFTC v. California"
  },
  {
+  "sort_date": "2027-01-12",
+  "when": "Jan 12",
+  "event": "Deadline for Kalshi to meet with Washington's counsel on ending broker access to contracts barred by the King County injunction",
+  "jurisdiction": "Washington",
+  "type": "Court",
+  "related": "Washington v. KalshiEX"
+ },
+ {
   "sort_date": "2027-01-14",
   "when": "Jan 14",
   "event": "Final briefs due on Louisiana's remand motion",
