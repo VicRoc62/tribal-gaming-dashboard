@@ -1,13 +1,5 @@
 [
  {
-  "sort_date": "2027-01-01",
-  "when": "Jan 1",
-  "event": "North Carolina 6% prediction market tax takes effect",
-  "jurisdiction": "North Carolina",
-  "type": "Policy",
-  "related": "North Carolina prediction market tax (6%)"
- },
- {
   "sort_date": "2027-01-05",
   "when": "Jan 5",
   "event": "CFTC deadline to comply with S.D.N.Y. order staying its approvals of Kalshi, Coinbase and Bitnomial single-stock perpetuals",

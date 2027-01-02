@@ -45,13 +45,13 @@
  {
   "case": "Mescalero Apache et al. v. Kalshi",
   "jurisdiction": "New Mexico",
-  "court": "D.N.M. (Judge Margaret Strickland)",
+  "court": "D.N.M. (Judge Margaret Strickland) / 10th Cir. No. 26-2220",
   "type": "Tribal",
-  "latest_action": "Preliminary injunction granted barring Kalshi sports contracts on the lands of the Mescalero Apache Tribe and the Pueblos of Isleta, Pojoaque and Sandia; Kalshi's motion to dismiss denied",
-  "date": "2026-11-23",
+  "latest_action": "On Dec 23 Kalshi filed a notice of appeal of the preliminary injunction, and the Tenth Circuit docketed the appeal on Dec 29 as No. 26-2220. The Nov 23 injunction bars Kalshi sports contracts on the lands of the Mescalero Apache Tribe and the Pueblos of Isleta, Pojoaque and Sandia; Kalshi's motion to dismiss was denied",
+  "date": "2026-12-29",
   "leaning": "Tribes",
-  "next_step": "Kalshi's 14-day compliance period ran through Dec 7; watch for any Tenth Circuit appeal or stay request",
-  "source_url": "https://www.legalsportsreport.com/288495/new-mexico-tribes-win-injunction-to-halt-kalshis-sports-contracts-on-their-land/"
+  "next_step": "Tenth Circuit briefing on Kalshi's appeal; no stay of the injunction reported",
+  "source_url": "https://rg.org/news/prediction-markets/kalshi-appeals-new-mexico-tribal-lands-injunction-10th-circuit-led"
  },
  {
   "case": "Massachusetts v. Kalshi (Commonwealth v. KalshiEX)",
@@ -340,12 +340,12 @@
  {
   "case": "Capital Markets Alliance Association v. CFTC (Kalshi, Coinbase & Bitnomial single-stock perpetuals)",
   "jurisdiction": "Federal",
-  "court": "S.D.N.Y. No. 1:26-cv-09608 (Judge Lorna G. Schofield)",
+  "court": "S.D.N.Y. No. 1:26-cv-09608 (Judge Lorna G. Schofield) / 2nd Cir.",
   "type": "Federal regulation",
-  "latest_action": "On Dec 29 Judge Schofield granted a preliminary injunction and stay (Doc. 110) of the CFTC's Nov 3, 2026 approvals allowing KalshiEX, Coinbase Derivatives and Bitnomial to list single-stock perpetual contracts, and barred the CFTC from taking further action to give those approvals effect. The court found the plaintiff, a trade group whose members include Cboe Global Markets and Citadel Securities, likely to show the products are security-based swaps under SEC jurisdiction rather than futures. Kalshi's event contracts are not affected",
-  "date": "2026-12-29",
+  "latest_action": "On Dec 30 the CFTC and Chairman Michael Selig filed a notice of interlocutory appeal to the Second Circuit (Doc. 111). On Dec 29 Judge Schofield granted a preliminary injunction and stay (Doc. 110) of the CFTC's Nov 3, 2026 approvals allowing KalshiEX, Coinbase Derivatives and Bitnomial to list single-stock perpetual contracts, and barred the CFTC from taking further action to give those approvals effect, finding the plaintiff trade group (whose members include Cboe Global Markets and Citadel Securities) likely to show the products are security-based swaps under SEC jurisdiction. Kalshi's event contracts are not affected",
+  "date": "2026-12-30",
   "leaning": "Pending",
-  "next_step": "CFTC must comply within seven days (by Jan 5, 2027); CFTC Chairman Michael Selig has said the agency intends to appeal to the Second Circuit. Injunction stays in place until final judgment unless dissolved or modified",
-  "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.676387/gov.uscourts.nysd.676387.110.0.pdf"
+  "next_step": "The appeal does not by itself lift the order; CFTC must comply by Jan 5, 2027 unless a stay is granted. Second Circuit appeal proceeds",
+  "source_url": "https://www.clearygottlieb.com/news-and-insights/publication-listing/court-stays-cftcs-approval-of-equity-perpetual-contracts-as-security-futures"
  }
 ]
